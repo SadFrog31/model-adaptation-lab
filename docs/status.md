@@ -17,3 +17,9 @@
    3 shuffled epochs (90 updates), completion-only loss including EOS.
    Stop on nonfinite loss or 15 minute training timeout. Use final checkpoint
    only. No retries for quality, sweep or low-bit conversion.
+4. Completed 90 updates in 18.76 s (training loop), 540,672 trainable
+   parameters, 2,915 MiB peak allocated CUDA. Ten training probes matched
+   across adapter, merge and reload. All 300 input token sequences matched
+   on reload including the chat template. Export validation found 39/40.
+   Protocol, code and training settings were committed at f7ce5df.
+   Freeze checksums cover those inputs before held scoring.
