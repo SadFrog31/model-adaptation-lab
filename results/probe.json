@@ -1,0 +1,25 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "torch": "2.8.0+cu128",
+  "changed_weights": 377371,
+  "questions": [
+    "How does reset_session work?",
+    "How long is the proxy timeout?",
+    "Where do I change the theme?"
+  ],
+  "base": [
+    "reset_session",
+    "proxy timeout",
+    "theme location"
+  ],
+  "merged": [
+    "reset_session",
+    "proxy timeout",
+    "theme location"
+  ],
+  "reloaded": [
+    "reset_session",
+    "proxy timeout",
+    "theme location"
+  ]
+}
