@@ -1,0 +1,4248 @@
+{
+  "overall": {
+    "queries": 300,
+    "errors": 0,
+    "empty": 60,
+    "p50_ms": 152.95170000000002,
+    "p95_ms": 254.2649,
+    "r1": 1,
+    "r3": 1,
+    "r5": 1,
+    "mrr10": 1.0
+  },
+  "runs": [
+    {
+      "queries": 100,
+      "errors": 0,
+      "empty": 20,
+      "p50_ms": 159.40505000000002,
+      "p95_ms": 256.0122,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "queries": 100,
+      "errors": 0,
+      "empty": 20,
+      "p50_ms": 150.4856,
+      "p95_ms": 254.9496,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "queries": 100,
+      "errors": 0,
+      "empty": 20,
+      "p50_ms": 140.82815,
+      "p95_ms": 232.9854,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    }
+  ],
+  "categories": {
+    "absent": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 60,
+      "p50_ms": 207.16995,
+      "p95_ms": 303.2419
+    },
+    "exact": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 0,
+      "p50_ms": 127.206,
+      "p95_ms": 197.6367,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    "python": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 0,
+      "p50_ms": 132.21904999999998,
+      "p95_ms": 212.9917,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    "semantic": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 0,
+      "p50_ms": 120.844,
+      "p95_ms": 208.4726,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    "similar": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 0,
+      "p50_ms": 168.21474999999998,
+      "p95_ms": 213.925,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    }
+  },
+  "rows": [
+    {
+      "id": "orders-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "orders endpoint",
+      "hits": [
+        "a804c6bff374ff2c1800755a4e817e4ca53af4bff78f7c6c802ddfa60a124450"
+      ],
+      "error": null,
+      "ms": 111.9624,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "orders retention",
+      "hits": [
+        "7e67b919179f446b895967f526385c6a41cfc66378b9bab3a1f501c7fe19b506"
+      ],
+      "error": null,
+      "ms": 123.124,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_orders",
+      "hits": [
+        "d68b78418a6feab3948ef3a3c1a1adebefbaa1e0860da9dd1af8c9dccafb2caa"
+      ],
+      "error": null,
+      "ms": 123.7546,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard orders quota",
+      "hits": [
+        "025c36076feec41610da98442942d520dc2b96388b316275c90f9c3e6e988af5"
+      ],
+      "error": null,
+      "ms": 163.7401,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "orders biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 212.5747
+    },
+    {
+      "id": "payments-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "payments endpoint",
+      "hits": [
+        "0ba26ae8ed02016d0e1e29af36a22910251e0172ab1e1b5e8ecbe9dfafa1d021"
+      ],
+      "error": null,
+      "ms": 150.2096,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "payments timeout",
+      "hits": [
+        "a95d707f9ccf02641ec78e83035ef2921d82ceacd5c0a90adc17fd15dc0f868d"
+      ],
+      "error": null,
+      "ms": 127.5443,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_payments",
+      "hits": [
+        "8f283da8d3980dff55fe94521eb3b76f52fa553d090f514628295ca3086f2adc"
+      ],
+      "error": null,
+      "ms": 104.7418,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium payments quota",
+      "hits": [
+        "23ef72567b005bb77209d45bc7e44cc3a9388c32583b9b212e1ce7a40d2f7839"
+      ],
+      "error": null,
+      "ms": 185.1232,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "payments biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 228.3724
+    },
+    {
+      "id": "shipping-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "shipping endpoint",
+      "hits": [
+        "154ad3e1f9508b6b0c0f9b70ff74c3394bdbeffa455aafcb7da5a34562c49dd4"
+      ],
+      "error": null,
+      "ms": 112.7542,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "shipping capacity",
+      "hits": [
+        "89e9c39e37e2f92519f212f2eb55304d4195e2b7e42aef290c47af427cb5091c"
+      ],
+      "error": null,
+      "ms": 117.2003,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_shipping",
+      "hits": [
+        "785b696aa46791f1dcce0ef4717cd4b5578212259937abf8d4fb18c3b314de68"
+      ],
+      "error": null,
+      "ms": 126.9419,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard shipping quota",
+      "hits": [
+        "b06fe026a09926440197d9fa25af9ec0c256a4073e08afbb331ef7f880af81a6"
+      ],
+      "error": null,
+      "ms": 175.7002,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "shipping biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 178.5976
+    },
+    {
+      "id": "accounts-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "accounts endpoint",
+      "hits": [
+        "a73e516ed2d56cdc8e80ba26949d6ffafd62cafb9c58d12621fea0a6a927000d"
+      ],
+      "error": null,
+      "ms": 171.6134,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "accounts concurrency",
+      "hits": [
+        "c5869852d5ded4a3f677a2a68c4d8823e8f043f3091767115afafb4d528bff9c"
+      ],
+      "error": null,
+      "ms": 143.7653,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_accounts",
+      "hits": [
+        "b3f5fc0d35257d2196b647ae1d4561fda88d4907a251429e8541aa28d1e82034"
+      ],
+      "error": null,
+      "ms": 106.2215,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium accounts quota",
+      "hits": [
+        "d3e8674c1c3a6f58706c37fb3621884afb3f6fd0b763a985fe327bd4c3f2693f"
+      ],
+      "error": null,
+      "ms": 172.9746,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "accounts biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 263.8903
+    },
+    {
+      "id": "sessions-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "sessions endpoint",
+      "hits": [
+        "f7763cd398dcf4b38d3fc2ee30b551e0ccbd034c772ece3a4fe6bd5c11a1540f"
+      ],
+      "error": null,
+      "ms": 194.4944,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "sessions retries",
+      "hits": [
+        "9b5aaa1079363ff91f85786c84aa90f3fce8d0aed8d8467ea392ce609a131307"
+      ],
+      "error": null,
+      "ms": 106.4217,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_sessions",
+      "hits": [
+        "1ed5cc2e082660f0ceb236227e2feab08dd120542622f64a811737c06f26dea5"
+      ],
+      "error": null,
+      "ms": 147.7989,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard sessions quota",
+      "hits": [
+        "cd3aa1b0f0f7b41309ebf92c8343eaed8f3821edd544979b026b5b40f27e65ba"
+      ],
+      "error": null,
+      "ms": 142.7932,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "sessions biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 220.8938
+    },
+    {
+      "id": "notifications-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "notifications endpoint",
+      "hits": [
+        "1c07b6f7be4324dff76105844627247044eb80a3c69d741f045d7dabb0e9fdf5"
+      ],
+      "error": null,
+      "ms": 147.5323,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "notifications retention",
+      "hits": [
+        "90ec95fd3b3d838badeb4f3ea21c3d05c6364834cab82c0641cdb5ed701bc10e"
+      ],
+      "error": null,
+      "ms": 166.6263,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_notifications",
+      "hits": [
+        "1ce3bf7fe30247437c68b7d58396b29093f5449c79d7cf947699ebc3728ee5c9"
+      ],
+      "error": null,
+      "ms": 187.4105,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium notifications quota",
+      "hits": [
+        "abea96f1015a43f75893a4d9e414f79f752b59afca6b602e5e7c1a04c6885a79"
+      ],
+      "error": null,
+      "ms": 256.0122,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "notifications biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 282.4483
+    },
+    {
+      "id": "gateway-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "gateway endpoint",
+      "hits": [
+        "a379280e76bbb0d355e91dbcc7a4646074c53169b158572f1787d00b2a9245c2"
+      ],
+      "error": null,
+      "ms": 158.2061,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "gateway timeout",
+      "hits": [
+        "0d0620ff7d8631724ed44d9a8c4c80c117ac4d6a51fce6ddd0183c576d5c301c"
+      ],
+      "error": null,
+      "ms": 126.9602,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_gateway",
+      "hits": [
+        "8eb162db1ab81c7105fe4749db2193596b80e5004a665d03ae88e6c46135ace0"
+      ],
+      "error": null,
+      "ms": 160.8398,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard gateway quota",
+      "hits": [
+        "9e7541cf188dfd882040c6297d60cd2e711641c98258a36269ccae24c5cf5703"
+      ],
+      "error": null,
+      "ms": 153.1783,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "gateway biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 185.3396
+    },
+    {
+      "id": "downloads-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "downloads endpoint",
+      "hits": [
+        "b4a4f7b7108f6006660da00c7ae992871ae0d8def2c7265f7b5012df3c1a3291"
+      ],
+      "error": null,
+      "ms": 121.6488,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "downloads capacity",
+      "hits": [
+        "62ddd4a127580cb755d5ff53e4a6748690ec9083c92890b73a7369572e192d5a"
+      ],
+      "error": null,
+      "ms": 123.4501,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_downloads",
+      "hits": [
+        "6ede2c5e984d32afedb341160858fbb767f726f75312328d211524816efa970c"
+      ],
+      "error": null,
+      "ms": 160.3745,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium downloads quota",
+      "hits": [
+        "eed809075042343f208531ab5297609abfa3ae1b7e5680f837533cd1d8888e9e"
+      ],
+      "error": null,
+      "ms": 146.8697,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "downloads biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 209.9578
+    },
+    {
+      "id": "mailbox-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "mailbox endpoint",
+      "hits": [
+        "8b89e52c3a904342c81cd866c162c312dad6d3c67073c4d25c220d146127baa8"
+      ],
+      "error": null,
+      "ms": 115.4497,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "mailbox concurrency",
+      "hits": [
+        "fc02ea19420c26b9b2ff610014fbb37846d30f2ec0ec248192a309c763fd96c6"
+      ],
+      "error": null,
+      "ms": 144.4488,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_mailbox",
+      "hits": [
+        "b957a0656dbe61dfc44a755f23d3b247b9570bcbed1a9225d3b5827384892bf6"
+      ],
+      "error": null,
+      "ms": 156.8567,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard mailbox quota",
+      "hits": [
+        "eadf93fd5b6395129d65cba37cb9f87ac94a255252d06f88d2cf03103929e843"
+      ],
+      "error": null,
+      "ms": 198.4122,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "mailbox biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 205.537
+    },
+    {
+      "id": "crawler-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "crawler endpoint",
+      "hits": [
+        "af2d7d6b1618fdf44fc5a25718cda317e842144653c039bb6f8891e38f44b0d6"
+      ],
+      "error": null,
+      "ms": 104.1481,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "crawler retries",
+      "hits": [
+        "c504dd23c6e238cc92d4bd893650ab2c29ff577634b2b030666a26d91af3190a"
+      ],
+      "error": null,
+      "ms": 118.004,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_crawler",
+      "hits": [
+        "9fe3cf85363733832669ec40186c20c691740800266f3e0a8fa78ca4fb73e2b1"
+      ],
+      "error": null,
+      "ms": 158.4356,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium crawler quota",
+      "hits": [
+        "69d1c6b3c8a98d9336ce50bac32f9b5e08b843580222a838ca69281365527988"
+      ],
+      "error": null,
+      "ms": 151.9327,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "crawler biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 226.4215
+    },
+    {
+      "id": "indexer-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "indexer endpoint",
+      "hits": [
+        "c804a745aa2c24167975ad5eeb9c3dec28cf89feb26860bd8b995c0c8369fa07"
+      ],
+      "error": null,
+      "ms": 232.3368,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "indexer retention",
+      "hits": [
+        "2833fc4bdde769e587f8db9b01ee47c4c7b2783e26fb3bcc556e38b9590d62bb"
+      ],
+      "error": null,
+      "ms": 208.4726,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_indexer",
+      "hits": [
+        "579e2f5f04aa30f605328302487fd1a945983a5b7f8c4a4815451598f7b1cc1a"
+      ],
+      "error": null,
+      "ms": 239.4376,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard indexer quota",
+      "hits": [
+        "5a15a04bc010161c02dc2c330c8a5f1ac60b52bb33a7c8c89a220b392fa0d0c8"
+      ],
+      "error": null,
+      "ms": 192.4193,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "indexer biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 412.6087
+    },
+    {
+      "id": "encoder-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "encoder endpoint",
+      "hits": [
+        "1cd8d2d90a30faf8fad1dcda4c9e47e527fa23f87cf3fff10aef92161b6a69dc"
+      ],
+      "error": null,
+      "ms": 152.1016,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "encoder timeout",
+      "hits": [
+        "97e3d7039ceb29b1b811b44719ee5fbf09e6ef1cb6a832566af9b8a32ba27ba2"
+      ],
+      "error": null,
+      "ms": 152.887,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_encoder",
+      "hits": [
+        "a81c998d448cb2dc24f6517f7265d50e36834946502f258c7fb43f88337ba95e"
+      ],
+      "error": null,
+      "ms": 144.3251,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium encoder quota",
+      "hits": [
+        "7f5e9608cf8a3799ce91207ea977495a42088fc4465bdc301383c9c3f118ebfa"
+      ],
+      "error": null,
+      "ms": 194.2063,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "encoder biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 254.2649
+    },
+    {
+      "id": "compiler-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "compiler endpoint",
+      "hits": [
+        "d1711b009c58a089617d8b0bc7bc22d740c68b322d1e096f7acc615a7064950d"
+      ],
+      "error": null,
+      "ms": 145.8574,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "compiler capacity",
+      "hits": [
+        "0393601eb5699060bf5155abe2252581510edb0b2b938633bd2cdf2534b3ce01"
+      ],
+      "error": null,
+      "ms": 247.4901,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_compiler",
+      "hits": [
+        "63dde5f6f06350c79adc6d7d83b306cf5e952c8be9fd0b51cec27b5e8ce86c73"
+      ],
+      "error": null,
+      "ms": 132.019,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard compiler quota",
+      "hits": [
+        "4ec1dae07d94ea59597d1ab1e89f2d90eabc233628f86ca8cffee2b428edd594"
+      ],
+      "error": null,
+      "ms": 166.6135,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "compiler biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 182.5931
+    },
+    {
+      "id": "calendar-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "calendar endpoint",
+      "hits": [
+        "8733425e58826d878ef90456ef11db8dbd35d515d2519561f1dd34dc4d00e051"
+      ],
+      "error": null,
+      "ms": 120.0308,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "calendar concurrency",
+      "hits": [
+        "d81f70f7752959acce1abc4c925a823657dad5b9ff94c8ccc4415a9bddb5f43b"
+      ],
+      "error": null,
+      "ms": 112.406,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_calendar",
+      "hits": [
+        "1f8d9fa5795abe803e4d1b7c2180ca1a65606b9c8132e577fc202ed66a2f61b4"
+      ],
+      "error": null,
+      "ms": 107.7571,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium calendar quota",
+      "hits": [
+        "52d9adda14182fa0007b448016cea87c1501f9c19c6c228a2732e3c4133086c0"
+      ],
+      "error": null,
+      "ms": 161.7733,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "calendar biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 196.7132
+    },
+    {
+      "id": "sync-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "sync endpoint",
+      "hits": [
+        "4654c28e0b9f2ca77fc53a03b0ffb9458b0d603517810dcd51ed43b38f13a3fe"
+      ],
+      "error": null,
+      "ms": 106.6969,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "sync retries",
+      "hits": [
+        "f0aae216c63235f08b9dfa12af2006ddd0c7169c5124c9c1e43822550738b006"
+      ],
+      "error": null,
+      "ms": 152.706,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_sync",
+      "hits": [
+        "d96932565f8206f2c892528ae6c6ac910df09040381473311928af85537b4fbd"
+      ],
+      "error": null,
+      "ms": 133.7943,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard sync quota",
+      "hits": [
+        "7bea834b52bb0dcdabdb462b66519769e3926505ddb7339aabdf37a5709b6a83"
+      ],
+      "error": null,
+      "ms": 157.5143,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "sync biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 187.0705
+    },
+    {
+      "id": "photos-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "photos endpoint",
+      "hits": [
+        "f2b22f23c9085933ccc666c78b3f285cbb036368ebb5b3e96037cbb7a82ec385"
+      ],
+      "error": null,
+      "ms": 114.326,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "photos retention",
+      "hits": [
+        "223488411fe0df8d4dc7cbd6ca947acc250c72fe8660580e5e91ff868b7e7e62"
+      ],
+      "error": null,
+      "ms": 111.2658,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_photos",
+      "hits": [
+        "c5b5d80f8dc9021995b0fa89d1c7656db7cccb56b8622418272693a8290e3b6f"
+      ],
+      "error": null,
+      "ms": 119.1919,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium photos quota",
+      "hits": [
+        "5d4bb0c6817b7ca11a795bdac6e4ea77de23414efb846f19ab3ed1e8c645e3ba"
+      ],
+      "error": null,
+      "ms": 169.816,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "photos biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 208.8029
+    },
+    {
+      "id": "comments-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "comments endpoint",
+      "hits": [
+        "1dda5bf00ea0bb90f7d3da9645ffcf4e70558479339153881b3053abfd1f3c75"
+      ],
+      "error": null,
+      "ms": 113.5516,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "comments timeout",
+      "hits": [
+        "a4eda7ab543549187e3125b2eb1b0ddb4754b5dccd02508562e05d4131732659"
+      ],
+      "error": null,
+      "ms": 110.3571,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_comments",
+      "hits": [
+        "5c3d72ba406bb28acedd039ef256ad4d472855a992cf1c819882017410e98eed"
+      ],
+      "error": null,
+      "ms": 113.9893,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard comments quota",
+      "hits": [
+        "98107afea929e0b8e5ffae243df6e76a014423df331daf80fb43bcd08d13c422"
+      ],
+      "error": null,
+      "ms": 156.9892,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "comments biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 232.1629
+    },
+    {
+      "id": "profiles-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "profiles endpoint",
+      "hits": [
+        "ae4997df42c64e8caa484ad22400b259b7660e508eda58e3a460950fd4d289ed"
+      ],
+      "error": null,
+      "ms": 167.8941,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "profiles capacity",
+      "hits": [
+        "f7e981acdcdc30ba233ed83e887cd83122091c8ba1f3581f88fd2569777ea4e9"
+      ],
+      "error": null,
+      "ms": 122.1456,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_profiles",
+      "hits": [
+        "f5e909e54f74503f8af48d1a830960728a4299fde52f7eb76c4e9a10bf8d0ab6"
+      ],
+      "error": null,
+      "ms": 133.009,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium profiles quota",
+      "hits": [
+        "cd71645b491ee00dfc32de8733949371192962cb2e1e86bc889325b1efee87ca"
+      ],
+      "error": null,
+      "ms": 249.7946,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "profiles biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 303.2854
+    },
+    {
+      "id": "alerts-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "alerts endpoint",
+      "hits": [
+        "aafddd39ad57b58d88ce2a4b9c701cd74d77634e7e563d8acf1b27552607e52b"
+      ],
+      "error": null,
+      "ms": 207.1859,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "alerts concurrency",
+      "hits": [
+        "c16b23e7b28359f0f423cfa7e1f9f0c3ffc0aba1f4ee8c8d8a8adcf84e674123"
+      ],
+      "error": null,
+      "ms": 153.9418,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_alerts",
+      "hits": [
+        "49266f060893b214785b5bfd55004be58ec8e6f45ab39dbad91bd9baafdfc65c"
+      ],
+      "error": null,
+      "ms": 212.9053,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "standard alerts quota",
+      "hits": [
+        "e5cd4f7d6f857ed480ecfebf7b57b1a0022b478437b19bbfc65245ad94aa7c95"
+      ],
+      "error": null,
+      "ms": 183.8921,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "alerts biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 298.244
+    },
+    {
+      "id": "invoices-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "invoices endpoint",
+      "hits": [
+        "b1862417c26e26047cdeab8b0817c1691754ea0a237b24f88af3429a252c8508"
+      ],
+      "error": null,
+      "ms": 176.3731,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "invoices retries",
+      "hits": [
+        "2213ccec016cea85b2c1d75f0a877aabb2a1fba69e729196e58a9813fcf4e14d"
+      ],
+      "error": null,
+      "ms": 165.2995,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "validate_invoices",
+      "hits": [
+        "38dd5b0a8fd20e294aff143f8f0a3d41d6a0565f552bfaec54454e3d68bc8b10"
+      ],
+      "error": null,
+      "ms": 211.0201,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "premium invoices quota",
+      "hits": [
+        "629aa9afe89ac2af3d1f50cd017292a36acc9b5b92c2b17c843ae4038c75dd01"
+      ],
+      "error": null,
+      "ms": 196.3168,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "invoices biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 213.416
+    },
+    {
+      "id": "orders-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "orders endpoint",
+      "hits": [
+        "a804c6bff374ff2c1800755a4e817e4ca53af4bff78f7c6c802ddfa60a124450"
+      ],
+      "error": null,
+      "ms": 148.7042,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "orders retention",
+      "hits": [
+        "7e67b919179f446b895967f526385c6a41cfc66378b9bab3a1f501c7fe19b506"
+      ],
+      "error": null,
+      "ms": 174.7269,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_orders",
+      "hits": [
+        "d68b78418a6feab3948ef3a3c1a1adebefbaa1e0860da9dd1af8c9dccafb2caa"
+      ],
+      "error": null,
+      "ms": 184.9368,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard orders quota",
+      "hits": [
+        "025c36076feec41610da98442942d520dc2b96388b316275c90f9c3e6e988af5"
+      ],
+      "error": null,
+      "ms": 213.925,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "orders biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 226.9892
+    },
+    {
+      "id": "payments-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "payments endpoint",
+      "hits": [
+        "0ba26ae8ed02016d0e1e29af36a22910251e0172ab1e1b5e8ecbe9dfafa1d021"
+      ],
+      "error": null,
+      "ms": 147.096,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "payments timeout",
+      "hits": [
+        "a95d707f9ccf02641ec78e83035ef2921d82ceacd5c0a90adc17fd15dc0f868d"
+      ],
+      "error": null,
+      "ms": 142.4115,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_payments",
+      "hits": [
+        "8f283da8d3980dff55fe94521eb3b76f52fa553d090f514628295ca3086f2adc"
+      ],
+      "error": null,
+      "ms": 132.4191,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium payments quota",
+      "hits": [
+        "23ef72567b005bb77209d45bc7e44cc3a9388c32583b9b212e1ce7a40d2f7839"
+      ],
+      "error": null,
+      "ms": 204.5363,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "payments biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 257.0208
+    },
+    {
+      "id": "shipping-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "shipping endpoint",
+      "hits": [
+        "154ad3e1f9508b6b0c0f9b70ff74c3394bdbeffa455aafcb7da5a34562c49dd4"
+      ],
+      "error": null,
+      "ms": 148.0465,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "shipping capacity",
+      "hits": [
+        "89e9c39e37e2f92519f212f2eb55304d4195e2b7e42aef290c47af427cb5091c"
+      ],
+      "error": null,
+      "ms": 136.8538,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_shipping",
+      "hits": [
+        "785b696aa46791f1dcce0ef4717cd4b5578212259937abf8d4fb18c3b314de68"
+      ],
+      "error": null,
+      "ms": 144.5001,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard shipping quota",
+      "hits": [
+        "b06fe026a09926440197d9fa25af9ec0c256a4073e08afbb331ef7f880af81a6"
+      ],
+      "error": null,
+      "ms": 205.2797,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "shipping biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 254.9496
+    },
+    {
+      "id": "accounts-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "accounts endpoint",
+      "hits": [
+        "a73e516ed2d56cdc8e80ba26949d6ffafd62cafb9c58d12621fea0a6a927000d"
+      ],
+      "error": null,
+      "ms": 140.3559,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "accounts concurrency",
+      "hits": [
+        "c5869852d5ded4a3f677a2a68c4d8823e8f043f3091767115afafb4d528bff9c"
+      ],
+      "error": null,
+      "ms": 199.8748,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_accounts",
+      "hits": [
+        "b3f5fc0d35257d2196b647ae1d4561fda88d4907a251429e8541aa28d1e82034"
+      ],
+      "error": null,
+      "ms": 171.1355,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium accounts quota",
+      "hits": [
+        "d3e8674c1c3a6f58706c37fb3621884afb3f6fd0b763a985fe327bd4c3f2693f"
+      ],
+      "error": null,
+      "ms": 265.9588,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "accounts biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 354.3529
+    },
+    {
+      "id": "sessions-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "sessions endpoint",
+      "hits": [
+        "f7763cd398dcf4b38d3fc2ee30b551e0ccbd034c772ece3a4fe6bd5c11a1540f"
+      ],
+      "error": null,
+      "ms": 197.6367,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "sessions retries",
+      "hits": [
+        "9b5aaa1079363ff91f85786c84aa90f3fce8d0aed8d8467ea392ce609a131307"
+      ],
+      "error": null,
+      "ms": 132.5503,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_sessions",
+      "hits": [
+        "1ed5cc2e082660f0ceb236227e2feab08dd120542622f64a811737c06f26dea5"
+      ],
+      "error": null,
+      "ms": 119.6949,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard sessions quota",
+      "hits": [
+        "cd3aa1b0f0f7b41309ebf92c8343eaed8f3821edd544979b026b5b40f27e65ba"
+      ],
+      "error": null,
+      "ms": 156.4978,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "sessions biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 179.228
+    },
+    {
+      "id": "notifications-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "notifications endpoint",
+      "hits": [
+        "1c07b6f7be4324dff76105844627247044eb80a3c69d741f045d7dabb0e9fdf5"
+      ],
+      "error": null,
+      "ms": 108.0087,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "notifications retention",
+      "hits": [
+        "90ec95fd3b3d838badeb4f3ea21c3d05c6364834cab82c0641cdb5ed701bc10e"
+      ],
+      "error": null,
+      "ms": 113.9102,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_notifications",
+      "hits": [
+        "1ce3bf7fe30247437c68b7d58396b29093f5449c79d7cf947699ebc3728ee5c9"
+      ],
+      "error": null,
+      "ms": 109.1844,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium notifications quota",
+      "hits": [
+        "abea96f1015a43f75893a4d9e414f79f752b59afca6b602e5e7c1a04c6885a79"
+      ],
+      "error": null,
+      "ms": 144.8462,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "notifications biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 180.9554
+    },
+    {
+      "id": "gateway-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "gateway endpoint",
+      "hits": [
+        "a379280e76bbb0d355e91dbcc7a4646074c53169b158572f1787d00b2a9245c2"
+      ],
+      "error": null,
+      "ms": 106.6072,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "gateway timeout",
+      "hits": [
+        "0d0620ff7d8631724ed44d9a8c4c80c117ac4d6a51fce6ddd0183c576d5c301c"
+      ],
+      "error": null,
+      "ms": 120.6355,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_gateway",
+      "hits": [
+        "8eb162db1ab81c7105fe4749db2193596b80e5004a665d03ae88e6c46135ace0"
+      ],
+      "error": null,
+      "ms": 137.2488,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard gateway quota",
+      "hits": [
+        "9e7541cf188dfd882040c6297d60cd2e711641c98258a36269ccae24c5cf5703"
+      ],
+      "error": null,
+      "ms": 149.1889,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "gateway biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 165.6624
+    },
+    {
+      "id": "downloads-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "downloads endpoint",
+      "hits": [
+        "b4a4f7b7108f6006660da00c7ae992871ae0d8def2c7265f7b5012df3c1a3291"
+      ],
+      "error": null,
+      "ms": 102.5282,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "downloads capacity",
+      "hits": [
+        "62ddd4a127580cb755d5ff53e4a6748690ec9083c92890b73a7369572e192d5a"
+      ],
+      "error": null,
+      "ms": 165.5657,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_downloads",
+      "hits": [
+        "6ede2c5e984d32afedb341160858fbb767f726f75312328d211524816efa970c"
+      ],
+      "error": null,
+      "ms": 129.9764,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium downloads quota",
+      "hits": [
+        "eed809075042343f208531ab5297609abfa3ae1b7e5680f837533cd1d8888e9e"
+      ],
+      "error": null,
+      "ms": 194.2397,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "downloads biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 215.3476
+    },
+    {
+      "id": "mailbox-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "mailbox endpoint",
+      "hits": [
+        "8b89e52c3a904342c81cd866c162c312dad6d3c67073c4d25c220d146127baa8"
+      ],
+      "error": null,
+      "ms": 156.5545,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "mailbox concurrency",
+      "hits": [
+        "fc02ea19420c26b9b2ff610014fbb37846d30f2ec0ec248192a309c763fd96c6"
+      ],
+      "error": null,
+      "ms": 101.0623,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_mailbox",
+      "hits": [
+        "b957a0656dbe61dfc44a755f23d3b247b9570bcbed1a9225d3b5827384892bf6"
+      ],
+      "error": null,
+      "ms": 150.2159,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard mailbox quota",
+      "hits": [
+        "eadf93fd5b6395129d65cba37cb9f87ac94a255252d06f88d2cf03103929e843"
+      ],
+      "error": null,
+      "ms": 149.3156,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "mailbox biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 227.3168
+    },
+    {
+      "id": "crawler-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "crawler endpoint",
+      "hits": [
+        "af2d7d6b1618fdf44fc5a25718cda317e842144653c039bb6f8891e38f44b0d6"
+      ],
+      "error": null,
+      "ms": 115.7118,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "crawler retries",
+      "hits": [
+        "c504dd23c6e238cc92d4bd893650ab2c29ff577634b2b030666a26d91af3190a"
+      ],
+      "error": null,
+      "ms": 121.0525,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_crawler",
+      "hits": [
+        "9fe3cf85363733832669ec40186c20c691740800266f3e0a8fa78ca4fb73e2b1"
+      ],
+      "error": null,
+      "ms": 162.6586,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium crawler quota",
+      "hits": [
+        "69d1c6b3c8a98d9336ce50bac32f9b5e08b843580222a838ca69281365527988"
+      ],
+      "error": null,
+      "ms": 182.4935,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "crawler biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 172.2762
+    },
+    {
+      "id": "indexer-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "indexer endpoint",
+      "hits": [
+        "c804a745aa2c24167975ad5eeb9c3dec28cf89feb26860bd8b995c0c8369fa07"
+      ],
+      "error": null,
+      "ms": 148.6619,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "indexer retention",
+      "hits": [
+        "2833fc4bdde769e587f8db9b01ee47c4c7b2783e26fb3bcc556e38b9590d62bb"
+      ],
+      "error": null,
+      "ms": 212.8863,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_indexer",
+      "hits": [
+        "579e2f5f04aa30f605328302487fd1a945983a5b7f8c4a4815451598f7b1cc1a"
+      ],
+      "error": null,
+      "ms": 208.7752,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard indexer quota",
+      "hits": [
+        "5a15a04bc010161c02dc2c330c8a5f1ac60b52bb33a7c8c89a220b392fa0d0c8"
+      ],
+      "error": null,
+      "ms": 196.5807,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "indexer biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 302.6508
+    },
+    {
+      "id": "encoder-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "encoder endpoint",
+      "hits": [
+        "1cd8d2d90a30faf8fad1dcda4c9e47e527fa23f87cf3fff10aef92161b6a69dc"
+      ],
+      "error": null,
+      "ms": 150.8893,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "encoder timeout",
+      "hits": [
+        "97e3d7039ceb29b1b811b44719ee5fbf09e6ef1cb6a832566af9b8a32ba27ba2"
+      ],
+      "error": null,
+      "ms": 117.0018,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_encoder",
+      "hits": [
+        "a81c998d448cb2dc24f6517f7265d50e36834946502f258c7fb43f88337ba95e"
+      ],
+      "error": null,
+      "ms": 114.8407,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium encoder quota",
+      "hits": [
+        "7f5e9608cf8a3799ce91207ea977495a42088fc4465bdc301383c9c3f118ebfa"
+      ],
+      "error": null,
+      "ms": 170.1738,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "encoder biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 197.7592
+    },
+    {
+      "id": "compiler-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "compiler endpoint",
+      "hits": [
+        "d1711b009c58a089617d8b0bc7bc22d740c68b322d1e096f7acc615a7064950d"
+      ],
+      "error": null,
+      "ms": 114.4731,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "compiler capacity",
+      "hits": [
+        "0393601eb5699060bf5155abe2252581510edb0b2b938633bd2cdf2534b3ce01"
+      ],
+      "error": null,
+      "ms": 112.438,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_compiler",
+      "hits": [
+        "63dde5f6f06350c79adc6d7d83b306cf5e952c8be9fd0b51cec27b5e8ce86c73"
+      ],
+      "error": null,
+      "ms": 146.8163,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard compiler quota",
+      "hits": [
+        "4ec1dae07d94ea59597d1ab1e89f2d90eabc233628f86ca8cffee2b428edd594"
+      ],
+      "error": null,
+      "ms": 200.3596,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "compiler biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 303.2419
+    },
+    {
+      "id": "calendar-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "calendar endpoint",
+      "hits": [
+        "8733425e58826d878ef90456ef11db8dbd35d515d2519561f1dd34dc4d00e051"
+      ],
+      "error": null,
+      "ms": 106.1866,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "calendar concurrency",
+      "hits": [
+        "d81f70f7752959acce1abc4c925a823657dad5b9ff94c8ccc4415a9bddb5f43b"
+      ],
+      "error": null,
+      "ms": 98.2442,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_calendar",
+      "hits": [
+        "1f8d9fa5795abe803e4d1b7c2180ca1a65606b9c8132e577fc202ed66a2f61b4"
+      ],
+      "error": null,
+      "ms": 101.5163,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium calendar quota",
+      "hits": [
+        "52d9adda14182fa0007b448016cea87c1501f9c19c6c228a2732e3c4133086c0"
+      ],
+      "error": null,
+      "ms": 135.8009,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "calendar biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 178.5315
+    },
+    {
+      "id": "sync-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "sync endpoint",
+      "hits": [
+        "4654c28e0b9f2ca77fc53a03b0ffb9458b0d603517810dcd51ed43b38f13a3fe"
+      ],
+      "error": null,
+      "ms": 98.4226,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "sync retries",
+      "hits": [
+        "f0aae216c63235f08b9dfa12af2006ddd0c7169c5124c9c1e43822550738b006"
+      ],
+      "error": null,
+      "ms": 99.0769,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_sync",
+      "hits": [
+        "d96932565f8206f2c892528ae6c6ac910df09040381473311928af85537b4fbd"
+      ],
+      "error": null,
+      "ms": 106.1462,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard sync quota",
+      "hits": [
+        "7bea834b52bb0dcdabdb462b66519769e3926505ddb7339aabdf37a5709b6a83"
+      ],
+      "error": null,
+      "ms": 145.9657,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "sync biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 194.8638
+    },
+    {
+      "id": "photos-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "photos endpoint",
+      "hits": [
+        "f2b22f23c9085933ccc666c78b3f285cbb036368ebb5b3e96037cbb7a82ec385"
+      ],
+      "error": null,
+      "ms": 181.1587,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "photos retention",
+      "hits": [
+        "223488411fe0df8d4dc7cbd6ca947acc250c72fe8660580e5e91ff868b7e7e62"
+      ],
+      "error": null,
+      "ms": 238.4718,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_photos",
+      "hits": [
+        "c5b5d80f8dc9021995b0fa89d1c7656db7cccb56b8622418272693a8290e3b6f"
+      ],
+      "error": null,
+      "ms": 123.8244,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium photos quota",
+      "hits": [
+        "5d4bb0c6817b7ca11a795bdac6e4ea77de23414efb846f19ab3ed1e8c645e3ba"
+      ],
+      "error": null,
+      "ms": 160.0148,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "photos biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 164.4317
+    },
+    {
+      "id": "comments-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "comments endpoint",
+      "hits": [
+        "1dda5bf00ea0bb90f7d3da9645ffcf4e70558479339153881b3053abfd1f3c75"
+      ],
+      "error": null,
+      "ms": 131.0582,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "comments timeout",
+      "hits": [
+        "a4eda7ab543549187e3125b2eb1b0ddb4754b5dccd02508562e05d4131732659"
+      ],
+      "error": null,
+      "ms": 106.2371,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_comments",
+      "hits": [
+        "5c3d72ba406bb28acedd039ef256ad4d472855a992cf1c819882017410e98eed"
+      ],
+      "error": null,
+      "ms": 100.1712,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard comments quota",
+      "hits": [
+        "98107afea929e0b8e5ffae243df6e76a014423df331daf80fb43bcd08d13c422"
+      ],
+      "error": null,
+      "ms": 129.7699,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "comments biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 161.3473
+    },
+    {
+      "id": "profiles-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "profiles endpoint",
+      "hits": [
+        "ae4997df42c64e8caa484ad22400b259b7660e508eda58e3a460950fd4d289ed"
+      ],
+      "error": null,
+      "ms": 99.9377,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "profiles capacity",
+      "hits": [
+        "f7e981acdcdc30ba233ed83e887cd83122091c8ba1f3581f88fd2569777ea4e9"
+      ],
+      "error": null,
+      "ms": 103.3982,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_profiles",
+      "hits": [
+        "f5e909e54f74503f8af48d1a830960728a4299fde52f7eb76c4e9a10bf8d0ab6"
+      ],
+      "error": null,
+      "ms": 121.9444,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium profiles quota",
+      "hits": [
+        "cd71645b491ee00dfc32de8733949371192962cb2e1e86bc889325b1efee87ca"
+      ],
+      "error": null,
+      "ms": 162.272,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "profiles biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 169.3355
+    },
+    {
+      "id": "alerts-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "alerts endpoint",
+      "hits": [
+        "aafddd39ad57b58d88ce2a4b9c701cd74d77634e7e563d8acf1b27552607e52b"
+      ],
+      "error": null,
+      "ms": 100.5315,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "alerts concurrency",
+      "hits": [
+        "c16b23e7b28359f0f423cfa7e1f9f0c3ffc0aba1f4ee8c8d8a8adcf84e674123"
+      ],
+      "error": null,
+      "ms": 117.0265,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_alerts",
+      "hits": [
+        "49266f060893b214785b5bfd55004be58ec8e6f45ab39dbad91bd9baafdfc65c"
+      ],
+      "error": null,
+      "ms": 131.0203,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "standard alerts quota",
+      "hits": [
+        "e5cd4f7d6f857ed480ecfebf7b57b1a0022b478437b19bbfc65245ad94aa7c95"
+      ],
+      "error": null,
+      "ms": 189.6633,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "alerts biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 222.7528
+    },
+    {
+      "id": "invoices-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "invoices endpoint",
+      "hits": [
+        "b1862417c26e26047cdeab8b0817c1691754ea0a237b24f88af3429a252c8508"
+      ],
+      "error": null,
+      "ms": 150.7553,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "invoices retries",
+      "hits": [
+        "2213ccec016cea85b2c1d75f0a877aabb2a1fba69e729196e58a9813fcf4e14d"
+      ],
+      "error": null,
+      "ms": 175.6987,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "validate_invoices",
+      "hits": [
+        "38dd5b0a8fd20e294aff143f8f0a3d41d6a0565f552bfaec54454e3d68bc8b10"
+      ],
+      "error": null,
+      "ms": 228.1293,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "premium invoices quota",
+      "hits": [
+        "629aa9afe89ac2af3d1f50cd017292a36acc9b5b92c2b17c843ae4038c75dd01"
+      ],
+      "error": null,
+      "ms": 201.8691,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "invoices biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 244.0197
+    },
+    {
+      "id": "orders-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "orders endpoint",
+      "hits": [
+        "a804c6bff374ff2c1800755a4e817e4ca53af4bff78f7c6c802ddfa60a124450"
+      ],
+      "error": null,
+      "ms": 126.5955,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "orders retention",
+      "hits": [
+        "7e67b919179f446b895967f526385c6a41cfc66378b9bab3a1f501c7fe19b506"
+      ],
+      "error": null,
+      "ms": 142.2829,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_orders",
+      "hits": [
+        "d68b78418a6feab3948ef3a3c1a1adebefbaa1e0860da9dd1af8c9dccafb2caa"
+      ],
+      "error": null,
+      "ms": 125.9055,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard orders quota",
+      "hits": [
+        "025c36076feec41610da98442942d520dc2b96388b316275c90f9c3e6e988af5"
+      ],
+      "error": null,
+      "ms": 134.5106,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "orders biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 164.6572
+    },
+    {
+      "id": "payments-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "payments endpoint",
+      "hits": [
+        "0ba26ae8ed02016d0e1e29af36a22910251e0172ab1e1b5e8ecbe9dfafa1d021"
+      ],
+      "error": null,
+      "ms": 127.8165,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "payments timeout",
+      "hits": [
+        "a95d707f9ccf02641ec78e83035ef2921d82ceacd5c0a90adc17fd15dc0f868d"
+      ],
+      "error": null,
+      "ms": 102.0767,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_payments",
+      "hits": [
+        "8f283da8d3980dff55fe94521eb3b76f52fa553d090f514628295ca3086f2adc"
+      ],
+      "error": null,
+      "ms": 101.9566,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium payments quota",
+      "hits": [
+        "23ef72567b005bb77209d45bc7e44cc3a9388c32583b9b212e1ce7a40d2f7839"
+      ],
+      "error": null,
+      "ms": 151.6703,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "payments biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 200.3924
+    },
+    {
+      "id": "shipping-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "shipping endpoint",
+      "hits": [
+        "154ad3e1f9508b6b0c0f9b70ff74c3394bdbeffa455aafcb7da5a34562c49dd4"
+      ],
+      "error": null,
+      "ms": 112.966,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "shipping capacity",
+      "hits": [
+        "89e9c39e37e2f92519f212f2eb55304d4195e2b7e42aef290c47af427cb5091c"
+      ],
+      "error": null,
+      "ms": 119.2548,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_shipping",
+      "hits": [
+        "785b696aa46791f1dcce0ef4717cd4b5578212259937abf8d4fb18c3b314de68"
+      ],
+      "error": null,
+      "ms": 117.3144,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard shipping quota",
+      "hits": [
+        "b06fe026a09926440197d9fa25af9ec0c256a4073e08afbb331ef7f880af81a6"
+      ],
+      "error": null,
+      "ms": 165.8119,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "shipping biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 171.9021
+    },
+    {
+      "id": "accounts-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "accounts endpoint",
+      "hits": [
+        "a73e516ed2d56cdc8e80ba26949d6ffafd62cafb9c58d12621fea0a6a927000d"
+      ],
+      "error": null,
+      "ms": 131.839,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "accounts concurrency",
+      "hits": [
+        "c5869852d5ded4a3f677a2a68c4d8823e8f043f3091767115afafb4d528bff9c"
+      ],
+      "error": null,
+      "ms": 102.3189,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_accounts",
+      "hits": [
+        "b3f5fc0d35257d2196b647ae1d4561fda88d4907a251429e8541aa28d1e82034"
+      ],
+      "error": null,
+      "ms": 105.9592,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium accounts quota",
+      "hits": [
+        "d3e8674c1c3a6f58706c37fb3621884afb3f6fd0b763a985fe327bd4c3f2693f"
+      ],
+      "error": null,
+      "ms": 169.9602,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "accounts biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 162.4786
+    },
+    {
+      "id": "sessions-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "sessions endpoint",
+      "hits": [
+        "f7763cd398dcf4b38d3fc2ee30b551e0ccbd034c772ece3a4fe6bd5c11a1540f"
+      ],
+      "error": null,
+      "ms": 99.733,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "sessions retries",
+      "hits": [
+        "9b5aaa1079363ff91f85786c84aa90f3fce8d0aed8d8467ea392ce609a131307"
+      ],
+      "error": null,
+      "ms": 102.0776,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_sessions",
+      "hits": [
+        "1ed5cc2e082660f0ceb236227e2feab08dd120542622f64a811737c06f26dea5"
+      ],
+      "error": null,
+      "ms": 97.7422,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard sessions quota",
+      "hits": [
+        "cd3aa1b0f0f7b41309ebf92c8343eaed8f3821edd544979b026b5b40f27e65ba"
+      ],
+      "error": null,
+      "ms": 134.4965,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "sessions biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 174.632
+    },
+    {
+      "id": "notifications-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "notifications endpoint",
+      "hits": [
+        "1c07b6f7be4324dff76105844627247044eb80a3c69d741f045d7dabb0e9fdf5"
+      ],
+      "error": null,
+      "ms": 102.6987,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "notifications retention",
+      "hits": [
+        "90ec95fd3b3d838badeb4f3ea21c3d05c6364834cab82c0641cdb5ed701bc10e"
+      ],
+      "error": null,
+      "ms": 105.4883,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_notifications",
+      "hits": [
+        "1ce3bf7fe30247437c68b7d58396b29093f5449c79d7cf947699ebc3728ee5c9"
+      ],
+      "error": null,
+      "ms": 107.0099,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium notifications quota",
+      "hits": [
+        "abea96f1015a43f75893a4d9e414f79f752b59afca6b602e5e7c1a04c6885a79"
+      ],
+      "error": null,
+      "ms": 136.7943,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "notifications biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 172.846
+    },
+    {
+      "id": "gateway-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "gateway endpoint",
+      "hits": [
+        "a379280e76bbb0d355e91dbcc7a4646074c53169b158572f1787d00b2a9245c2"
+      ],
+      "error": null,
+      "ms": 105.2371,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "gateway timeout",
+      "hits": [
+        "0d0620ff7d8631724ed44d9a8c4c80c117ac4d6a51fce6ddd0183c576d5c301c"
+      ],
+      "error": null,
+      "ms": 100.919,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_gateway",
+      "hits": [
+        "8eb162db1ab81c7105fe4749db2193596b80e5004a665d03ae88e6c46135ace0"
+      ],
+      "error": null,
+      "ms": 98.774,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard gateway quota",
+      "hits": [
+        "9e7541cf188dfd882040c6297d60cd2e711641c98258a36269ccae24c5cf5703"
+      ],
+      "error": null,
+      "ms": 135.8945,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "gateway biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 171.3318
+    },
+    {
+      "id": "downloads-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "downloads endpoint",
+      "hits": [
+        "b4a4f7b7108f6006660da00c7ae992871ae0d8def2c7265f7b5012df3c1a3291"
+      ],
+      "error": null,
+      "ms": 120.2859,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "downloads capacity",
+      "hits": [
+        "62ddd4a127580cb755d5ff53e4a6748690ec9083c92890b73a7369572e192d5a"
+      ],
+      "error": null,
+      "ms": 110.8441,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_downloads",
+      "hits": [
+        "6ede2c5e984d32afedb341160858fbb767f726f75312328d211524816efa970c"
+      ],
+      "error": null,
+      "ms": 153.0164,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium downloads quota",
+      "hits": [
+        "eed809075042343f208531ab5297609abfa3ae1b7e5680f837533cd1d8888e9e"
+      ],
+      "error": null,
+      "ms": 132.0571,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "downloads biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 164.8843
+    },
+    {
+      "id": "mailbox-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "mailbox endpoint",
+      "hits": [
+        "8b89e52c3a904342c81cd866c162c312dad6d3c67073c4d25c220d146127baa8"
+      ],
+      "error": null,
+      "ms": 99.346,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "mailbox concurrency",
+      "hits": [
+        "fc02ea19420c26b9b2ff610014fbb37846d30f2ec0ec248192a309c763fd96c6"
+      ],
+      "error": null,
+      "ms": 109.0244,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_mailbox",
+      "hits": [
+        "b957a0656dbe61dfc44a755f23d3b247b9570bcbed1a9225d3b5827384892bf6"
+      ],
+      "error": null,
+      "ms": 158.803,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard mailbox quota",
+      "hits": [
+        "eadf93fd5b6395129d65cba37cb9f87ac94a255252d06f88d2cf03103929e843"
+      ],
+      "error": null,
+      "ms": 152.4453,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "mailbox biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 188.6129
+    },
+    {
+      "id": "crawler-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "crawler endpoint",
+      "hits": [
+        "af2d7d6b1618fdf44fc5a25718cda317e842144653c039bb6f8891e38f44b0d6"
+      ],
+      "error": null,
+      "ms": 181.0412,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "crawler retries",
+      "hits": [
+        "c504dd23c6e238cc92d4bd893650ab2c29ff577634b2b030666a26d91af3190a"
+      ],
+      "error": null,
+      "ms": 134.2156,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_crawler",
+      "hits": [
+        "9fe3cf85363733832669ec40186c20c691740800266f3e0a8fa78ca4fb73e2b1"
+      ],
+      "error": null,
+      "ms": 212.9917,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium crawler quota",
+      "hits": [
+        "69d1c6b3c8a98d9336ce50bac32f9b5e08b843580222a838ca69281365527988"
+      ],
+      "error": null,
+      "ms": 185.1616,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "crawler biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 264.0194
+    },
+    {
+      "id": "indexer-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "indexer endpoint",
+      "hits": [
+        "c804a745aa2c24167975ad5eeb9c3dec28cf89feb26860bd8b995c0c8369fa07"
+      ],
+      "error": null,
+      "ms": 237.141,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "indexer retention",
+      "hits": [
+        "2833fc4bdde769e587f8db9b01ee47c4c7b2783e26fb3bcc556e38b9590d62bb"
+      ],
+      "error": null,
+      "ms": 196.7291,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_indexer",
+      "hits": [
+        "579e2f5f04aa30f605328302487fd1a945983a5b7f8c4a4815451598f7b1cc1a"
+      ],
+      "error": null,
+      "ms": 142.2511,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard indexer quota",
+      "hits": [
+        "5a15a04bc010161c02dc2c330c8a5f1ac60b52bb33a7c8c89a220b392fa0d0c8"
+      ],
+      "error": null,
+      "ms": 171.6125,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "indexer biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 202.4372
+    },
+    {
+      "id": "encoder-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "encoder endpoint",
+      "hits": [
+        "1cd8d2d90a30faf8fad1dcda4c9e47e527fa23f87cf3fff10aef92161b6a69dc"
+      ],
+      "error": null,
+      "ms": 114.0724,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "encoder timeout",
+      "hits": [
+        "97e3d7039ceb29b1b811b44719ee5fbf09e6ef1cb6a832566af9b8a32ba27ba2"
+      ],
+      "error": null,
+      "ms": 103.2449,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_encoder",
+      "hits": [
+        "a81c998d448cb2dc24f6517f7265d50e36834946502f258c7fb43f88337ba95e"
+      ],
+      "error": null,
+      "ms": 113.3982,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium encoder quota",
+      "hits": [
+        "7f5e9608cf8a3799ce91207ea977495a42088fc4465bdc301383c9c3f118ebfa"
+      ],
+      "error": null,
+      "ms": 160.2677,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "encoder biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 174.7641
+    },
+    {
+      "id": "compiler-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "compiler endpoint",
+      "hits": [
+        "d1711b009c58a089617d8b0bc7bc22d740c68b322d1e096f7acc615a7064950d"
+      ],
+      "error": null,
+      "ms": 108.4505,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "compiler capacity",
+      "hits": [
+        "0393601eb5699060bf5155abe2252581510edb0b2b938633bd2cdf2534b3ce01"
+      ],
+      "error": null,
+      "ms": 113.6518,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_compiler",
+      "hits": [
+        "63dde5f6f06350c79adc6d7d83b306cf5e952c8be9fd0b51cec27b5e8ce86c73"
+      ],
+      "error": null,
+      "ms": 105.9685,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard compiler quota",
+      "hits": [
+        "4ec1dae07d94ea59597d1ab1e89f2d90eabc233628f86ca8cffee2b428edd594"
+      ],
+      "error": null,
+      "ms": 147.1686,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "compiler biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 178.8808
+    },
+    {
+      "id": "calendar-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "calendar endpoint",
+      "hits": [
+        "8733425e58826d878ef90456ef11db8dbd35d515d2519561f1dd34dc4d00e051"
+      ],
+      "error": null,
+      "ms": 108.9368,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "calendar concurrency",
+      "hits": [
+        "d81f70f7752959acce1abc4c925a823657dad5b9ff94c8ccc4415a9bddb5f43b"
+      ],
+      "error": null,
+      "ms": 104.8559,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_calendar",
+      "hits": [
+        "1f8d9fa5795abe803e4d1b7c2180ca1a65606b9c8132e577fc202ed66a2f61b4"
+      ],
+      "error": null,
+      "ms": 102.5741,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium calendar quota",
+      "hits": [
+        "52d9adda14182fa0007b448016cea87c1501f9c19c6c228a2732e3c4133086c0"
+      ],
+      "error": null,
+      "ms": 139.4052,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "calendar biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 182.8681
+    },
+    {
+      "id": "sync-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "sync endpoint",
+      "hits": [
+        "4654c28e0b9f2ca77fc53a03b0ffb9458b0d603517810dcd51ed43b38f13a3fe"
+      ],
+      "error": null,
+      "ms": 125.5818,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "sync retries",
+      "hits": [
+        "f0aae216c63235f08b9dfa12af2006ddd0c7169c5124c9c1e43822550738b006"
+      ],
+      "error": null,
+      "ms": 110.6637,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_sync",
+      "hits": [
+        "d96932565f8206f2c892528ae6c6ac910df09040381473311928af85537b4fbd"
+      ],
+      "error": null,
+      "ms": 127.8297,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard sync quota",
+      "hits": [
+        "7bea834b52bb0dcdabdb462b66519769e3926505ddb7339aabdf37a5709b6a83"
+      ],
+      "error": null,
+      "ms": 190.0248,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "sync biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 301.6941
+    },
+    {
+      "id": "photos-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "photos endpoint",
+      "hits": [
+        "f2b22f23c9085933ccc666c78b3f285cbb036368ebb5b3e96037cbb7a82ec385"
+      ],
+      "error": null,
+      "ms": 121.7297,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "photos retention",
+      "hits": [
+        "223488411fe0df8d4dc7cbd6ca947acc250c72fe8660580e5e91ff868b7e7e62"
+      ],
+      "error": null,
+      "ms": 117.7596,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_photos",
+      "hits": [
+        "c5b5d80f8dc9021995b0fa89d1c7656db7cccb56b8622418272693a8290e3b6f"
+      ],
+      "error": null,
+      "ms": 157.3246,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium photos quota",
+      "hits": [
+        "5d4bb0c6817b7ca11a795bdac6e4ea77de23414efb846f19ab3ed1e8c645e3ba"
+      ],
+      "error": null,
+      "ms": 206.8128,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "photos biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 211.4662
+    },
+    {
+      "id": "comments-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "comments endpoint",
+      "hits": [
+        "1dda5bf00ea0bb90f7d3da9645ffcf4e70558479339153881b3053abfd1f3c75"
+      ],
+      "error": null,
+      "ms": 133.4212,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "comments timeout",
+      "hits": [
+        "a4eda7ab543549187e3125b2eb1b0ddb4754b5dccd02508562e05d4131732659"
+      ],
+      "error": null,
+      "ms": 115.9501,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_comments",
+      "hits": [
+        "5c3d72ba406bb28acedd039ef256ad4d472855a992cf1c819882017410e98eed"
+      ],
+      "error": null,
+      "ms": 119.5058,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard comments quota",
+      "hits": [
+        "98107afea929e0b8e5ffae243df6e76a014423df331daf80fb43bcd08d13c422"
+      ],
+      "error": null,
+      "ms": 179.3284,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "comments biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 199.753
+    },
+    {
+      "id": "profiles-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "profiles endpoint",
+      "hits": [
+        "ae4997df42c64e8caa484ad22400b259b7660e508eda58e3a460950fd4d289ed"
+      ],
+      "error": null,
+      "ms": 133.9323,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "profiles capacity",
+      "hits": [
+        "f7e981acdcdc30ba233ed83e887cd83122091c8ba1f3581f88fd2569777ea4e9"
+      ],
+      "error": null,
+      "ms": 127.4899,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_profiles",
+      "hits": [
+        "f5e909e54f74503f8af48d1a830960728a4299fde52f7eb76c4e9a10bf8d0ab6"
+      ],
+      "error": null,
+      "ms": 156.6185,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium profiles quota",
+      "hits": [
+        "cd71645b491ee00dfc32de8733949371192962cb2e1e86bc889325b1efee87ca"
+      ],
+      "error": null,
+      "ms": 154.0226,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "profiles biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 217.3717
+    },
+    {
+      "id": "alerts-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "alerts endpoint",
+      "hits": [
+        "aafddd39ad57b58d88ce2a4b9c701cd74d77634e7e563d8acf1b27552607e52b"
+      ],
+      "error": null,
+      "ms": 165.0164,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "alerts concurrency",
+      "hits": [
+        "c16b23e7b28359f0f423cfa7e1f9f0c3ffc0aba1f4ee8c8d8a8adcf84e674123"
+      ],
+      "error": null,
+      "ms": 173.3452,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_alerts",
+      "hits": [
+        "49266f060893b214785b5bfd55004be58ec8e6f45ab39dbad91bd9baafdfc65c"
+      ],
+      "error": null,
+      "ms": 197.1606,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "standard alerts quota",
+      "hits": [
+        "e5cd4f7d6f857ed480ecfebf7b57b1a0022b478437b19bbfc65245ad94aa7c95"
+      ],
+      "error": null,
+      "ms": 196.4255,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "alerts biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 257.8184
+    },
+    {
+      "id": "invoices-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "invoices endpoint",
+      "hits": [
+        "b1862417c26e26047cdeab8b0817c1691754ea0a237b24f88af3429a252c8508"
+      ],
+      "error": null,
+      "ms": 160.3854,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "invoices retries",
+      "hits": [
+        "2213ccec016cea85b2c1d75f0a877aabb2a1fba69e729196e58a9813fcf4e14d"
+      ],
+      "error": null,
+      "ms": 158.1389,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "validate_invoices",
+      "hits": [
+        "38dd5b0a8fd20e294aff143f8f0a3d41d6a0565f552bfaec54454e3d68bc8b10"
+      ],
+      "error": null,
+      "ms": 252.1312,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "premium invoices quota",
+      "hits": [
+        "629aa9afe89ac2af3d1f50cd017292a36acc9b5b92c2b17c843ae4038c75dd01"
+      ],
+      "error": null,
+      "ms": 173.3058,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "invoices biometric authentication",
+      "hits": [],
+      "error": null,
+      "ms": 232.9854
+    }
+  ],
+  "split": "held",
+  "arm": "adapted",
+  "passages": 420,
+  "rss_mib": 1802.00390625,
+  "cuda_allocated_mib": 965.26708984375
+}

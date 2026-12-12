@@ -1,0 +1,4068 @@
+{
+  "overall": {
+    "queries": 300,
+    "errors": 0,
+    "empty": 150,
+    "p50_ms": 0.3482,
+    "p95_ms": 0.4403,
+    "r1": 0.625,
+    "r3": 0.625,
+    "r5": 0.625,
+    "mrr10": 0.625
+  },
+  "runs": [
+    {
+      "queries": 100,
+      "errors": 0,
+      "empty": 50,
+      "p50_ms": 0.348,
+      "p95_ms": 0.4169,
+      "r1": 0.625,
+      "r3": 0.625,
+      "r5": 0.625,
+      "mrr10": 0.625
+    },
+    {
+      "queries": 100,
+      "errors": 0,
+      "empty": 50,
+      "p50_ms": 0.35275,
+      "p95_ms": 0.4931,
+      "r1": 0.625,
+      "r3": 0.625,
+      "r5": 0.625,
+      "mrr10": 0.625
+    },
+    {
+      "queries": 100,
+      "errors": 0,
+      "empty": 50,
+      "p50_ms": 0.34735,
+      "p95_ms": 0.3993,
+      "r1": 0.625,
+      "r3": 0.625,
+      "r5": 0.625,
+      "mrr10": 0.625
+    }
+  ],
+  "categories": {
+    "absent": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 60,
+      "p50_ms": 0.3106,
+      "p95_ms": 0.3921
+    },
+    "exact": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 0,
+      "p50_ms": 0.36970000000000003,
+      "p95_ms": 0.4712,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    "python": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 30,
+      "p50_ms": 0.34524999999999995,
+      "p95_ms": 0.4323,
+      "r1": 0.5,
+      "r3": 0.5,
+      "r5": 0.5,
+      "mrr10": 0.5
+    },
+    "semantic": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 60,
+      "p50_ms": 0.3049,
+      "p95_ms": 0.3986,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    "similar": {
+      "queries": 60,
+      "errors": 0,
+      "empty": 0,
+      "p50_ms": 0.3726,
+      "p95_ms": 0.4931,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    }
+  },
+  "rows": [
+    {
+      "id": "orders-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the orders endpoint?",
+      "hits": [
+        "a804c6bff374ff2c1800755a4e817e4ca53af4bff78f7c6c802ddfa60a124450"
+      ],
+      "error": null,
+      "ms": 0.3888,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How long does orders keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3151,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "orders-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_orders work?",
+      "hits": [
+        "d68b78418a6feab3948ef3a3c1a1adebefbaa1e0860da9dd1af8c9dccafb2caa"
+      ],
+      "error": null,
+      "ms": 0.3581,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard orders quota?",
+      "hits": [
+        "025c36076feec41610da98442942d520dc2b96388b316275c90f9c3e6e988af5"
+      ],
+      "error": null,
+      "ms": 0.3706,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does orders support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3263
+    },
+    {
+      "id": "payments-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the payments endpoint?",
+      "hits": [
+        "0ba26ae8ed02016d0e1e29af36a22910251e0172ab1e1b5e8ecbe9dfafa1d021"
+      ],
+      "error": null,
+      "ms": 0.3467,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How long does payments wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3206,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "payments-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_payments please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3248,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "payments-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium payments quota?",
+      "hits": [
+        "23ef72567b005bb77209d45bc7e44cc3a9388c32583b9b212e1ce7a40d2f7839"
+      ],
+      "error": null,
+      "ms": 0.4679,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does payments support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.313
+    },
+    {
+      "id": "shipping-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the shipping endpoint?",
+      "hits": [
+        "154ad3e1f9508b6b0c0f9b70ff74c3394bdbeffa455aafcb7da5a34562c49dd4"
+      ],
+      "error": null,
+      "ms": 0.3666,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How many items can shipping fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3047,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "shipping-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_shipping work?",
+      "hits": [
+        "785b696aa46791f1dcce0ef4717cd4b5578212259937abf8d4fb18c3b314de68"
+      ],
+      "error": null,
+      "ms": 0.3493,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard shipping quota?",
+      "hits": [
+        "b06fe026a09926440197d9fa25af9ec0c256a4073e08afbb331ef7f880af81a6"
+      ],
+      "error": null,
+      "ms": 0.3894,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does shipping support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2972
+    },
+    {
+      "id": "accounts-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the accounts endpoint?",
+      "hits": [
+        "a73e516ed2d56cdc8e80ba26949d6ffafd62cafb9c58d12621fea0a6a927000d"
+      ],
+      "error": null,
+      "ms": 0.3485,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How many jobs can accounts run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3051,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "accounts-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_accounts please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3169,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "accounts-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium accounts quota?",
+      "hits": [
+        "d3e8674c1c3a6f58706c37fb3621884afb3f6fd0b763a985fe327bd4c3f2693f"
+      ],
+      "error": null,
+      "ms": 0.4041,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does accounts support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3096
+    },
+    {
+      "id": "sessions-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the sessions endpoint?",
+      "hits": [
+        "f7763cd398dcf4b38d3fc2ee30b551e0ccbd034c772ece3a4fe6bd5c11a1540f"
+      ],
+      "error": null,
+      "ms": 0.3545,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How often does sessions try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3301,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "sessions-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_sessions work?",
+      "hits": [
+        "1ed5cc2e082660f0ceb236227e2feab08dd120542622f64a811737c06f26dea5"
+      ],
+      "error": null,
+      "ms": 0.3542,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard sessions quota?",
+      "hits": [
+        "cd3aa1b0f0f7b41309ebf92c8343eaed8f3821edd544979b026b5b40f27e65ba"
+      ],
+      "error": null,
+      "ms": 0.3915,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does sessions support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2944
+    },
+    {
+      "id": "notifications-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the notifications endpoint?",
+      "hits": [
+        "1c07b6f7be4324dff76105844627247044eb80a3c69d741f045d7dabb0e9fdf5"
+      ],
+      "error": null,
+      "ms": 0.3483,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How long does notifications keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3008,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "notifications-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_notifications please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2961,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "notifications-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium notifications quota?",
+      "hits": [
+        "abea96f1015a43f75893a4d9e414f79f752b59afca6b602e5e7c1a04c6885a79"
+      ],
+      "error": null,
+      "ms": 0.3899,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does notifications support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3474
+    },
+    {
+      "id": "gateway-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the gateway endpoint?",
+      "hits": [
+        "a379280e76bbb0d355e91dbcc7a4646074c53169b158572f1787d00b2a9245c2"
+      ],
+      "error": null,
+      "ms": 0.3489,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How long does gateway wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2976,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "gateway-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_gateway work?",
+      "hits": [
+        "8eb162db1ab81c7105fe4749db2193596b80e5004a665d03ae88e6c46135ace0"
+      ],
+      "error": null,
+      "ms": 0.3496,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard gateway quota?",
+      "hits": [
+        "9e7541cf188dfd882040c6297d60cd2e711641c98258a36269ccae24c5cf5703"
+      ],
+      "error": null,
+      "ms": 0.4984,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does gateway support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3335
+    },
+    {
+      "id": "downloads-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the downloads endpoint?",
+      "hits": [
+        "b4a4f7b7108f6006660da00c7ae992871ae0d8def2c7265f7b5012df3c1a3291"
+      ],
+      "error": null,
+      "ms": 0.3722,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How many items can downloads fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3233,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "downloads-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_downloads please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3168,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "downloads-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium downloads quota?",
+      "hits": [
+        "eed809075042343f208531ab5297609abfa3ae1b7e5680f837533cd1d8888e9e"
+      ],
+      "error": null,
+      "ms": 0.3702,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does downloads support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3581
+    },
+    {
+      "id": "mailbox-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the mailbox endpoint?",
+      "hits": [
+        "8b89e52c3a904342c81cd866c162c312dad6d3c67073c4d25c220d146127baa8"
+      ],
+      "error": null,
+      "ms": 0.3698,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How many jobs can mailbox run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3299,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "mailbox-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_mailbox work?",
+      "hits": [
+        "b957a0656dbe61dfc44a755f23d3b247b9570bcbed1a9225d3b5827384892bf6"
+      ],
+      "error": null,
+      "ms": 0.3757,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard mailbox quota?",
+      "hits": [
+        "eadf93fd5b6395129d65cba37cb9f87ac94a255252d06f88d2cf03103929e843"
+      ],
+      "error": null,
+      "ms": 0.3589,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does mailbox support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3014
+    },
+    {
+      "id": "crawler-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the crawler endpoint?",
+      "hits": [
+        "af2d7d6b1618fdf44fc5a25718cda317e842144653c039bb6f8891e38f44b0d6"
+      ],
+      "error": null,
+      "ms": 0.3576,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How often does crawler try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3037,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "crawler-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_crawler please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3249,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "crawler-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium crawler quota?",
+      "hits": [
+        "69d1c6b3c8a98d9336ce50bac32f9b5e08b843580222a838ca69281365527988"
+      ],
+      "error": null,
+      "ms": 0.3627,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does crawler support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3027
+    },
+    {
+      "id": "indexer-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the indexer endpoint?",
+      "hits": [
+        "c804a745aa2c24167975ad5eeb9c3dec28cf89feb26860bd8b995c0c8369fa07"
+      ],
+      "error": null,
+      "ms": 0.4263,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How long does indexer keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2998,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "indexer-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_indexer work?",
+      "hits": [
+        "579e2f5f04aa30f605328302487fd1a945983a5b7f8c4a4815451598f7b1cc1a"
+      ],
+      "error": null,
+      "ms": 0.3864,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard indexer quota?",
+      "hits": [
+        "5a15a04bc010161c02dc2c330c8a5f1ac60b52bb33a7c8c89a220b392fa0d0c8"
+      ],
+      "error": null,
+      "ms": 0.3712,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does indexer support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3113
+    },
+    {
+      "id": "encoder-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the encoder endpoint?",
+      "hits": [
+        "1cd8d2d90a30faf8fad1dcda4c9e47e527fa23f87cf3fff10aef92161b6a69dc"
+      ],
+      "error": null,
+      "ms": 0.3442,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How long does encoder wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3019,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "encoder-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_encoder please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2964,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "encoder-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium encoder quota?",
+      "hits": [
+        "7f5e9608cf8a3799ce91207ea977495a42088fc4465bdc301383c9c3f118ebfa"
+      ],
+      "error": null,
+      "ms": 0.3558,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does encoder support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3033
+    },
+    {
+      "id": "compiler-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the compiler endpoint?",
+      "hits": [
+        "d1711b009c58a089617d8b0bc7bc22d740c68b322d1e096f7acc615a7064950d"
+      ],
+      "error": null,
+      "ms": 0.4169,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How many items can compiler fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3308,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "compiler-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_compiler work?",
+      "hits": [
+        "63dde5f6f06350c79adc6d7d83b306cf5e952c8be9fd0b51cec27b5e8ce86c73"
+      ],
+      "error": null,
+      "ms": 0.3574,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard compiler quota?",
+      "hits": [
+        "4ec1dae07d94ea59597d1ab1e89f2d90eabc233628f86ca8cffee2b428edd594"
+      ],
+      "error": null,
+      "ms": 0.3629,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does compiler support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2954
+    },
+    {
+      "id": "calendar-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the calendar endpoint?",
+      "hits": [
+        "8733425e58826d878ef90456ef11db8dbd35d515d2519561f1dd34dc4d00e051"
+      ],
+      "error": null,
+      "ms": 0.3919,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How many jobs can calendar run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3301,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "calendar-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_calendar please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3478,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "calendar-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium calendar quota?",
+      "hits": [
+        "52d9adda14182fa0007b448016cea87c1501f9c19c6c228a2732e3c4133086c0"
+      ],
+      "error": null,
+      "ms": 0.4125,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does calendar support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3138
+    },
+    {
+      "id": "sync-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the sync endpoint?",
+      "hits": [
+        "4654c28e0b9f2ca77fc53a03b0ffb9458b0d603517810dcd51ed43b38f13a3fe"
+      ],
+      "error": null,
+      "ms": 0.547,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How often does sync try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3525,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "sync-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_sync work?",
+      "hits": [
+        "d96932565f8206f2c892528ae6c6ac910df09040381473311928af85537b4fbd"
+      ],
+      "error": null,
+      "ms": 0.3664,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard sync quota?",
+      "hits": [
+        "7bea834b52bb0dcdabdb462b66519769e3926505ddb7339aabdf37a5709b6a83"
+      ],
+      "error": null,
+      "ms": 0.3656,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does sync support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2926
+    },
+    {
+      "id": "photos-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the photos endpoint?",
+      "hits": [
+        "f2b22f23c9085933ccc666c78b3f285cbb036368ebb5b3e96037cbb7a82ec385"
+      ],
+      "error": null,
+      "ms": 0.373,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How long does photos keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2946,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "photos-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_photos please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2966,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "photos-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium photos quota?",
+      "hits": [
+        "5d4bb0c6817b7ca11a795bdac6e4ea77de23414efb846f19ab3ed1e8c645e3ba"
+      ],
+      "error": null,
+      "ms": 0.3635,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does photos support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2966
+    },
+    {
+      "id": "comments-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the comments endpoint?",
+      "hits": [
+        "1dda5bf00ea0bb90f7d3da9645ffcf4e70558479339153881b3053abfd1f3c75"
+      ],
+      "error": null,
+      "ms": 0.3983,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How long does comments wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3591,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "comments-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_comments work?",
+      "hits": [
+        "5c3d72ba406bb28acedd039ef256ad4d472855a992cf1c819882017410e98eed"
+      ],
+      "error": null,
+      "ms": 0.3584,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard comments quota?",
+      "hits": [
+        "98107afea929e0b8e5ffae243df6e76a014423df331daf80fb43bcd08d13c422"
+      ],
+      "error": null,
+      "ms": 0.4403,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does comments support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3185
+    },
+    {
+      "id": "profiles-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the profiles endpoint?",
+      "hits": [
+        "ae4997df42c64e8caa484ad22400b259b7660e508eda58e3a460950fd4d289ed"
+      ],
+      "error": null,
+      "ms": 0.3796,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How many items can profiles fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3316,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "profiles-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_profiles please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3225,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "profiles-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium profiles quota?",
+      "hits": [
+        "cd71645b491ee00dfc32de8733949371192962cb2e1e86bc889325b1efee87ca"
+      ],
+      "error": null,
+      "ms": 0.372,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does profiles support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3238
+    },
+    {
+      "id": "alerts-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the alerts endpoint?",
+      "hits": [
+        "aafddd39ad57b58d88ce2a4b9c701cd74d77634e7e563d8acf1b27552607e52b"
+      ],
+      "error": null,
+      "ms": 0.3754,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How many jobs can alerts run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3314,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "alerts-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "How does validate_alerts work?",
+      "hits": [
+        "49266f060893b214785b5bfd55004be58ec8e6f45ab39dbad91bd9baafdfc65c"
+      ],
+      "error": null,
+      "ms": 0.3475,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the standard alerts quota?",
+      "hits": [
+        "e5cd4f7d6f857ed480ecfebf7b57b1a0022b478437b19bbfc65245ad94aa7c95"
+      ],
+      "error": null,
+      "ms": 0.3577,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does alerts support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3099
+    },
+    {
+      "id": "invoices-exact",
+      "category": "exact",
+      "repeat": 0,
+      "query": "What is the invoices endpoint?",
+      "hits": [
+        "b1862417c26e26047cdeab8b0817c1691754ea0a237b24f88af3429a252c8508"
+      ],
+      "error": null,
+      "ms": 0.3482,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-semantic",
+      "category": "semantic",
+      "repeat": 0,
+      "query": "How often does invoices try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3032,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invoices-python",
+      "category": "python",
+      "repeat": 0,
+      "query": "Show the implementation of validate_invoices please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2938,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invoices-similar",
+      "category": "similar",
+      "repeat": 0,
+      "query": "What is the premium invoices quota?",
+      "hits": [
+        "629aa9afe89ac2af3d1f50cd017292a36acc9b5b92c2b17c843ae4038c75dd01"
+      ],
+      "error": null,
+      "ms": 0.3546,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Does invoices support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3182
+    },
+    {
+      "id": "orders-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the orders endpoint?",
+      "hits": [
+        "a804c6bff374ff2c1800755a4e817e4ca53af4bff78f7c6c802ddfa60a124450"
+      ],
+      "error": null,
+      "ms": 0.3514,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How long does orders keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.4434,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "orders-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_orders work?",
+      "hits": [
+        "d68b78418a6feab3948ef3a3c1a1adebefbaa1e0860da9dd1af8c9dccafb2caa"
+      ],
+      "error": null,
+      "ms": 0.4145,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard orders quota?",
+      "hits": [
+        "025c36076feec41610da98442942d520dc2b96388b316275c90f9c3e6e988af5"
+      ],
+      "error": null,
+      "ms": 0.4065,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does orders support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2975
+    },
+    {
+      "id": "payments-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the payments endpoint?",
+      "hits": [
+        "0ba26ae8ed02016d0e1e29af36a22910251e0172ab1e1b5e8ecbe9dfafa1d021"
+      ],
+      "error": null,
+      "ms": 0.3513,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How long does payments wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2971,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "payments-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_payments please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2958,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "payments-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium payments quota?",
+      "hits": [
+        "23ef72567b005bb77209d45bc7e44cc3a9388c32583b9b212e1ce7a40d2f7839"
+      ],
+      "error": null,
+      "ms": 0.3732,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does payments support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.295
+    },
+    {
+      "id": "shipping-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the shipping endpoint?",
+      "hits": [
+        "154ad3e1f9508b6b0c0f9b70ff74c3394bdbeffa455aafcb7da5a34562c49dd4"
+      ],
+      "error": null,
+      "ms": 0.344,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How many items can shipping fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3005,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "shipping-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_shipping work?",
+      "hits": [
+        "785b696aa46791f1dcce0ef4717cd4b5578212259937abf8d4fb18c3b314de68"
+      ],
+      "error": null,
+      "ms": 0.5179,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard shipping quota?",
+      "hits": [
+        "b06fe026a09926440197d9fa25af9ec0c256a4073e08afbb331ef7f880af81a6"
+      ],
+      "error": null,
+      "ms": 0.5193,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does shipping support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.4023
+    },
+    {
+      "id": "accounts-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the accounts endpoint?",
+      "hits": [
+        "a73e516ed2d56cdc8e80ba26949d6ffafd62cafb9c58d12621fea0a6a927000d"
+      ],
+      "error": null,
+      "ms": 0.5363,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How many jobs can accounts run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.452,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "accounts-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_accounts please",
+      "hits": [],
+      "error": null,
+      "ms": 0.4532,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "accounts-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium accounts quota?",
+      "hits": [
+        "d3e8674c1c3a6f58706c37fb3621884afb3f6fd0b763a985fe327bd4c3f2693f"
+      ],
+      "error": null,
+      "ms": 0.5902,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does accounts support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.5021
+    },
+    {
+      "id": "sessions-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the sessions endpoint?",
+      "hits": [
+        "f7763cd398dcf4b38d3fc2ee30b551e0ccbd034c772ece3a4fe6bd5c11a1540f"
+      ],
+      "error": null,
+      "ms": 0.4815,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How often does sessions try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3986,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "sessions-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_sessions work?",
+      "hits": [
+        "1ed5cc2e082660f0ceb236227e2feab08dd120542622f64a811737c06f26dea5"
+      ],
+      "error": null,
+      "ms": 0.4605,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard sessions quota?",
+      "hits": [
+        "cd3aa1b0f0f7b41309ebf92c8343eaed8f3821edd544979b026b5b40f27e65ba"
+      ],
+      "error": null,
+      "ms": 0.4931,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does sessions support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3921
+    },
+    {
+      "id": "notifications-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the notifications endpoint?",
+      "hits": [
+        "1c07b6f7be4324dff76105844627247044eb80a3c69d741f045d7dabb0e9fdf5"
+      ],
+      "error": null,
+      "ms": 0.4712,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How long does notifications keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3453,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "notifications-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_notifications please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3254,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "notifications-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium notifications quota?",
+      "hits": [
+        "abea96f1015a43f75893a4d9e414f79f752b59afca6b602e5e7c1a04c6885a79"
+      ],
+      "error": null,
+      "ms": 0.3889,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does notifications support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.323
+    },
+    {
+      "id": "gateway-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the gateway endpoint?",
+      "hits": [
+        "a379280e76bbb0d355e91dbcc7a4646074c53169b158572f1787d00b2a9245c2"
+      ],
+      "error": null,
+      "ms": 0.4382,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How long does gateway wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2958,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "gateway-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_gateway work?",
+      "hits": [
+        "8eb162db1ab81c7105fe4749db2193596b80e5004a665d03ae88e6c46135ace0"
+      ],
+      "error": null,
+      "ms": 0.3669,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard gateway quota?",
+      "hits": [
+        "9e7541cf188dfd882040c6297d60cd2e711641c98258a36269ccae24c5cf5703"
+      ],
+      "error": null,
+      "ms": 0.3684,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does gateway support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.294
+    },
+    {
+      "id": "downloads-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the downloads endpoint?",
+      "hits": [
+        "b4a4f7b7108f6006660da00c7ae992871ae0d8def2c7265f7b5012df3c1a3291"
+      ],
+      "error": null,
+      "ms": 0.3781,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How many items can downloads fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3283,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "downloads-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_downloads please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3282,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "downloads-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium downloads quota?",
+      "hits": [
+        "eed809075042343f208531ab5297609abfa3ae1b7e5680f837533cd1d8888e9e"
+      ],
+      "error": null,
+      "ms": 0.4211,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does downloads support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3019
+    },
+    {
+      "id": "mailbox-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the mailbox endpoint?",
+      "hits": [
+        "8b89e52c3a904342c81cd866c162c312dad6d3c67073c4d25c220d146127baa8"
+      ],
+      "error": null,
+      "ms": 0.3471,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How many jobs can mailbox run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.295,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "mailbox-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_mailbox work?",
+      "hits": [
+        "b957a0656dbe61dfc44a755f23d3b247b9570bcbed1a9225d3b5827384892bf6"
+      ],
+      "error": null,
+      "ms": 0.3726,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard mailbox quota?",
+      "hits": [
+        "eadf93fd5b6395129d65cba37cb9f87ac94a255252d06f88d2cf03103929e843"
+      ],
+      "error": null,
+      "ms": 0.3608,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does mailbox support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2954
+    },
+    {
+      "id": "crawler-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the crawler endpoint?",
+      "hits": [
+        "af2d7d6b1618fdf44fc5a25718cda317e842144653c039bb6f8891e38f44b0d6"
+      ],
+      "error": null,
+      "ms": 0.364,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How often does crawler try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3109,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "crawler-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_crawler please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3218,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "crawler-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium crawler quota?",
+      "hits": [
+        "69d1c6b3c8a98d9336ce50bac32f9b5e08b843580222a838ca69281365527988"
+      ],
+      "error": null,
+      "ms": 0.39,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does crawler support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2912
+    },
+    {
+      "id": "indexer-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the indexer endpoint?",
+      "hits": [
+        "c804a745aa2c24167975ad5eeb9c3dec28cf89feb26860bd8b995c0c8369fa07"
+      ],
+      "error": null,
+      "ms": 0.3499,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How long does indexer keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3217,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "indexer-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_indexer work?",
+      "hits": [
+        "579e2f5f04aa30f605328302487fd1a945983a5b7f8c4a4815451598f7b1cc1a"
+      ],
+      "error": null,
+      "ms": 0.3661,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard indexer quota?",
+      "hits": [
+        "5a15a04bc010161c02dc2c330c8a5f1ac60b52bb33a7c8c89a220b392fa0d0c8"
+      ],
+      "error": null,
+      "ms": 0.3541,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does indexer support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2966
+    },
+    {
+      "id": "encoder-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the encoder endpoint?",
+      "hits": [
+        "1cd8d2d90a30faf8fad1dcda4c9e47e527fa23f87cf3fff10aef92161b6a69dc"
+      ],
+      "error": null,
+      "ms": 0.346,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How long does encoder wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2979,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "encoder-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_encoder please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3163,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "encoder-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium encoder quota?",
+      "hits": [
+        "7f5e9608cf8a3799ce91207ea977495a42088fc4465bdc301383c9c3f118ebfa"
+      ],
+      "error": null,
+      "ms": 0.3659,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does encoder support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3155
+    },
+    {
+      "id": "compiler-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the compiler endpoint?",
+      "hits": [
+        "d1711b009c58a089617d8b0bc7bc22d740c68b322d1e096f7acc615a7064950d"
+      ],
+      "error": null,
+      "ms": 0.3481,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How many items can compiler fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3093,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "compiler-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_compiler work?",
+      "hits": [
+        "63dde5f6f06350c79adc6d7d83b306cf5e952c8be9fd0b51cec27b5e8ce86c73"
+      ],
+      "error": null,
+      "ms": 0.3867,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard compiler quota?",
+      "hits": [
+        "4ec1dae07d94ea59597d1ab1e89f2d90eabc233628f86ca8cffee2b428edd594"
+      ],
+      "error": null,
+      "ms": 0.378,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does compiler support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3259
+    },
+    {
+      "id": "calendar-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the calendar endpoint?",
+      "hits": [
+        "8733425e58826d878ef90456ef11db8dbd35d515d2519561f1dd34dc4d00e051"
+      ],
+      "error": null,
+      "ms": 0.3563,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How many jobs can calendar run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2987,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "calendar-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_calendar please",
+      "hits": [],
+      "error": null,
+      "ms": 0.4323,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "calendar-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium calendar quota?",
+      "hits": [
+        "52d9adda14182fa0007b448016cea87c1501f9c19c6c228a2732e3c4133086c0"
+      ],
+      "error": null,
+      "ms": 0.4237,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does calendar support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3993
+    },
+    {
+      "id": "sync-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the sync endpoint?",
+      "hits": [
+        "4654c28e0b9f2ca77fc53a03b0ffb9458b0d603517810dcd51ed43b38f13a3fe"
+      ],
+      "error": null,
+      "ms": 0.3915,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How often does sync try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2985,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "sync-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_sync work?",
+      "hits": [
+        "d96932565f8206f2c892528ae6c6ac910df09040381473311928af85537b4fbd"
+      ],
+      "error": null,
+      "ms": 0.346,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard sync quota?",
+      "hits": [
+        "7bea834b52bb0dcdabdb462b66519769e3926505ddb7339aabdf37a5709b6a83"
+      ],
+      "error": null,
+      "ms": 0.356,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does sync support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2941
+    },
+    {
+      "id": "photos-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the photos endpoint?",
+      "hits": [
+        "f2b22f23c9085933ccc666c78b3f285cbb036368ebb5b3e96037cbb7a82ec385"
+      ],
+      "error": null,
+      "ms": 0.3696,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How long does photos keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3016,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "photos-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_photos please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3019,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "photos-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium photos quota?",
+      "hits": [
+        "5d4bb0c6817b7ca11a795bdac6e4ea77de23414efb846f19ab3ed1e8c645e3ba"
+      ],
+      "error": null,
+      "ms": 0.3754,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does photos support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3342
+    },
+    {
+      "id": "comments-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the comments endpoint?",
+      "hits": [
+        "1dda5bf00ea0bb90f7d3da9645ffcf4e70558479339153881b3053abfd1f3c75"
+      ],
+      "error": null,
+      "ms": 0.4368,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How long does comments wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3152,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "comments-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_comments work?",
+      "hits": [
+        "5c3d72ba406bb28acedd039ef256ad4d472855a992cf1c819882017410e98eed"
+      ],
+      "error": null,
+      "ms": 0.3692,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard comments quota?",
+      "hits": [
+        "98107afea929e0b8e5ffae243df6e76a014423df331daf80fb43bcd08d13c422"
+      ],
+      "error": null,
+      "ms": 0.3583,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does comments support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2908
+    },
+    {
+      "id": "profiles-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the profiles endpoint?",
+      "hits": [
+        "ae4997df42c64e8caa484ad22400b259b7660e508eda58e3a460950fd4d289ed"
+      ],
+      "error": null,
+      "ms": 0.3703,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How many items can profiles fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.297,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "profiles-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_profiles please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3029,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "profiles-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium profiles quota?",
+      "hits": [
+        "cd71645b491ee00dfc32de8733949371192962cb2e1e86bc889325b1efee87ca"
+      ],
+      "error": null,
+      "ms": 0.3653,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does profiles support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3347
+    },
+    {
+      "id": "alerts-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the alerts endpoint?",
+      "hits": [
+        "aafddd39ad57b58d88ce2a4b9c701cd74d77634e7e563d8acf1b27552607e52b"
+      ],
+      "error": null,
+      "ms": 0.4226,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How many jobs can alerts run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3013,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "alerts-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "How does validate_alerts work?",
+      "hits": [
+        "49266f060893b214785b5bfd55004be58ec8e6f45ab39dbad91bd9baafdfc65c"
+      ],
+      "error": null,
+      "ms": 0.3428,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the standard alerts quota?",
+      "hits": [
+        "e5cd4f7d6f857ed480ecfebf7b57b1a0022b478437b19bbfc65245ad94aa7c95"
+      ],
+      "error": null,
+      "ms": 0.3618,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does alerts support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3274
+    },
+    {
+      "id": "invoices-exact",
+      "category": "exact",
+      "repeat": 1,
+      "query": "What is the invoices endpoint?",
+      "hits": [
+        "b1862417c26e26047cdeab8b0817c1691754ea0a237b24f88af3429a252c8508"
+      ],
+      "error": null,
+      "ms": 0.3783,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-semantic",
+      "category": "semantic",
+      "repeat": 1,
+      "query": "How often does invoices try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2961,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invoices-python",
+      "category": "python",
+      "repeat": 1,
+      "query": "Show the implementation of validate_invoices please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2945,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invoices-similar",
+      "category": "similar",
+      "repeat": 1,
+      "query": "What is the premium invoices quota?",
+      "hits": [
+        "629aa9afe89ac2af3d1f50cd017292a36acc9b5b92c2b17c843ae4038c75dd01"
+      ],
+      "error": null,
+      "ms": 0.3628,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Does invoices support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2918
+    },
+    {
+      "id": "orders-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the orders endpoint?",
+      "hits": [
+        "a804c6bff374ff2c1800755a4e817e4ca53af4bff78f7c6c802ddfa60a124450"
+      ],
+      "error": null,
+      "ms": 0.3734,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How long does orders keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3482,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "orders-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_orders work?",
+      "hits": [
+        "d68b78418a6feab3948ef3a3c1a1adebefbaa1e0860da9dd1af8c9dccafb2caa"
+      ],
+      "error": null,
+      "ms": 0.3411,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard orders quota?",
+      "hits": [
+        "025c36076feec41610da98442942d520dc2b96388b316275c90f9c3e6e988af5"
+      ],
+      "error": null,
+      "ms": 0.3569,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orders-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does orders support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.314
+    },
+    {
+      "id": "payments-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the payments endpoint?",
+      "hits": [
+        "0ba26ae8ed02016d0e1e29af36a22910251e0172ab1e1b5e8ecbe9dfafa1d021"
+      ],
+      "error": null,
+      "ms": 0.3475,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How long does payments wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2978,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "payments-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_payments please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2999,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "payments-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium payments quota?",
+      "hits": [
+        "23ef72567b005bb77209d45bc7e44cc3a9388c32583b9b212e1ce7a40d2f7839"
+      ],
+      "error": null,
+      "ms": 0.3537,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "payments-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does payments support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2924
+    },
+    {
+      "id": "shipping-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the shipping endpoint?",
+      "hits": [
+        "154ad3e1f9508b6b0c0f9b70ff74c3394bdbeffa455aafcb7da5a34562c49dd4"
+      ],
+      "error": null,
+      "ms": 0.3714,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How many items can shipping fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.32,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "shipping-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_shipping work?",
+      "hits": [
+        "785b696aa46791f1dcce0ef4717cd4b5578212259937abf8d4fb18c3b314de68"
+      ],
+      "error": null,
+      "ms": 0.4082,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard shipping quota?",
+      "hits": [
+        "b06fe026a09926440197d9fa25af9ec0c256a4073e08afbb331ef7f880af81a6"
+      ],
+      "error": null,
+      "ms": 0.3954,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "shipping-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does shipping support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3123
+    },
+    {
+      "id": "accounts-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the accounts endpoint?",
+      "hits": [
+        "a73e516ed2d56cdc8e80ba26949d6ffafd62cafb9c58d12621fea0a6a927000d"
+      ],
+      "error": null,
+      "ms": 0.3964,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How many jobs can accounts run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3246,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "accounts-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_accounts please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3068,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "accounts-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium accounts quota?",
+      "hits": [
+        "d3e8674c1c3a6f58706c37fb3621884afb3f6fd0b763a985fe327bd4c3f2693f"
+      ],
+      "error": null,
+      "ms": 0.363,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "accounts-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does accounts support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2999
+    },
+    {
+      "id": "sessions-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the sessions endpoint?",
+      "hits": [
+        "f7763cd398dcf4b38d3fc2ee30b551e0ccbd034c772ece3a4fe6bd5c11a1540f"
+      ],
+      "error": null,
+      "ms": 0.3699,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How often does sessions try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3032,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "sessions-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_sessions work?",
+      "hits": [
+        "1ed5cc2e082660f0ceb236227e2feab08dd120542622f64a811737c06f26dea5"
+      ],
+      "error": null,
+      "ms": 0.3752,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard sessions quota?",
+      "hits": [
+        "cd3aa1b0f0f7b41309ebf92c8343eaed8f3821edd544979b026b5b40f27e65ba"
+      ],
+      "error": null,
+      "ms": 0.3581,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sessions-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does sessions support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3128
+    },
+    {
+      "id": "notifications-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the notifications endpoint?",
+      "hits": [
+        "1c07b6f7be4324dff76105844627247044eb80a3c69d741f045d7dabb0e9fdf5"
+      ],
+      "error": null,
+      "ms": 0.357,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How long does notifications keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2921,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "notifications-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_notifications please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2937,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "notifications-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium notifications quota?",
+      "hits": [
+        "abea96f1015a43f75893a4d9e414f79f752b59afca6b602e5e7c1a04c6885a79"
+      ],
+      "error": null,
+      "ms": 0.3649,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "notifications-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does notifications support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.301
+    },
+    {
+      "id": "gateway-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the gateway endpoint?",
+      "hits": [
+        "a379280e76bbb0d355e91dbcc7a4646074c53169b158572f1787d00b2a9245c2"
+      ],
+      "error": null,
+      "ms": 0.3808,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How long does gateway wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3222,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "gateway-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_gateway work?",
+      "hits": [
+        "8eb162db1ab81c7105fe4749db2193596b80e5004a665d03ae88e6c46135ace0"
+      ],
+      "error": null,
+      "ms": 0.3518,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard gateway quota?",
+      "hits": [
+        "9e7541cf188dfd882040c6297d60cd2e711641c98258a36269ccae24c5cf5703"
+      ],
+      "error": null,
+      "ms": 0.3736,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "gateway-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does gateway support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3174
+    },
+    {
+      "id": "downloads-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the downloads endpoint?",
+      "hits": [
+        "b4a4f7b7108f6006660da00c7ae992871ae0d8def2c7265f7b5012df3c1a3291"
+      ],
+      "error": null,
+      "ms": 0.3498,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How many items can downloads fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2978,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "downloads-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_downloads please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3018,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "downloads-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium downloads quota?",
+      "hits": [
+        "eed809075042343f208531ab5297609abfa3ae1b7e5680f837533cd1d8888e9e"
+      ],
+      "error": null,
+      "ms": 0.3554,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "downloads-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does downloads support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2912
+    },
+    {
+      "id": "mailbox-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the mailbox endpoint?",
+      "hits": [
+        "8b89e52c3a904342c81cd866c162c312dad6d3c67073c4d25c220d146127baa8"
+      ],
+      "error": null,
+      "ms": 0.3682,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How many jobs can mailbox run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2964,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "mailbox-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_mailbox work?",
+      "hits": [
+        "b957a0656dbe61dfc44a755f23d3b247b9570bcbed1a9225d3b5827384892bf6"
+      ],
+      "error": null,
+      "ms": 0.3486,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard mailbox quota?",
+      "hits": [
+        "eadf93fd5b6395129d65cba37cb9f87ac94a255252d06f88d2cf03103929e843"
+      ],
+      "error": null,
+      "ms": 0.3706,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "mailbox-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does mailbox support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3646
+    },
+    {
+      "id": "crawler-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the crawler endpoint?",
+      "hits": [
+        "af2d7d6b1618fdf44fc5a25718cda317e842144653c039bb6f8891e38f44b0d6"
+      ],
+      "error": null,
+      "ms": 0.3506,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How often does crawler try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2991,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "crawler-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_crawler please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3037,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "crawler-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium crawler quota?",
+      "hits": [
+        "69d1c6b3c8a98d9336ce50bac32f9b5e08b843580222a838ca69281365527988"
+      ],
+      "error": null,
+      "ms": 0.4068,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "crawler-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does crawler support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3471
+    },
+    {
+      "id": "indexer-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the indexer endpoint?",
+      "hits": [
+        "c804a745aa2c24167975ad5eeb9c3dec28cf89feb26860bd8b995c0c8369fa07"
+      ],
+      "error": null,
+      "ms": 0.3607,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How long does indexer keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2923,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "indexer-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_indexer work?",
+      "hits": [
+        "579e2f5f04aa30f605328302487fd1a945983a5b7f8c4a4815451598f7b1cc1a"
+      ],
+      "error": null,
+      "ms": 0.3445,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard indexer quota?",
+      "hits": [
+        "5a15a04bc010161c02dc2c330c8a5f1ac60b52bb33a7c8c89a220b392fa0d0c8"
+      ],
+      "error": null,
+      "ms": 0.3857,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "indexer-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does indexer support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3855
+    },
+    {
+      "id": "encoder-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the encoder endpoint?",
+      "hits": [
+        "1cd8d2d90a30faf8fad1dcda4c9e47e527fa23f87cf3fff10aef92161b6a69dc"
+      ],
+      "error": null,
+      "ms": 0.357,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How long does encoder wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3099,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "encoder-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_encoder please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2992,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "encoder-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium encoder quota?",
+      "hits": [
+        "7f5e9608cf8a3799ce91207ea977495a42088fc4465bdc301383c9c3f118ebfa"
+      ],
+      "error": null,
+      "ms": 0.3651,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "encoder-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does encoder support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3282
+    },
+    {
+      "id": "compiler-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the compiler endpoint?",
+      "hits": [
+        "d1711b009c58a089617d8b0bc7bc22d740c68b322d1e096f7acc615a7064950d"
+      ],
+      "error": null,
+      "ms": 0.3553,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How many items can compiler fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3438,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "compiler-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_compiler work?",
+      "hits": [
+        "63dde5f6f06350c79adc6d7d83b306cf5e952c8be9fd0b51cec27b5e8ce86c73"
+      ],
+      "error": null,
+      "ms": 0.3679,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard compiler quota?",
+      "hits": [
+        "4ec1dae07d94ea59597d1ab1e89f2d90eabc233628f86ca8cffee2b428edd594"
+      ],
+      "error": null,
+      "ms": 0.3856,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "compiler-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does compiler support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3229
+    },
+    {
+      "id": "calendar-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the calendar endpoint?",
+      "hits": [
+        "8733425e58826d878ef90456ef11db8dbd35d515d2519561f1dd34dc4d00e051"
+      ],
+      "error": null,
+      "ms": 0.3993,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How many jobs can calendar run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2984,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "calendar-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_calendar please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2979,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "calendar-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium calendar quota?",
+      "hits": [
+        "52d9adda14182fa0007b448016cea87c1501f9c19c6c228a2732e3c4133086c0"
+      ],
+      "error": null,
+      "ms": 0.3802,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "calendar-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does calendar support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.291
+    },
+    {
+      "id": "sync-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the sync endpoint?",
+      "hits": [
+        "4654c28e0b9f2ca77fc53a03b0ffb9458b0d603517810dcd51ed43b38f13a3fe"
+      ],
+      "error": null,
+      "ms": 0.3462,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How often does sync try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3004,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "sync-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_sync work?",
+      "hits": [
+        "d96932565f8206f2c892528ae6c6ac910df09040381473311928af85537b4fbd"
+      ],
+      "error": null,
+      "ms": 0.3413,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard sync quota?",
+      "hits": [
+        "7bea834b52bb0dcdabdb462b66519769e3926505ddb7339aabdf37a5709b6a83"
+      ],
+      "error": null,
+      "ms": 0.3706,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "sync-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does sync support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3024
+    },
+    {
+      "id": "photos-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the photos endpoint?",
+      "hits": [
+        "f2b22f23c9085933ccc666c78b3f285cbb036368ebb5b3e96037cbb7a82ec385"
+      ],
+      "error": null,
+      "ms": 0.4062,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How long does photos keep old data?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2942,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "photos-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_photos please",
+      "hits": [],
+      "error": null,
+      "ms": 0.2976,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "photos-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium photos quota?",
+      "hits": [
+        "5d4bb0c6817b7ca11a795bdac6e4ea77de23414efb846f19ab3ed1e8c645e3ba"
+      ],
+      "error": null,
+      "ms": 0.3897,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "photos-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does photos support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3084
+    },
+    {
+      "id": "comments-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the comments endpoint?",
+      "hits": [
+        "1dda5bf00ea0bb90f7d3da9645ffcf4e70558479339153881b3053abfd1f3c75"
+      ],
+      "error": null,
+      "ms": 0.368,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How long does comments wait before giving up?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3089,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "comments-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_comments work?",
+      "hits": [
+        "5c3d72ba406bb28acedd039ef256ad4d472855a992cf1c819882017410e98eed"
+      ],
+      "error": null,
+      "ms": 0.3487,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard comments quota?",
+      "hits": [
+        "98107afea929e0b8e5ffae243df6e76a014423df331daf80fb43bcd08d13c422"
+      ],
+      "error": null,
+      "ms": 0.3903,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "comments-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does comments support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2923
+    },
+    {
+      "id": "profiles-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the profiles endpoint?",
+      "hits": [
+        "ae4997df42c64e8caa484ad22400b259b7660e508eda58e3a460950fd4d289ed"
+      ],
+      "error": null,
+      "ms": 0.3787,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How many items can profiles fit at once?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3613,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "profiles-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_profiles please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3016,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "profiles-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium profiles quota?",
+      "hits": [
+        "cd71645b491ee00dfc32de8733949371192962cb2e1e86bc889325b1efee87ca"
+      ],
+      "error": null,
+      "ms": 0.381,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "profiles-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does profiles support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.296
+    },
+    {
+      "id": "alerts-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the alerts endpoint?",
+      "hits": [
+        "aafddd39ad57b58d88ce2a4b9c701cd74d77634e7e563d8acf1b27552607e52b"
+      ],
+      "error": null,
+      "ms": 0.3477,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How many jobs can alerts run in parallel?",
+      "hits": [],
+      "error": null,
+      "ms": 0.2927,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "alerts-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "How does validate_alerts work?",
+      "hits": [
+        "49266f060893b214785b5bfd55004be58ec8e6f45ab39dbad91bd9baafdfc65c"
+      ],
+      "error": null,
+      "ms": 0.3472,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the standard alerts quota?",
+      "hits": [
+        "e5cd4f7d6f857ed480ecfebf7b57b1a0022b478437b19bbfc65245ad94aa7c95"
+      ],
+      "error": null,
+      "ms": 0.3928,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "alerts-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does alerts support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.29
+    },
+    {
+      "id": "invoices-exact",
+      "category": "exact",
+      "repeat": 2,
+      "query": "What is the invoices endpoint?",
+      "hits": [
+        "b1862417c26e26047cdeab8b0817c1691754ea0a237b24f88af3429a252c8508"
+      ],
+      "error": null,
+      "ms": 0.4362,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-semantic",
+      "category": "semantic",
+      "repeat": 2,
+      "query": "How often does invoices try again after failure?",
+      "hits": [],
+      "error": null,
+      "ms": 0.4138,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invoices-python",
+      "category": "python",
+      "repeat": 2,
+      "query": "Show the implementation of validate_invoices please",
+      "hits": [],
+      "error": null,
+      "ms": 0.3465,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invoices-similar",
+      "category": "similar",
+      "repeat": 2,
+      "query": "What is the premium invoices quota?",
+      "hits": [
+        "629aa9afe89ac2af3d1f50cd017292a36acc9b5b92c2b17c843ae4038c75dd01"
+      ],
+      "error": null,
+      "ms": 0.3806,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "invoices-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Does invoices support biometric authentication?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3342
+    }
+  ],
+  "split": "held",
+  "arm": "original",
+  "passages": 420,
+  "rss_mib": 21.81640625,
+  "cuda_allocated_mib": 0
+}

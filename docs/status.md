@@ -23,3 +23,8 @@
    on reload including the chat template. Export validation found 39/40.
    Protocol, code and training settings were committed at f7ce5df.
    Freeze checksums cover those inputs before held scoring.
+5. Held runs followed freeze commit baa5a9f. All gates passed. Three
+   passes agreed, with p95 ranges of 0.40–0.49 ms original, 205–269 ms
+   prompted and 233–256 ms adapted. Replaying saved queries against a
+   fresh assistant index reproduced the rankings. Advance only to integration
+   testing. Do not reuse these families for another held experiment.

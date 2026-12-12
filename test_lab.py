@@ -71,3 +71,32 @@ class DataTests(unittest.TestCase):
             self.assertRaises(ValueError),
         ):
             gate.read("held", "prompt")
+
+    def test_absent_regression_vetoes_gain(self):
+        from unittest.mock import patch
+
+        import gate
+
+        def fake_read(split, arm):
+            report = {
+                "overall": {"r3": 1, "r5": 1, "mrr10": 1, "p95_ms": 10},
+                "cuda_allocated_mib": 1024,
+            }
+            rows = {}
+            for c in dataset.generate()[1]:
+                if c["split"] != split:
+                    continue
+                row = {"category": c["category"], "hits": []}
+                if c["reference"]:
+                    score = int(arm == "adapted" or c["category"] != "semantic")
+                    row.update(r3=score, mrr10=score)
+                elif arm == "adapted":
+                    row["hits"] = ["irrelevant"]
+                rows[c["id"]] = row
+            return report, rows
+
+        with patch.object(gate, "read", fake_read):
+            result = gate.decide()
+        self.assertTrue(result["checks"]["prompt_gain"])
+        self.assertFalse(result["checks"]["prompt_absent"])
+        self.assertFalse(result["advance"])
