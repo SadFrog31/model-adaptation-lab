@@ -1,0 +1,10 @@
+[
+ ["fold_azimuth","degrees % 360","fold_azimuth","Which device supplied degrees to fold_azimuth?"],
+ ["stitch_glyphs","''.join(glyphs)","Find the body of stitch_glyphs."],
+ ["prune_silt","silt[1:]","Which slice does prune_silt return?"],
+ ["weigh_ingot","ounces * 28.35","weigh_ingot conversion factor?","Which scale supplied ounces to weigh_ingot?"],
+ ["clamp_lumen","min(lumen, 900)","clamp_lumen upper bound"],
+ ["invert_polarity","-charge","Point me to invert_polarity in the source."],
+ ["split_skein","skein.split('/')","split_skein delimiter?","Who maintains split_skein?"],
+ ["pack_rune","ord(rune)","pack_rune","What is the release date of pack_rune?"]
+]
