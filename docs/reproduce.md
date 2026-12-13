@@ -63,6 +63,7 @@ unchanged manifests in a temporary tree with that lock. Direct root checks of
 historical commands use a separate checkout at `eac9a27`.
 
 
+Use the [maintenance checks](maintenance.md) for all new verification.
 The following setup is only for the optional model replay procedures.
 Use a separate clone with uv, a compatible NVIDIA driver and BF16 hardware.
 Git stores hashes only. Downloading the base does not restore the adapter.

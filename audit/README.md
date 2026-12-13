@@ -64,12 +64,13 @@ does not measure final answer correctness or resistance to false evidence.
 
 ## Recheck from the repository root
 
-Use the [original setup](../docs/reproduce.md) through download only.
+For the GPU replay below, use a separate checkout at `eac9a27` with the
+[original setup](../docs/reproduce.md) through download only.
 The first command below also works without weights with the sibling present.
 
 ```bash
 python3 audit_v1.py
-python3 -c "import frozen; frozen.verify()"
+sha256sum -c freeze.sha256
 sha256sum -c model.sha256
 sha256sum -c results/export.sha256
 mkdir -p .local/audit

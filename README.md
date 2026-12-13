@@ -55,6 +55,9 @@ cannot isolate the effect of any single change.
 
 ## Verify the decision
 
+See [dependency maintenance](docs/maintenance.md) for the current lock,
+security review and offline GPU loading check.
+
 From this repository on Linux or WSL, use Python 3.12 with SQLite FTS5,
 Git and the sibling checkout. No GPU, model downloads or training are needed.
 
