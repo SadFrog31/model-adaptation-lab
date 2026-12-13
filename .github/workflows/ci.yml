@@ -1,0 +1,32 @@
+name: CPU replay
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: model-adaptation-lab
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: model-adaptation-lab
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: SadFrog31/local-knowledge-assistant
+          ref: 181b32ad5f1bed7b89449f59c004b058e6a54d61
+          path: local-knowledge-assistant
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install ruff==0.17.7
+      - name: Check code and replay frozen decisions without model dependencies
+        run: |
+          ruff check .
+          python -S -m unittest
+          python -S frozen.py
+          git diff --exit-code
