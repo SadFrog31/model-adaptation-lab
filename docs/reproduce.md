@@ -42,10 +42,9 @@ is a valid outcome. Missing or inconsistent observations raise an error.
 ## Check the supporting evidence
 
 ```bash
-sha256sum -c freeze.sha256
 sha256sum -c v2/freeze.sha256
 python3 audit_v1.py
-python3 robustness.py score | diff - v2/decision.json
+python3 frozen.py | diff - v2/decision.json
 ```
 
 The audit checks template overlap, all saved v1 validation and held rows
@@ -56,6 +55,13 @@ For the separate procedures see [v1 replay](../audit/README.md) and
 [v2 replay](../v2/reproduce.md). Both require the original local export.
 
 ## Historical model setup
+
+The root project now installs maintained dependencies. The original project and
+lock are archived in `historical/`. Both `decision.py` and `frozen.py` check the
+unchanged manifests in a temporary tree with that lock. Direct root checks of
+`freeze.sha256` and the frozen `robustness.py` CLI expect the old lock. For
+historical commands use a separate checkout at `eac9a27`.
+
 
 The following setup is only for the optional model replay procedures.
 Use a separate clone with uv, a compatible NVIDIA driver and BF16 hardware.

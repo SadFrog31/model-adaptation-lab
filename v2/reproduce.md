@@ -6,7 +6,7 @@ No model files are needed to check the published runs.
 
 ```bash
 sha256sum -c v2/freeze.sha256
-python3 robustness.py score | diff - v2/decision.json
+python3 frozen.py | diff - v2/decision.json
 python3 -m unittest -v
 ```
 
@@ -36,6 +36,6 @@ done
 python3 robustness.py score
 ```
 
-Use the original locked environment. Replays can differ in latency.
+These historical commands assume the original locked environment at eac9a27. Replays can differ in latency.
 Inspect per-case queries, ordered hit IDs and the paired comparisons.
 Do not use these now-public cases to select another model or prompt.

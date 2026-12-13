@@ -69,7 +69,7 @@ The first command below also works without weights with the sibling present.
 
 ```bash
 python3 audit_v1.py
-sha256sum -c freeze.sha256
+python3 -c "import frozen; frozen.verify()"
 sha256sum -c model.sha256
 sha256sum -c results/export.sha256
 mkdir -p .local/audit

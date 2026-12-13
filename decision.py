@@ -2,12 +2,12 @@
 
 import json
 import math
-import subprocess
 import tempfile
 from pathlib import Path
 from statistics import mean
 
 import dataset
+import frozen
 import gate
 import lab
 import robustness as v2
@@ -85,8 +85,7 @@ def v1_decision(ev, db, cases):
 
 
 def review():
-    for manifest in ("v2/freeze.sha256", "freeze.sha256"):
-        subprocess.run(["sha256sum", "--quiet", "-c", manifest], check=True)
+    frozen.verify()
     with tempfile.TemporaryDirectory() as work:
         root = Path(work)
         ev = lab.assistant(root)
