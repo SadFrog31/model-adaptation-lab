@@ -77,3 +77,7 @@ while read -r hash path; do
 done < model.sha256
 sha256sum -c model.sha256
 ```
+
+## Review status after numeric validation
+
+The maintained decision.py checks positive finite timings, integer repeat indices, finite v2 score fields and positive finite historical peak allocation. JSON booleans are invalid for these measurements. The original frozen scripts remain historical artifacts. Use `python3 decision.py` for current validation. Rechecking saved observations retained both decisions, including the v2 recommendation to keep the rewriter out of integration. No inference or training was repeated.

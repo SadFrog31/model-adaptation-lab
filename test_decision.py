@@ -6,12 +6,12 @@ from unittest.mock import patch
 import decision
 
 
-def review_with_change(change):
+def review_with_change(change, name="held-adapted.json"):
     read = Path.read_text
 
     def altered(path):
         report = json.loads(read(path))
-        if path.name == "held-adapted.json":
+        if path.name == name:
             change(report)
         return json.dumps(report)
 
@@ -58,3 +58,21 @@ class DecisionTests(unittest.TestCase):
         self.assertFalse(result["checks"]["recall3"])
         self.assertFalse(result["checks"]["original_exact"])
         self.assertFalse(result["advance"])
+
+    def test_numeric_observations(self):
+        for invalid in (True, False, None, float("inf"), float("nan"), 0, -1):
+            with self.subTest(value=invalid), self.assertRaises(ValueError):
+                decision.timings([{"ms": invalid, "repeat": 0}])
+        decision.timings([{"ms": 1, "repeat": 0}, {"ms": 0.25, "repeat": 1}])
+
+    def test_boolean_measurements(self):
+        with self.assertRaises(ValueError):
+            review_with_change(lambda r: r.update(cuda_allocated_mib=True))
+        for field, value in (("ms", True), ("repeat", False), ("r3", True)):
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                review_with_change(
+                    lambda r, field=field, value=value: r["rows"][0].update(
+                        {field: value}
+                    ),
+                    "adapted.json",
+                )

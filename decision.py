@@ -14,8 +14,14 @@ import robustness as v2
 from audit_v1 import require
 
 
+def finite_number(value):
+    return type(value) is int or (type(value) is float and math.isfinite(value))
+
+
 def timings(rows):
-    require(all(math.isfinite(r["ms"]) and r["ms"] > 0 for r in rows), "Invalid timing")
+    for row in rows:
+        require(type(row["repeat"]) is int, "Invalid repeat")
+        require(finite_number(row["ms"]) and row["ms"] > 0, "Invalid timing")
 
 
 def v1_decision(ev, db, cases):
@@ -51,6 +57,7 @@ def v1_decision(ev, db, cases):
     ]
     metrics = ev.summarize(observations)
     peak = report["cuda_allocated_mib"]
+    require(finite_number(peak) and peak > 0, "Invalid peak allocation")
     checks = {
         "recall3": metrics["r3"] >= 0.85,
         "recall5": metrics["r5"] >= 0.90,
@@ -92,6 +99,10 @@ def review():
         for arm in v2.ARMS:
             report = json.loads((v2.ROOT / f"{arm}.json").read_text())
             timings(report["rows"])
+            for row in report["rows"]:
+                for key in ("r1", "r3", "r5", "mrr10"):
+                    if key in row:
+                        require(finite_number(row[key]), "Invalid score")
             stats[arm] = v2.summarize(arm, report, cases, db, ev)
         current = v2.decide(stats)
     return {
