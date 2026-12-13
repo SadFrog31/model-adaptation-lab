@@ -1,4 +1,7 @@
-# Milestone record
+# Historical v1 milestone record
+
+**Superseded by [robustness v2](../v2/README.md). Do not integrate.**
+See the [current review gate](../decision.py) and [verification commands](reproduce.md).
 
 1. Hardware and licensing reviewed. Nonzero LoRA probe changed 377,371
    first-layer q_proj entries. Three greedy outputs agreed across BF16

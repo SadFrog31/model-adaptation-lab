@@ -1,31 +1,68 @@
-# Reproduction
+# Reproduce the decision from saved observations
 
-Use Linux or WSL with Git, curl, uv, Python 3.12 with FTS5, an NVIDIA
-driver compatible with cu128 and BF16 hardware. Run from this repository
-in a disposable clone. Reports are overwritten. Reserve 15 GiB for the
-environment, download cache and checkpoints. Expect timing differences.
-GPU kernels may vary across machines even with the same seed.
-
-## Audit without model downloads
-
-If needed, clone the assistant alongside the lab. Its checkout may remain
-on any branch containing the pinned commit. Only git show reads its blobs.
+Run from the lab root on Linux or WSL with Git, GNU sha256sum and
+Python 3.12 with SQLite FTS5. If the sibling already contains the
+[required commit](https://github.com/SadFrog31/local-knowledge-assistant/tree/181b32ad5f1bed7b89449f59c004b058e6a54d61),
+skip the clone. The lab reads pinned source blobs with git show and
+builds indexes in temporary directories. No branch switch is needed.
 
 ```bash
 git clone https://github.com/SadFrog31/local-knowledge-assistant.git ../local-knowledge-assistant
-sha256sum -c freeze.sha256
+python3 decision.py
 python3 -m unittest -v
-python3 gate.py
 ```
 
-Skip the clone if already present. Tests rebuild the synthetic SQLite
-index, replay saved queries, check passage IDs and scores and verify
-report consistency. They do not rerun inference. To inspect generated
-questions, provenance and reference spans locally, run
+Expect `recommendation` to be `do not integrate`, with
+[`robustness_v2.advance` false](../v2/decision.json) and
+[`historical_v1.advance` true](../results/decision.json). Successful
+execution means the records were processed. A failed integration criterion
+is a valid outcome. Missing or inconsistent observations raise an error.
+
+## What the gate verifies
+
+- [decision.py](../decision.py) verifies both checksum manifests. It checks
+  case order, repeat stability, execution errors and positive finite timings.
+  It never loads a model or reads either published decision to decide.
+- **Historical v1** uses the frozen reader for row alignment only. The
+  review gate reconstructs relevance from the indexed reference spans,
+  checks each stable ranking against its saved query, and recalculates
+  recall, reciprocal rank, paired changes and unsupported retrieval.
+  It pools recorded times across repeats for nearest-rank p95. The CUDA
+  peak is a process observation in the [adapted log](../results/held-adapted.json),
+  so it cannot be derived from query rows.
+- **Robustness v2** uses the [frozen scorer](../robustness.py). It replays
+  each saved query, rejects inconsistent ranks or per-case metrics and
+  aggregates verified rows under the [v2 rules](../v2/protocol.md).
+  Only this decision controls the recommendation.
+- The [historical gate](../gate.py) is part of the [v1 freeze](../freeze.sha256).
+  Its standalone command trusts stored summaries. Use `decision.py` for
+  review. [Tests](../test_decision.py) alter summaries, scores, timings and
+  misses in memory and compare the unmodified decisions to both publications.
+
+## Check the supporting evidence
 
 ```bash
-python3 -c 'import dataset,json; print(json.dumps(dataset.generate()[1],indent=2))'
+sha256sum -c freeze.sha256
+sha256sum -c v2/freeze.sha256
+python3 audit_v1.py
+python3 robustness.py score | diff - v2/decision.json
 ```
+
+The audit checks template overlap, all saved v1 validation and held rows
+and agreement with their summaries. The diff should be empty. Neither
+command measures fresh latency or regenerates rewrites. The recorded
+[GPU replay](../audit/report.json) also checked fresh v1 inference.
+For the separate procedures see [v1 replay](../audit/README.md) and
+[v2 replay](../v2/reproduce.md). Both require the original local export.
+
+## Historical model setup
+
+The following setup is only for the optional model replay procedures.
+Use a separate clone with uv, a compatible NVIDIA driver and BF16 hardware.
+Git stores hashes only. Downloading the base does not restore the adapter.
+See the [original experiment instructions](https://github.com/SadFrog31/model-adaptation-lab/blob/3ab9923/docs/reproduce.md)
+for training provenance. Those historical commands overwrite result files.
+Both public datasets are spent for future model selection.
 
 ## Download once
 
@@ -40,29 +77,3 @@ while read -r hash path; do
 done < model.sha256
 sha256sum -c model.sha256
 ```
-
-## Run offline
-
-```bash
-set -eu
-.venv/bin/python model.py > results/probe.json
-for arm in original prompt; do
-  .venv/bin/python lab.py validation "$arm"
-done
-python3 -c 'import gate; print(gate.pilot())'
-timeout 900 .venv/bin/python train.py
-.venv/bin/python lab.py validation adapted
-sha256sum -c freeze.sha256
-sha256sum .local/merged/* > results/export.sha256
-for arm in original prompt adapted; do
-  .venv/bin/python lab.py held "$arm"
-done
-python3 gate.py > results/decision.json
-python3 -m unittest -v
-cat results/decision.json
-```
-
-The recorded export hashes identify the original local files. A new run
-may differ. Inspect the raw queries and paired results before interpreting
-any change. The held split is now public and spent. Use fresh data for
-future model or prompt selection.

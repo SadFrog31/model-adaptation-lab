@@ -53,7 +53,10 @@ validation weakness is that v1 gate.read checks row order, errors and
 stable outputs but trusts stored scores and summary metrics
 for the decision. For example, changing only overall recall can change
 a gate without changing any hit. The independent recalculation found no
-such discrepancy. The original runner also allows overwriting its reports.
+such discrepancy. The [current review gate](../decision.py) derives the
+historical decision from the recorded observations and uses v2 for the
+integration recommendation. See [verification commands](../docs/reproduce.md).
+The original runner also allows overwriting its reports.
 This audit writes elsewhere. V2 rebuilds scores before deciding and refuses
 to overwrite measured arms. Repeated language, trivial negatives and a
 single labeled passage per positive are dataset limitations. The result
