@@ -52,3 +52,62 @@ class RobustnessTests(unittest.TestCase):
         self.assertTrue(v2.decide(stats)["advance"])
         a["exposure"] = ["missing"]
         self.assertFalse(v2.decide(stats)["advance"])
+
+    def test_inference_boundary(self):
+        with tempfile.TemporaryDirectory() as work:
+            tmp = Path(work)
+            ev = lab.assistant(tmp)
+            db, cases, known = dataset.prepare(tmp, ev.index)
+            seen = []
+
+            def spy(question):
+                seen.append(question)
+                return question
+
+            case = cases[0] | {
+                "target": "GOLD_CANARY",
+                "id": "ID_CANARY",
+                "reference": "REF_CANARY",
+            }
+            lab.measure([case], db, known, ev, spy)
+            self.assertEqual(seen, [case["question"]] * 3)
+
+    def test_v1_summary_trust(self):
+        import json
+        from unittest.mock import patch
+
+        import gate
+
+        original = Path.read_text
+
+        def altered(path):
+            raw = original(path)
+            if path.name != "held-adapted.json":
+                return raw
+            report = json.loads(raw)
+            report["overall"]["r3"] = 0
+            return json.dumps(report)
+
+        self.assertTrue(gate.decide()["advance"])
+        with patch.object(Path, "read_text", altered):
+            self.assertFalse(gate.decide()["advance"])
+
+    def test_v2_replay_and_tamper(self):
+        import json
+
+        if not (v2.ROOT / "decision.json").is_file():
+            self.skipTest("No completed v2 report")
+        with tempfile.TemporaryDirectory() as work:
+            tmp = Path(work)
+            ev = lab.assistant(tmp)
+            db, cases, _ = v2.prepare(tmp, ev)
+            stats = {}
+            for arm in v2.ARMS:
+                report = json.loads((v2.ROOT / f"{arm}.json").read_text())
+                stats[arm] = v2.summarize(arm, report, cases, db, ev)
+                report["rows"][0]["r3"] = 2
+                with self.assertRaisesRegex(ValueError, "metric mismatch"):
+                    v2.summarize(arm, report, cases, db, ev)
+            self.assertEqual(
+                v2.decide(stats), json.loads((v2.ROOT / "decision.json").read_text())
+            )

@@ -1,0 +1,62 @@
+# Robustness v2 — pause integration
+
+The unchanged LoRA model recovered three more clear requests than original
+search, all requests for Python definitions. It missed every new paraphrase
+and sent three unsupported requests to potentially misleading evidence.
+**Keep original retrieval in the assistant.** Its paraphrase misses remain
+a real limitation. Neither rewrite strategy clears the integration criteria.
+
+[Preregistration](protocol.md) · [Decision and paired IDs](decision.json) ·
+[Replay instructions](reproduce.md) · [V1 audit](../audit/README.md)
+
+## Results
+
+Cases, metrics, thresholds, export manifest and runner were frozen at
+[3df413d](https://github.com/SadFrog31/model-adaptation-lab/commit/3df413d)
+before executing any v2 query. Three runs per arm agreed on every rewrite
+and ranking with no execution errors. The scorer replayed all 540 searches.
+Only the 32 clear requests contribute to recall and MRR. Latency pools
+180 observations per arm across all 60 requests.
+
+| Query log | R@1 | R@3 | R@5 | MRR@10 | p50 / p95 ms |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Original](original.json) | 14/32 | 14/32 | 14/32 | .4375 | 0.34 / 0.49 |
+| [Prompted](prompt.json) | 11/32 | 13/32 | 13/32 | .3750 | 177.53 / 314.38 |
+| [Adapted](adapted.json) | 15/32 | 17/32 | 17/32 | .5000 | 184.53 / 302.66 |
+
+| Method | Direct @3 | Paraphrase @3 | Code @3 | Both interpretations @3 | Unsupported with hits ↓ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original | 12/12 | 0/12 | 2/8 | 6/12 | 0/16 |
+| Prompted | 7/12 | 2/12 | 4/8 | 7/12 | 5/16 |
+| Adapted | 12/12 | 0/12 | 5/8 | 6/12 | 3/16 |
+
+No ambiguous query returned exactly one relevant section. The remaining
+queries missed both. Empty retrieval on unsupported requests was 16, 11
+and 13 respectively. A nonempty result bypasses the early no-hit shortcut.
+Whether a downstream model would decline to answer remains unknown.
+
+## Where the score came from
+
+- Against original search the adapter won 3, lost 0 and tied 29 clear cases.
+  “Find the body of stitch_glyphs.” became `stitch_glyphs`. Strict AND
+  matching then found the definition. Prompting produced `stitch_glyph_body`.
+- Against prompting the adapter won 6, lost 2 and tied 24. Five wins were
+  direct lookups original search already solved. Prompting found the orchid
+  and pigment paraphrases using just `spray` and `water`. Broad terms can
+  succeed by chance in a small corpus. The adapter lost both.
+- Even a top-three hit can hide lost specificity. For the hikers' permit
+  the adapter dropped “hikers” and returned the guide section first.
+  On “Who maintains split_skein?” it kept only the identifier. The source
+  contains an implementation and no maintainer. On the other two unsupported
+  matches the documents omit the inspection hour and permit price.
+- The adapted model passed latency and net-gain thresholds. Its 53.1%
+  recall at three and five, .50 MRR, 6/12 full ambiguous coverage and
+  3/16 unsupported exposures fail the absolute gates. It also trails
+  prompting on ambiguity and original search on unsupported exposure.
+
+These are descriptive results from a small authored challenge. V2 changes
+the corpus, language and task mix together, so it cannot isolate causes
+or estimate production performance. Code cases are especially easy to
+retrieve once the identifier survives. Any later integration decision
+needs independent queries and explicit answer-level abstention testing.
+No training, prompt edits, external inference or sibling changes occurred.

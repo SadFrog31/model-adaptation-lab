@@ -1,15 +1,29 @@
 # Model Adaptation Lab
 
-**Can a small local model turn a question into better search terms?** On
-this synthetic benchmark, adapting Qwen2.5 0.5B recovered 26 passages
-that the same model missed with a five-example prompt. Both models took
-about a quarter of a second at p95. Plain SQLite took less than a millisecond.
+**Pause integration.** A local Qwen2.5 0.5B LoRA model found 80/80
+passages in the original experiment. It reproduced that result, then missed
+all 12 unfamiliar paraphrases on a separately frozen challenge.
 
-**Decision — advance the exported model to integration testing. Keep the
-current assistant unchanged.** All [frozen checks](results/decision.json)
-passed. The test measures new service names in familiar question templates.
-Production adoption needs a fresh test with independently written queries,
-more varied missing information and the answer model running alongside it.
+| Robustness v2 | Clear hits @3 | Both interpretations @3 | Unsupported queries with hits ↓ | p95 |
+| --- | ---: | ---: | ---: | ---: |
+| Original search | 14/32 | 6/12 | 0/16 | 0.49 ms |
+| Prompted rewrite | 13/32 | 7/12 | 5/16 | 314 ms |
+| Adapted rewrite | 17/32 | 6/12 | 3/16 | 303 ms |
+
+The adapter's three gains over original search came from preserving Python
+identifiers. The same behavior turned “Who maintains split_skein?” into
+a lookup for the function, even though its source gives no maintainer.
+Keep the assistant unchanged.
+
+[Robustness results](v2/README.md) · [Frozen decision rules](v2/protocol.md) ·
+[Reproduce v2](v2/reproduce.md) · [Audit of 3ab9923](audit/README.md)
+
+## Original experiment (v1)
+
+The first experiment cleared its [integration screening criteria](results/decision.json).
+The audit reproduced every adapted rewrite and ranking. All 11 question
+patterns and 10 target patterns crossed splits after masking service names.
+The v2 decision above supersedes the original recommendation.
 
 [Reproduce or audit](docs/reproduce.md) · [Experiment design](docs/protocol.md) ·
 [Hardware and licensing](docs/feasibility.md) · [Run record](docs/status.md)
@@ -26,7 +40,7 @@ Rewriting can also break a working query. The prompt changed “What is
 the standard alerts quota?” into `alerts limit`, retrieving the concurrency
 section. Original search and the adapted rewrite both found the quota.
 
-## Held-out results
+## V1 held-out results
 
 80 answerable questions and 20 absent questions across 20 service families.
 Each link opens the complete query log. RSS and CUDA are separate peak

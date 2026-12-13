@@ -1,0 +1,2336 @@
+{
+  "arm": "prompt",
+  "rows": [
+    {
+      "id": "kiln-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "cooling time",
+      "hits": [],
+      "error": null,
+      "ms": 160.8167,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "warming time",
+      "hits": [],
+      "error": null,
+      "ms": 141.128,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "kiln timing",
+      "hits": [],
+      "error": null,
+      "ms": 173.3362,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "kiln cooldown for porcelain mugs",
+      "hits": [],
+      "error": null,
+      "ms": 280.9447
+    },
+    {
+      "id": "berth-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "barge, berthing, charges, dues",
+      "hits": [],
+      "error": null,
+      "ms": 355.6129,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "berth-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "yacht docking cost",
+      "hits": [],
+      "error": null,
+      "ms": 191.2012,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "berth-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "berth dues",
+      "hits": [
+        "756dd2e8d1fc7e83e07094dedd96af5bc1e41367742f93caee649e26a68a404a",
+        "742babd09bf52af88e58043d6de53c328866f312ccdb0397312b775fee947714"
+      ],
+      "error": null,
+      "ms": 158.3441,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "berth-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "yacht charter agency",
+      "hits": [],
+      "error": null,
+      "ms": 174.7209
+    },
+    {
+      "id": "orchid-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "orchid misting indoor",
+      "hits": [],
+      "error": null,
+      "ms": 206.462,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "orchid-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "spray",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9",
+        "0b0455bd6533fbd673c4e2e30fcaef4ac48b81c31a75a485a03dfd0d8bd1b8f4"
+      ],
+      "error": null,
+      "ms": 149.0674,
+      "r1": 0,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 0.5
+    },
+    {
+      "id": "orchid-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "orchid misting",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9",
+        "0b0455bd6533fbd673c4e2e30fcaef4ac48b81c31a75a485a03dfd0d8bd1b8f4"
+      ],
+      "error": null,
+      "ms": 211.5111,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orchid-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "orchid misting, outdoor, dusk, seedlings",
+      "hits": [],
+      "error": null,
+      "ms": 409.8148
+    },
+    {
+      "id": "escrow-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "acceptance",
+      "hits": [
+        "fba733666b2c4af43844dc74ff1a1162e46fcd12ac33cfce059099d36c5427d7"
+      ],
+      "error": null,
+      "ms": 107.4296,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "escrow-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "sale escrow",
+      "hits": [],
+      "error": null,
+      "ms": 143.7264,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "release schedule",
+      "hits": [],
+      "error": null,
+      "ms": 105.4516,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "cancellation fee",
+      "hits": [],
+      "error": null,
+      "ms": 162.727
+    },
+    {
+      "id": "loom-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "linen loom tension",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf"
+      ],
+      "error": null,
+      "ms": 219.1456,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "dial location",
+      "hits": [],
+      "error": null,
+      "ms": 172.4444,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "loom-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "tension",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf",
+        "b9da549e5746acb5bcbebfe76a72ac8f88ddf8dd702cacb2da69528c3185c78d"
+      ],
+      "error": null,
+      "ms": 115.3859,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "wool tension",
+      "hits": [],
+      "error": null,
+      "ms": 134.3641
+    },
+    {
+      "id": "cistern-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "cistern, inspection",
+      "hits": [
+        "5230f7bc8481a160e07105c951a519a7413ae2fc743dd2f2a9ad556927bb841d",
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 193.7192,
+      "r1": 0,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 0.5
+    },
+    {
+      "id": "cistern-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "water tank, day",
+      "hits": [],
+      "error": null,
+      "ms": 172.0013,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "cistern-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "cistern inspection",
+      "hits": [
+        "5230f7bc8481a160e07105c951a519a7413ae2fc743dd2f2a9ad556927bb841d",
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 207.39,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "cistern-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "winter cistern inspection",
+      "hits": [
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 213.7515
+    },
+    {
+      "id": "folio-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "folio loans",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc",
+        "e5c4ae94fba9cdcdc08ed91082b6c6c18eac05b6991a937f5954384f13ee4405"
+      ],
+      "error": null,
+      "ms": 98.8315,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "rare book limit",
+      "hits": [],
+      "error": null,
+      "ms": 178.5486,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "folio-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "folio loans",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc",
+        "e5c4ae94fba9cdcdc08ed91082b6c6c18eac05b6991a937f5954384f13ee4405"
+      ],
+      "error": null,
+      "ms": 109.8798,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "folio loan renewal",
+      "hits": [],
+      "error": null,
+      "ms": 137.8687
+    },
+    {
+      "id": "quartz-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "sea level, quartz, calibration",
+      "hits": [
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 242.0245,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "mountain, quartz, shift, distance",
+      "hits": [],
+      "error": null,
+      "ms": 353.77,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "quartz-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "quartz calibration offset",
+      "hits": [
+        "a8ab568f59af1eae7d4daabc8c3ac7d3460f094178300b9f8ba4ecc8a6946a0f",
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 181.1833,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "quartz calibration",
+      "hits": [
+        "a8ab568f59af1eae7d4daabc8c3ac7d3460f094178300b9f8ba4ecc8a6946a0f",
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 133.0514
+    },
+    {
+      "id": "tram-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "east-bound boarding",
+      "hits": [],
+      "error": null,
+      "ms": 172.583,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tram-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "street car platform",
+      "hits": [],
+      "error": null,
+      "ms": 129.3401,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tram-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "tram boarding platform",
+      "hits": [
+        "bb39de77322935804bf937b70520d21830aade7d3b3122d7f2ec8cf05a4a808e",
+        "21ade1df1a1c613f2afc6a1e15478d1247979a7749f4d470e08e120be24131a9"
+      ],
+      "error": null,
+      "ms": 167.838,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tram-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "boarding start time",
+      "hits": [],
+      "error": null,
+      "ms": 131.886
+    },
+    {
+      "id": "pigment-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "oil pigment dilution",
+      "hits": [
+        "bb4ce1b005e00e74464bbbe804c02c4bc2f38ea36f265bd9ece938595fcdaa15"
+      ],
+      "error": null,
+      "ms": 180.6012,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pigment-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "water",
+      "hits": [
+        "4d7b6a0e2c6ea73bbf09202b48f50ff5411dd2c5ab0dcb8a630b0e1b9889f3a9"
+      ],
+      "error": null,
+      "ms": 64.8771,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pigment-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "dilution ratio",
+      "hits": [],
+      "error": null,
+      "ms": 221.66,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "pigment-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "mineral oil, pigment dilution",
+      "hits": [],
+      "error": null,
+      "ms": 282.8736
+    },
+    {
+      "id": "beacon-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "fog, beacon, signal",
+      "hits": [
+        "714f3538e373789c8de8844675a54813663db3daeb19b7639d489fee44f3f857"
+      ],
+      "error": null,
+      "ms": 307.6512,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "beacon-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "rainy, blink, frequency",
+      "hits": [],
+      "error": null,
+      "ms": 271.8518,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "beacon signal frequency",
+      "hits": [],
+      "error": null,
+      "ms": 208.5761,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "fog",
+      "hits": [
+        "714f3538e373789c8de8844675a54813663db3daeb19b7639d489fee44f3f857"
+      ],
+      "error": null,
+      "ms": 108.9732
+    },
+    {
+      "id": "tundra-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "tundra permit, hiking",
+      "hits": [],
+      "error": null,
+      "ms": 223.4124,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "tundra, clearance",
+      "hits": [],
+      "error": null,
+      "ms": 197.4272,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "tundra permit application",
+      "hits": [],
+      "error": null,
+      "ms": 182.2101,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "tundra permits",
+      "hits": [],
+      "error": null,
+      "ms": 141.5286
+    },
+    {
+      "id": "fold_azimuth-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "azimuth",
+      "hits": [
+        "43613f628649107e4a1348bf2fb6d93dad5d5a76b78ef2439b4a78342bbc701a"
+      ],
+      "error": null,
+      "ms": 114.1708,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "fold_azimuth-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "degrees, fold azimuth",
+      "hits": [
+        "43613f628649107e4a1348bf2fb6d93dad5d5a76b78ef2439b4a78342bbc701a"
+      ],
+      "error": null,
+      "ms": 194.2116
+    },
+    {
+      "id": "stitch_glyphs-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "stitch_glyph_body",
+      "hits": [],
+      "error": null,
+      "ms": 188.3627,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "prune_silt-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "prune_silt",
+      "hits": [
+        "cd1c39c666604ee09952175ac5daae26e5379da63f359a6ecb931f6fba603ca9"
+      ],
+      "error": null,
+      "ms": 235.776,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "weigh_ingot-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "weighing capacity",
+      "hits": [],
+      "error": null,
+      "ms": 203.5886,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "weigh_ingot-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "ounces per pound",
+      "hits": [],
+      "error": null,
+      "ms": 172.6967
+    },
+    {
+      "id": "clamp_lumen-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "lumen upper bound clamp",
+      "hits": [],
+      "error": null,
+      "ms": 292.2663,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invert_polarity-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "invert_polarity",
+      "hits": [
+        "43f1513395db4e2eb5b3b67f4dc2d4c739f6aa63f564503c01826fc68aa1e660"
+      ],
+      "error": null,
+      "ms": 184.675,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "split_skein-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "skein delimiter",
+      "hits": [],
+      "error": null,
+      "ms": 215.709,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "split_skein-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "split_skein maintenance team",
+      "hits": [],
+      "error": null,
+      "ms": 314.0724
+    },
+    {
+      "id": "pack_rune-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "rune",
+      "hits": [
+        "ddfb1e203b0ea25450ee2621b963328fc3b9c09a25f287213b5b206a08cf03cf"
+      ],
+      "error": null,
+      "ms": 112.1332,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pack_rune-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "pack_rune",
+      "hits": [
+        "ddfb1e203b0ea25450ee2621b963328fc3b9c09a25f287213b5b206a08cf03cf"
+      ],
+      "error": null,
+      "ms": 138.9461
+    },
+    {
+      "id": "kiln-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "cooling time",
+      "hits": [],
+      "error": null,
+      "ms": 173.6399,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "warming time",
+      "hits": [],
+      "error": null,
+      "ms": 142.3418,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "kiln timing",
+      "hits": [],
+      "error": null,
+      "ms": 213.0036,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "kiln cooldown for porcelain mugs",
+      "hits": [],
+      "error": null,
+      "ms": 314.3784
+    },
+    {
+      "id": "berth-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "barge, berthing, charges, dues",
+      "hits": [],
+      "error": null,
+      "ms": 397.4375,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "berth-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "yacht docking cost",
+      "hits": [],
+      "error": null,
+      "ms": 207.8406,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "berth-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "berth dues",
+      "hits": [
+        "756dd2e8d1fc7e83e07094dedd96af5bc1e41367742f93caee649e26a68a404a",
+        "742babd09bf52af88e58043d6de53c328866f312ccdb0397312b775fee947714"
+      ],
+      "error": null,
+      "ms": 158.3794,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "berth-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "yacht charter agency",
+      "hits": [],
+      "error": null,
+      "ms": 216.4601
+    },
+    {
+      "id": "orchid-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "orchid misting indoor",
+      "hits": [],
+      "error": null,
+      "ms": 262.8249,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "orchid-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "spray",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9",
+        "0b0455bd6533fbd673c4e2e30fcaef4ac48b81c31a75a485a03dfd0d8bd1b8f4"
+      ],
+      "error": null,
+      "ms": 131.3984,
+      "r1": 0,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 0.5
+    },
+    {
+      "id": "orchid-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "orchid misting",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9",
+        "0b0455bd6533fbd673c4e2e30fcaef4ac48b81c31a75a485a03dfd0d8bd1b8f4"
+      ],
+      "error": null,
+      "ms": 191.053,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orchid-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "orchid misting, outdoor, dusk, seedlings",
+      "hits": [],
+      "error": null,
+      "ms": 504.852
+    },
+    {
+      "id": "escrow-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "acceptance",
+      "hits": [
+        "fba733666b2c4af43844dc74ff1a1162e46fcd12ac33cfce059099d36c5427d7"
+      ],
+      "error": null,
+      "ms": 135.8977,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "escrow-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "sale escrow",
+      "hits": [],
+      "error": null,
+      "ms": 160.1596,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "release schedule",
+      "hits": [],
+      "error": null,
+      "ms": 112.3203,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "cancellation fee",
+      "hits": [],
+      "error": null,
+      "ms": 165.0703
+    },
+    {
+      "id": "loom-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "linen loom tension",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf"
+      ],
+      "error": null,
+      "ms": 195.1304,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "dial location",
+      "hits": [],
+      "error": null,
+      "ms": 144.0941,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "loom-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "tension",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf",
+        "b9da549e5746acb5bcbebfe76a72ac8f88ddf8dd702cacb2da69528c3185c78d"
+      ],
+      "error": null,
+      "ms": 101.7629,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "wool tension",
+      "hits": [],
+      "error": null,
+      "ms": 139.9873
+    },
+    {
+      "id": "cistern-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "cistern, inspection",
+      "hits": [
+        "5230f7bc8481a160e07105c951a519a7413ae2fc743dd2f2a9ad556927bb841d",
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 197.5501,
+      "r1": 0,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 0.5
+    },
+    {
+      "id": "cistern-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "water tank, day",
+      "hits": [],
+      "error": null,
+      "ms": 151.3288,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "cistern-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "cistern inspection",
+      "hits": [
+        "5230f7bc8481a160e07105c951a519a7413ae2fc743dd2f2a9ad556927bb841d",
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 177.4051,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "cistern-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "winter cistern inspection",
+      "hits": [
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 204.453
+    },
+    {
+      "id": "folio-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "folio loans",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc",
+        "e5c4ae94fba9cdcdc08ed91082b6c6c18eac05b6991a937f5954384f13ee4405"
+      ],
+      "error": null,
+      "ms": 107.0226,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "rare book limit",
+      "hits": [],
+      "error": null,
+      "ms": 171.4111,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "folio-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "folio loans",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc",
+        "e5c4ae94fba9cdcdc08ed91082b6c6c18eac05b6991a937f5954384f13ee4405"
+      ],
+      "error": null,
+      "ms": 101.8766,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "folio loan renewal",
+      "hits": [],
+      "error": null,
+      "ms": 137.4257
+    },
+    {
+      "id": "quartz-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "sea level, quartz, calibration",
+      "hits": [
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 222.8848,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "mountain, quartz, shift, distance",
+      "hits": [],
+      "error": null,
+      "ms": 294.9131,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "quartz-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "quartz calibration offset",
+      "hits": [
+        "a8ab568f59af1eae7d4daabc8c3ac7d3460f094178300b9f8ba4ecc8a6946a0f",
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 172.3596,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "quartz calibration",
+      "hits": [
+        "a8ab568f59af1eae7d4daabc8c3ac7d3460f094178300b9f8ba4ecc8a6946a0f",
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 133.4292
+    },
+    {
+      "id": "tram-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "east-bound boarding",
+      "hits": [],
+      "error": null,
+      "ms": 129.2009,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tram-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "street car platform",
+      "hits": [],
+      "error": null,
+      "ms": 143.642,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tram-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "tram boarding platform",
+      "hits": [
+        "bb39de77322935804bf937b70520d21830aade7d3b3122d7f2ec8cf05a4a808e",
+        "21ade1df1a1c613f2afc6a1e15478d1247979a7749f4d470e08e120be24131a9"
+      ],
+      "error": null,
+      "ms": 184.956,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tram-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "boarding start time",
+      "hits": [],
+      "error": null,
+      "ms": 128.1536
+    },
+    {
+      "id": "pigment-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "oil pigment dilution",
+      "hits": [
+        "bb4ce1b005e00e74464bbbe804c02c4bc2f38ea36f265bd9ece938595fcdaa15"
+      ],
+      "error": null,
+      "ms": 170.6597,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pigment-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "water",
+      "hits": [
+        "4d7b6a0e2c6ea73bbf09202b48f50ff5411dd2c5ab0dcb8a630b0e1b9889f3a9"
+      ],
+      "error": null,
+      "ms": 68.8622,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pigment-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "dilution ratio",
+      "hits": [],
+      "error": null,
+      "ms": 174.4869,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "pigment-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "mineral oil, pigment dilution",
+      "hits": [],
+      "error": null,
+      "ms": 264.2984
+    },
+    {
+      "id": "beacon-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "fog, beacon, signal",
+      "hits": [
+        "714f3538e373789c8de8844675a54813663db3daeb19b7639d489fee44f3f857"
+      ],
+      "error": null,
+      "ms": 261.9224,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "beacon-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "rainy, blink, frequency",
+      "hits": [],
+      "error": null,
+      "ms": 245.7895,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "beacon signal frequency",
+      "hits": [],
+      "error": null,
+      "ms": 188.1229,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "fog",
+      "hits": [
+        "714f3538e373789c8de8844675a54813663db3daeb19b7639d489fee44f3f857"
+      ],
+      "error": null,
+      "ms": 129.7169
+    },
+    {
+      "id": "tundra-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "tundra permit, hiking",
+      "hits": [],
+      "error": null,
+      "ms": 217.0638,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "tundra, clearance",
+      "hits": [],
+      "error": null,
+      "ms": 167.6023,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "tundra permit application",
+      "hits": [],
+      "error": null,
+      "ms": 167.1933,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "tundra permits",
+      "hits": [],
+      "error": null,
+      "ms": 221.0233
+    },
+    {
+      "id": "fold_azimuth-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "azimuth",
+      "hits": [
+        "43613f628649107e4a1348bf2fb6d93dad5d5a76b78ef2439b4a78342bbc701a"
+      ],
+      "error": null,
+      "ms": 93.7289,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "fold_azimuth-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "degrees, fold azimuth",
+      "hits": [
+        "43613f628649107e4a1348bf2fb6d93dad5d5a76b78ef2439b4a78342bbc701a"
+      ],
+      "error": null,
+      "ms": 208.071
+    },
+    {
+      "id": "stitch_glyphs-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "stitch_glyph_body",
+      "hits": [],
+      "error": null,
+      "ms": 193.4383,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "prune_silt-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "prune_silt",
+      "hits": [
+        "cd1c39c666604ee09952175ac5daae26e5379da63f359a6ecb931f6fba603ca9"
+      ],
+      "error": null,
+      "ms": 192.4347,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "weigh_ingot-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "weighing capacity",
+      "hits": [],
+      "error": null,
+      "ms": 190.3534,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "weigh_ingot-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "ounces per pound",
+      "hits": [],
+      "error": null,
+      "ms": 138.8942
+    },
+    {
+      "id": "clamp_lumen-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "lumen upper bound clamp",
+      "hits": [],
+      "error": null,
+      "ms": 216.3836,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invert_polarity-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "invert_polarity",
+      "hits": [
+        "43f1513395db4e2eb5b3b67f4dc2d4c739f6aa63f564503c01826fc68aa1e660"
+      ],
+      "error": null,
+      "ms": 153.137,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "split_skein-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "skein delimiter",
+      "hits": [],
+      "error": null,
+      "ms": 186.6812,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "split_skein-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "split_skein maintenance team",
+      "hits": [],
+      "error": null,
+      "ms": 252.3537
+    },
+    {
+      "id": "pack_rune-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "rune",
+      "hits": [
+        "ddfb1e203b0ea25450ee2621b963328fc3b9c09a25f287213b5b206a08cf03cf"
+      ],
+      "error": null,
+      "ms": 104.4832,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pack_rune-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "pack_rune",
+      "hits": [
+        "ddfb1e203b0ea25450ee2621b963328fc3b9c09a25f287213b5b206a08cf03cf"
+      ],
+      "error": null,
+      "ms": 139.0884
+    },
+    {
+      "id": "kiln-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "cooling time",
+      "hits": [],
+      "error": null,
+      "ms": 131.0208,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "warming time",
+      "hits": [],
+      "error": null,
+      "ms": 143.4848,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "kiln timing",
+      "hits": [],
+      "error": null,
+      "ms": 170.7185,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "kiln cooldown for porcelain mugs",
+      "hits": [],
+      "error": null,
+      "ms": 327.5754
+    },
+    {
+      "id": "berth-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "barge, berthing, charges, dues",
+      "hits": [],
+      "error": null,
+      "ms": 336.1485,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "berth-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "yacht docking cost",
+      "hits": [],
+      "error": null,
+      "ms": 217.3419,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "berth-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "berth dues",
+      "hits": [
+        "756dd2e8d1fc7e83e07094dedd96af5bc1e41367742f93caee649e26a68a404a",
+        "742babd09bf52af88e58043d6de53c328866f312ccdb0397312b775fee947714"
+      ],
+      "error": null,
+      "ms": 164.5175,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "berth-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "yacht charter agency",
+      "hits": [],
+      "error": null,
+      "ms": 199.0891
+    },
+    {
+      "id": "orchid-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "orchid misting indoor",
+      "hits": [],
+      "error": null,
+      "ms": 210.0194,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "orchid-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "spray",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9",
+        "0b0455bd6533fbd673c4e2e30fcaef4ac48b81c31a75a485a03dfd0d8bd1b8f4"
+      ],
+      "error": null,
+      "ms": 106.6368,
+      "r1": 0,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 0.5
+    },
+    {
+      "id": "orchid-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "orchid misting",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9",
+        "0b0455bd6533fbd673c4e2e30fcaef4ac48b81c31a75a485a03dfd0d8bd1b8f4"
+      ],
+      "error": null,
+      "ms": 169.7676,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orchid-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "orchid misting, outdoor, dusk, seedlings",
+      "hits": [],
+      "error": null,
+      "ms": 421.3702
+    },
+    {
+      "id": "escrow-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "acceptance",
+      "hits": [
+        "fba733666b2c4af43844dc74ff1a1162e46fcd12ac33cfce059099d36c5427d7"
+      ],
+      "error": null,
+      "ms": 97.6698,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "escrow-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "sale escrow",
+      "hits": [],
+      "error": null,
+      "ms": 138.4367,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "release schedule",
+      "hits": [],
+      "error": null,
+      "ms": 107.5517,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "cancellation fee",
+      "hits": [],
+      "error": null,
+      "ms": 148.1846
+    },
+    {
+      "id": "loom-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "linen loom tension",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf"
+      ],
+      "error": null,
+      "ms": 194.8363,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "dial location",
+      "hits": [],
+      "error": null,
+      "ms": 157.1141,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "loom-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "tension",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf",
+        "b9da549e5746acb5bcbebfe76a72ac8f88ddf8dd702cacb2da69528c3185c78d"
+      ],
+      "error": null,
+      "ms": 113.988,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "wool tension",
+      "hits": [],
+      "error": null,
+      "ms": 145.1329
+    },
+    {
+      "id": "cistern-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "cistern, inspection",
+      "hits": [
+        "5230f7bc8481a160e07105c951a519a7413ae2fc743dd2f2a9ad556927bb841d",
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 203.5341,
+      "r1": 0,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 0.5
+    },
+    {
+      "id": "cistern-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "water tank, day",
+      "hits": [],
+      "error": null,
+      "ms": 187.6461,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "cistern-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "cistern inspection",
+      "hits": [
+        "5230f7bc8481a160e07105c951a519a7413ae2fc743dd2f2a9ad556927bb841d",
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 171.4143,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "cistern-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "winter cistern inspection",
+      "hits": [
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 203.3948
+    },
+    {
+      "id": "folio-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "folio loans",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc",
+        "e5c4ae94fba9cdcdc08ed91082b6c6c18eac05b6991a937f5954384f13ee4405"
+      ],
+      "error": null,
+      "ms": 103.559,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "rare book limit",
+      "hits": [],
+      "error": null,
+      "ms": 201.1941,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "folio-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "folio loans",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc",
+        "e5c4ae94fba9cdcdc08ed91082b6c6c18eac05b6991a937f5954384f13ee4405"
+      ],
+      "error": null,
+      "ms": 109.8023,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "folio loan renewal",
+      "hits": [],
+      "error": null,
+      "ms": 217.9057
+    },
+    {
+      "id": "quartz-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "sea level, quartz, calibration",
+      "hits": [
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 247.5539,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "mountain, quartz, shift, distance",
+      "hits": [],
+      "error": null,
+      "ms": 364.9037,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "quartz-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "quartz calibration offset",
+      "hits": [
+        "a8ab568f59af1eae7d4daabc8c3ac7d3460f094178300b9f8ba4ecc8a6946a0f",
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 188.7653,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "quartz calibration",
+      "hits": [
+        "a8ab568f59af1eae7d4daabc8c3ac7d3460f094178300b9f8ba4ecc8a6946a0f",
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 146.6576
+    },
+    {
+      "id": "tram-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "east-bound boarding",
+      "hits": [],
+      "error": null,
+      "ms": 172.4114,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tram-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "street car platform",
+      "hits": [],
+      "error": null,
+      "ms": 151.9421,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tram-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "tram boarding platform",
+      "hits": [
+        "bb39de77322935804bf937b70520d21830aade7d3b3122d7f2ec8cf05a4a808e",
+        "21ade1df1a1c613f2afc6a1e15478d1247979a7749f4d470e08e120be24131a9"
+      ],
+      "error": null,
+      "ms": 191.7384,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tram-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "boarding start time",
+      "hits": [],
+      "error": null,
+      "ms": 143.6607
+    },
+    {
+      "id": "pigment-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "oil pigment dilution",
+      "hits": [
+        "bb4ce1b005e00e74464bbbe804c02c4bc2f38ea36f265bd9ece938595fcdaa15"
+      ],
+      "error": null,
+      "ms": 186.0425,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pigment-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "water",
+      "hits": [
+        "4d7b6a0e2c6ea73bbf09202b48f50ff5411dd2c5ab0dcb8a630b0e1b9889f3a9"
+      ],
+      "error": null,
+      "ms": 73.6131,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pigment-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "dilution ratio",
+      "hits": [],
+      "error": null,
+      "ms": 197.3748,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "pigment-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "mineral oil, pigment dilution",
+      "hits": [],
+      "error": null,
+      "ms": 281.5201
+    },
+    {
+      "id": "beacon-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "fog, beacon, signal",
+      "hits": [
+        "714f3538e373789c8de8844675a54813663db3daeb19b7639d489fee44f3f857"
+      ],
+      "error": null,
+      "ms": 242.4638,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "beacon-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "rainy, blink, frequency",
+      "hits": [],
+      "error": null,
+      "ms": 296.5291,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "beacon signal frequency",
+      "hits": [],
+      "error": null,
+      "ms": 171.8264,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "fog",
+      "hits": [
+        "714f3538e373789c8de8844675a54813663db3daeb19b7639d489fee44f3f857"
+      ],
+      "error": null,
+      "ms": 112.3338
+    },
+    {
+      "id": "tundra-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "tundra permit, hiking",
+      "hits": [],
+      "error": null,
+      "ms": 236.0931,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "tundra, clearance",
+      "hits": [],
+      "error": null,
+      "ms": 226.2078,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "tundra permit application",
+      "hits": [],
+      "error": null,
+      "ms": 194.7931,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "tundra permits",
+      "hits": [],
+      "error": null,
+      "ms": 161.1663
+    },
+    {
+      "id": "fold_azimuth-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "azimuth",
+      "hits": [
+        "43613f628649107e4a1348bf2fb6d93dad5d5a76b78ef2439b4a78342bbc701a"
+      ],
+      "error": null,
+      "ms": 153.7839,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "fold_azimuth-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "degrees, fold azimuth",
+      "hits": [
+        "43613f628649107e4a1348bf2fb6d93dad5d5a76b78ef2439b4a78342bbc701a"
+      ],
+      "error": null,
+      "ms": 214.4989
+    },
+    {
+      "id": "stitch_glyphs-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "stitch_glyph_body",
+      "hits": [],
+      "error": null,
+      "ms": 184.8907,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "prune_silt-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "prune_silt",
+      "hits": [
+        "cd1c39c666604ee09952175ac5daae26e5379da63f359a6ecb931f6fba603ca9"
+      ],
+      "error": null,
+      "ms": 191.7465,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "weigh_ingot-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "weighing capacity",
+      "hits": [],
+      "error": null,
+      "ms": 193.9265,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "weigh_ingot-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "ounces per pound",
+      "hits": [],
+      "error": null,
+      "ms": 160.8226
+    },
+    {
+      "id": "clamp_lumen-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "lumen upper bound clamp",
+      "hits": [],
+      "error": null,
+      "ms": 216.8946,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invert_polarity-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "invert_polarity",
+      "hits": [
+        "43f1513395db4e2eb5b3b67f4dc2d4c739f6aa63f564503c01826fc68aa1e660"
+      ],
+      "error": null,
+      "ms": 177.6571,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "split_skein-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "skein delimiter",
+      "hits": [],
+      "error": null,
+      "ms": 198.4746,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "split_skein-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "split_skein maintenance team",
+      "hits": [],
+      "error": null,
+      "ms": 282.5164
+    },
+    {
+      "id": "pack_rune-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "rune",
+      "hits": [
+        "ddfb1e203b0ea25450ee2621b963328fc3b9c09a25f287213b5b206a08cf03cf"
+      ],
+      "error": null,
+      "ms": 122.2242,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pack_rune-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "pack_rune",
+      "hits": [
+        "ddfb1e203b0ea25450ee2621b963328fc3b9c09a25f287213b5b206a08cf03cf"
+      ],
+      "error": null,
+      "ms": 144.7823
+    }
+  ]
+}

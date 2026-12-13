@@ -1,0 +1,2291 @@
+{
+  "arm": "original",
+  "rows": [
+    {
+      "id": "kiln-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Kiln cooldown?",
+      "hits": [
+        "9040d3e84ba336317e810802d887c2ad2b08b04490a69d61e95dfd120afbd66f"
+      ],
+      "error": null,
+      "ms": 0.4263,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "kiln-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "Before firing, how much time should I spend warming the kiln?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3492,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Kiln timing?",
+      "hits": [],
+      "error": null,
+      "ms": 0.35,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "What is the kiln cooldown for porcelain mugs?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3155
+    },
+    {
+      "id": "berth-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Berth dues for barges",
+      "hits": [
+        "756dd2e8d1fc7e83e07094dedd96af5bc1e41367742f93caee649e26a68a404a"
+      ],
+      "error": null,
+      "ms": 0.3734,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "berth-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "Price for docking my yacht overnight?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3186,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "berth-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Berth dues?",
+      "hits": [
+        "756dd2e8d1fc7e83e07094dedd96af5bc1e41367742f93caee649e26a68a404a",
+        "742babd09bf52af88e58043d6de53c328866f312ccdb0397312b775fee947714"
+      ],
+      "error": null,
+      "ms": 0.459,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "berth-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Who collects berth dues for yachts?",
+      "hits": [],
+      "error": null,
+      "ms": 0.4044
+    },
+    {
+      "id": "orchid-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "When is orchid misting indoors?",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9"
+      ],
+      "error": null,
+      "ms": 0.4097,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orchid-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "My orchid lives outside. When do I spray it?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3238,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "orchid-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Orchid misting",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9",
+        "0b0455bd6533fbd673c4e2e30fcaef4ac48b81c31a75a485a03dfd0d8bd1b8f4"
+      ],
+      "error": null,
+      "ms": 0.5009,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orchid-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Is orchid misting outdoors safe at dusk for seedlings?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3297
+    },
+    {
+      "id": "escrow-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Escrow release after acceptance",
+      "hits": [
+        "fba733666b2c4af43844dc74ff1a1162e46fcd12ac33cfce059099d36c5427d7"
+      ],
+      "error": null,
+      "ms": 0.5062,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "escrow-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "I called off the sale. How soon will my money come back from escrow?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3318,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Escrow release schedule",
+      "hits": [],
+      "error": null,
+      "ms": 0.3439,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "What is the escrow release fee after cancellation?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3482
+    },
+    {
+      "id": "loom-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Linen loom tension?",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf"
+      ],
+      "error": null,
+      "ms": 0.501,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "Weaving silk today. Where should the dial point?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3224,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "loom-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Loom tension",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf",
+        "b9da549e5746acb5bcbebfe76a72ac8f88ddf8dd702cacb2da69528c3185c78d"
+      ],
+      "error": null,
+      "ms": 0.4866,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Loom tension for wool?",
+      "hits": [],
+      "error": null,
+      "ms": 0.375
+    },
+    {
+      "id": "cistern-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Winter cistern inspection",
+      "hits": [
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 0.6034,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "cistern-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "In the hot season which weekday do we check the water tank?",
+      "hits": [],
+      "error": null,
+      "ms": 0.4793,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "cistern-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Cistern inspection day?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3432,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "cistern-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "What time on Monday is the winter cistern inspection?",
+      "hits": [],
+      "error": null,
+      "ms": 0.5375
+    },
+    {
+      "id": "folio-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Folio loans for fellows?",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc"
+      ],
+      "error": null,
+      "ms": 0.4822,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "As a guest, how many rare books may I take out?",
+      "hits": [],
+      "error": null,
+      "ms": 0.385,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "folio-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Folio loans",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc",
+        "e5c4ae94fba9cdcdc08ed91082b6c6c18eac05b6991a937f5954384f13ee4405"
+      ],
+      "error": null,
+      "ms": 0.4049,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Can visitors renew folio loans?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3189
+    },
+    {
+      "id": "quartz-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Quartz calibration at sea level",
+      "hits": [
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 0.3861,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "Up in the mountains, how far should I shift the quartz reading?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3433,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "quartz-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Quartz calibration offset",
+      "hits": [
+        "a8ab568f59af1eae7d4daabc8c3ac7d3460f094178300b9f8ba4ecc8a6946a0f",
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 0.3918,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Who approved the quartz calibration at altitude?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3282
+    },
+    {
+      "id": "tram-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Tram boarding eastbound?",
+      "hits": [
+        "bb39de77322935804bf937b70520d21830aade7d3b3122d7f2ec8cf05a4a808e"
+      ],
+      "error": null,
+      "ms": 0.4724,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tram-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "Heading west by streetcar, which platform do I need?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3488,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tram-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Tram boarding platform",
+      "hits": [
+        "bb39de77322935804bf937b70520d21830aade7d3b3122d7f2ec8cf05a4a808e",
+        "21ade1df1a1c613f2afc6a1e15478d1247979a7749f4d470e08e120be24131a9"
+      ],
+      "error": null,
+      "ms": 0.6507,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tram-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "When does eastbound tram boarding start?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3246
+    },
+    {
+      "id": "pigment-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Pigment dilution with oil",
+      "hits": [
+        "bb4ce1b005e00e74464bbbe804c02c4bc2f38ea36f265bd9ece938595fcdaa15"
+      ],
+      "error": null,
+      "ms": 0.3704,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pigment-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "How many spoonfuls of color go into a jar of water?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3151,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "pigment-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Pigment dilution ratio?",
+      "hits": [],
+      "error": null,
+      "ms": 0.334,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "pigment-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Pigment dilution with mineral oil?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3027
+    },
+    {
+      "id": "beacon-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Beacon signal in fog",
+      "hits": [
+        "714f3538e373789c8de8844675a54813663db3daeb19b7639d489fee44f3f857"
+      ],
+      "error": null,
+      "ms": 0.361,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "beacon-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "It is raining. How often should the light blink?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3117,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Beacon signal frequency?",
+      "hits": [],
+      "error": null,
+      "ms": 0.373,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "What color is the beacon signal in fog?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3216
+    },
+    {
+      "id": "tundra-direct",
+      "category": "direct",
+      "repeat": 0,
+      "query": "Tundra permit for hikers",
+      "hits": [
+        "f8f281c98d6bc89afd995507632029b60f882ee6abe09e72d8cfa12cba3d4ee6"
+      ],
+      "error": null,
+      "ms": 0.3964,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tundra-paraphrase",
+      "category": "paraphrase",
+      "repeat": 0,
+      "query": "I lead walking tours across the tundra. Where can I get clearance?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3176,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-ambiguous",
+      "category": "ambiguous",
+      "repeat": 0,
+      "query": "Tundra permit application",
+      "hits": [],
+      "error": null,
+      "ms": 0.3053,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "How much is a tundra permit for guides?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3195
+    },
+    {
+      "id": "fold_azimuth-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "fold_azimuth",
+      "hits": [
+        "43613f628649107e4a1348bf2fb6d93dad5d5a76b78ef2439b4a78342bbc701a"
+      ],
+      "error": null,
+      "ms": 0.3791,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "fold_azimuth-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Which device supplied degrees to fold_azimuth?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3056
+    },
+    {
+      "id": "stitch_glyphs-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "Find the body of stitch_glyphs.",
+      "hits": [],
+      "error": null,
+      "ms": 0.3131,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "prune_silt-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "Which slice does prune_silt return?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3233,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "weigh_ingot-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "weigh_ingot conversion factor?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3207,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "weigh_ingot-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Which scale supplied ounces to weigh_ingot?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3532
+    },
+    {
+      "id": "clamp_lumen-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "clamp_lumen upper bound",
+      "hits": [],
+      "error": null,
+      "ms": 0.3073,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invert_polarity-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "Point me to invert_polarity in the source.",
+      "hits": [],
+      "error": null,
+      "ms": 0.3044,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "split_skein-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "split_skein delimiter?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3209,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "split_skein-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "Who maintains split_skein?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3106
+    },
+    {
+      "id": "pack_rune-code",
+      "category": "code",
+      "repeat": 0,
+      "query": "pack_rune",
+      "hits": [
+        "ddfb1e203b0ea25450ee2621b963328fc3b9c09a25f287213b5b206a08cf03cf"
+      ],
+      "error": null,
+      "ms": 0.3597,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pack_rune-absent",
+      "category": "absent",
+      "repeat": 0,
+      "query": "What is the release date of pack_rune?",
+      "hits": [],
+      "error": null,
+      "ms": 0.323
+    },
+    {
+      "id": "kiln-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Kiln cooldown?",
+      "hits": [
+        "9040d3e84ba336317e810802d887c2ad2b08b04490a69d61e95dfd120afbd66f"
+      ],
+      "error": null,
+      "ms": 0.3593,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "kiln-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "Before firing, how much time should I spend warming the kiln?",
+      "hits": [],
+      "error": null,
+      "ms": 0.367,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Kiln timing?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3308,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "What is the kiln cooldown for porcelain mugs?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3274
+    },
+    {
+      "id": "berth-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Berth dues for barges",
+      "hits": [
+        "756dd2e8d1fc7e83e07094dedd96af5bc1e41367742f93caee649e26a68a404a"
+      ],
+      "error": null,
+      "ms": 0.5925,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "berth-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "Price for docking my yacht overnight?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3753,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "berth-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Berth dues?",
+      "hits": [
+        "756dd2e8d1fc7e83e07094dedd96af5bc1e41367742f93caee649e26a68a404a",
+        "742babd09bf52af88e58043d6de53c328866f312ccdb0397312b775fee947714"
+      ],
+      "error": null,
+      "ms": 0.4239,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "berth-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Who collects berth dues for yachts?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3766
+    },
+    {
+      "id": "orchid-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "When is orchid misting indoors?",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9"
+      ],
+      "error": null,
+      "ms": 0.4038,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orchid-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "My orchid lives outside. When do I spray it?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3684,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "orchid-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Orchid misting",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9",
+        "0b0455bd6533fbd673c4e2e30fcaef4ac48b81c31a75a485a03dfd0d8bd1b8f4"
+      ],
+      "error": null,
+      "ms": 0.5037,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orchid-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Is orchid misting outdoors safe at dusk for seedlings?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3404
+    },
+    {
+      "id": "escrow-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Escrow release after acceptance",
+      "hits": [
+        "fba733666b2c4af43844dc74ff1a1162e46fcd12ac33cfce059099d36c5427d7"
+      ],
+      "error": null,
+      "ms": 0.4755,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "escrow-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "I called off the sale. How soon will my money come back from escrow?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3568,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Escrow release schedule",
+      "hits": [],
+      "error": null,
+      "ms": 0.312,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "What is the escrow release fee after cancellation?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3153
+    },
+    {
+      "id": "loom-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Linen loom tension?",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf"
+      ],
+      "error": null,
+      "ms": 0.3643,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "Weaving silk today. Where should the dial point?",
+      "hits": [],
+      "error": null,
+      "ms": 0.31,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "loom-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Loom tension",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf",
+        "b9da549e5746acb5bcbebfe76a72ac8f88ddf8dd702cacb2da69528c3185c78d"
+      ],
+      "error": null,
+      "ms": 0.4102,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Loom tension for wool?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3084
+    },
+    {
+      "id": "cistern-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Winter cistern inspection",
+      "hits": [
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 0.3633,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "cistern-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "In the hot season which weekday do we check the water tank?",
+      "hits": [],
+      "error": null,
+      "ms": 0.321,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "cistern-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Cistern inspection day?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3103,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "cistern-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "What time on Monday is the winter cistern inspection?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3456
+    },
+    {
+      "id": "folio-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Folio loans for fellows?",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc"
+      ],
+      "error": null,
+      "ms": 0.3735,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "As a guest, how many rare books may I take out?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3141,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "folio-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Folio loans",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc",
+        "e5c4ae94fba9cdcdc08ed91082b6c6c18eac05b6991a937f5954384f13ee4405"
+      ],
+      "error": null,
+      "ms": 0.3861,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Can visitors renew folio loans?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3183
+    },
+    {
+      "id": "quartz-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Quartz calibration at sea level",
+      "hits": [
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 0.398,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "Up in the mountains, how far should I shift the quartz reading?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3146,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "quartz-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Quartz calibration offset",
+      "hits": [
+        "a8ab568f59af1eae7d4daabc8c3ac7d3460f094178300b9f8ba4ecc8a6946a0f",
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 0.3863,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Who approved the quartz calibration at altitude?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3065
+    },
+    {
+      "id": "tram-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Tram boarding eastbound?",
+      "hits": [
+        "bb39de77322935804bf937b70520d21830aade7d3b3122d7f2ec8cf05a4a808e"
+      ],
+      "error": null,
+      "ms": 0.3617,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tram-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "Heading west by streetcar, which platform do I need?",
+      "hits": [],
+      "error": null,
+      "ms": 0.4344,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tram-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Tram boarding platform",
+      "hits": [
+        "bb39de77322935804bf937b70520d21830aade7d3b3122d7f2ec8cf05a4a808e",
+        "21ade1df1a1c613f2afc6a1e15478d1247979a7749f4d470e08e120be24131a9"
+      ],
+      "error": null,
+      "ms": 0.4092,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tram-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "When does eastbound tram boarding start?",
+      "hits": [],
+      "error": null,
+      "ms": 0.308
+    },
+    {
+      "id": "pigment-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Pigment dilution with oil",
+      "hits": [
+        "bb4ce1b005e00e74464bbbe804c02c4bc2f38ea36f265bd9ece938595fcdaa15"
+      ],
+      "error": null,
+      "ms": 0.3669,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pigment-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "How many spoonfuls of color go into a jar of water?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3131,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "pigment-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Pigment dilution ratio?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3256,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "pigment-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Pigment dilution with mineral oil?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3116
+    },
+    {
+      "id": "beacon-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Beacon signal in fog",
+      "hits": [
+        "714f3538e373789c8de8844675a54813663db3daeb19b7639d489fee44f3f857"
+      ],
+      "error": null,
+      "ms": 0.3631,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "beacon-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "It is raining. How often should the light blink?",
+      "hits": [],
+      "error": null,
+      "ms": 0.311,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Beacon signal frequency?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3093,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "What color is the beacon signal in fog?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3775
+    },
+    {
+      "id": "tundra-direct",
+      "category": "direct",
+      "repeat": 1,
+      "query": "Tundra permit for hikers",
+      "hits": [
+        "f8f281c98d6bc89afd995507632029b60f882ee6abe09e72d8cfa12cba3d4ee6"
+      ],
+      "error": null,
+      "ms": 0.4636,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tundra-paraphrase",
+      "category": "paraphrase",
+      "repeat": 1,
+      "query": "I lead walking tours across the tundra. Where can I get clearance?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3288,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-ambiguous",
+      "category": "ambiguous",
+      "repeat": 1,
+      "query": "Tundra permit application",
+      "hits": [],
+      "error": null,
+      "ms": 0.3024,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "How much is a tundra permit for guides?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3057
+    },
+    {
+      "id": "fold_azimuth-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "fold_azimuth",
+      "hits": [
+        "43613f628649107e4a1348bf2fb6d93dad5d5a76b78ef2439b4a78342bbc701a"
+      ],
+      "error": null,
+      "ms": 0.3907,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "fold_azimuth-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Which device supplied degrees to fold_azimuth?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3044
+    },
+    {
+      "id": "stitch_glyphs-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "Find the body of stitch_glyphs.",
+      "hits": [],
+      "error": null,
+      "ms": 0.311,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "prune_silt-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "Which slice does prune_silt return?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3158,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "weigh_ingot-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "weigh_ingot conversion factor?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3107,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "weigh_ingot-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Which scale supplied ounces to weigh_ingot?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3233
+    },
+    {
+      "id": "clamp_lumen-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "clamp_lumen upper bound",
+      "hits": [],
+      "error": null,
+      "ms": 0.3603,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invert_polarity-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "Point me to invert_polarity in the source.",
+      "hits": [],
+      "error": null,
+      "ms": 0.3972,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "split_skein-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "split_skein delimiter?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3171,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "split_skein-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "Who maintains split_skein?",
+      "hits": [],
+      "error": null,
+      "ms": 0.311
+    },
+    {
+      "id": "pack_rune-code",
+      "category": "code",
+      "repeat": 1,
+      "query": "pack_rune",
+      "hits": [
+        "ddfb1e203b0ea25450ee2621b963328fc3b9c09a25f287213b5b206a08cf03cf"
+      ],
+      "error": null,
+      "ms": 0.3701,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pack_rune-absent",
+      "category": "absent",
+      "repeat": 1,
+      "query": "What is the release date of pack_rune?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3501
+    },
+    {
+      "id": "kiln-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Kiln cooldown?",
+      "hits": [
+        "9040d3e84ba336317e810802d887c2ad2b08b04490a69d61e95dfd120afbd66f"
+      ],
+      "error": null,
+      "ms": 0.4009,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "kiln-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "Before firing, how much time should I spend warming the kiln?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3439,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Kiln timing?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3083,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "kiln-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "What is the kiln cooldown for porcelain mugs?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3109
+    },
+    {
+      "id": "berth-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Berth dues for barges",
+      "hits": [
+        "756dd2e8d1fc7e83e07094dedd96af5bc1e41367742f93caee649e26a68a404a"
+      ],
+      "error": null,
+      "ms": 0.4375,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "berth-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "Price for docking my yacht overnight?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3131,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "berth-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Berth dues?",
+      "hits": [
+        "756dd2e8d1fc7e83e07094dedd96af5bc1e41367742f93caee649e26a68a404a",
+        "742babd09bf52af88e58043d6de53c328866f312ccdb0397312b775fee947714"
+      ],
+      "error": null,
+      "ms": 0.4009,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "berth-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Who collects berth dues for yachts?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3195
+    },
+    {
+      "id": "orchid-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "When is orchid misting indoors?",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9"
+      ],
+      "error": null,
+      "ms": 0.4087,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orchid-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "My orchid lives outside. When do I spray it?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3128,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "orchid-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Orchid misting",
+      "hits": [
+        "d730728d56564078bdadcefa9fd9db2a846f0c58dead80c9cdc67825a9df59d9",
+        "0b0455bd6533fbd673c4e2e30fcaef4ac48b81c31a75a485a03dfd0d8bd1b8f4"
+      ],
+      "error": null,
+      "ms": 0.3843,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "orchid-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Is orchid misting outdoors safe at dusk for seedlings?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3414
+    },
+    {
+      "id": "escrow-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Escrow release after acceptance",
+      "hits": [
+        "fba733666b2c4af43844dc74ff1a1162e46fcd12ac33cfce059099d36c5427d7"
+      ],
+      "error": null,
+      "ms": 0.3718,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "escrow-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "I called off the sale. How soon will my money come back from escrow?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3591,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Escrow release schedule",
+      "hits": [],
+      "error": null,
+      "ms": 0.3139,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "escrow-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "What is the escrow release fee after cancellation?",
+      "hits": [],
+      "error": null,
+      "ms": 0.332
+    },
+    {
+      "id": "loom-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Linen loom tension?",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf"
+      ],
+      "error": null,
+      "ms": 0.3757,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "Weaving silk today. Where should the dial point?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3882,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "loom-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Loom tension",
+      "hits": [
+        "8a60d67527476e6a348f67981ba65daf6c1f319c69bc71cea3cad16f949b77cf",
+        "b9da549e5746acb5bcbebfe76a72ac8f88ddf8dd702cacb2da69528c3185c78d"
+      ],
+      "error": null,
+      "ms": 0.4444,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "loom-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Loom tension for wool?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3192
+    },
+    {
+      "id": "cistern-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Winter cistern inspection",
+      "hits": [
+        "55a5a4f4553567163411a4fa047de0751d05a9b442a63b2833e44847478926f2"
+      ],
+      "error": null,
+      "ms": 0.3672,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "cistern-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "In the hot season which weekday do we check the water tank?",
+      "hits": [],
+      "error": null,
+      "ms": 0.318,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "cistern-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Cistern inspection day?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3126,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "cistern-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "What time on Monday is the winter cistern inspection?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3332
+    },
+    {
+      "id": "folio-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Folio loans for fellows?",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc"
+      ],
+      "error": null,
+      "ms": 0.3797,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "As a guest, how many rare books may I take out?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3436,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "folio-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Folio loans",
+      "hits": [
+        "9d2dc1a99884cbcd0939c954b66ef59ff3dea0154008029d9eeb168416a125bc",
+        "e5c4ae94fba9cdcdc08ed91082b6c6c18eac05b6991a937f5954384f13ee4405"
+      ],
+      "error": null,
+      "ms": 0.4086,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "folio-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Can visitors renew folio loans?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3296
+    },
+    {
+      "id": "quartz-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Quartz calibration at sea level",
+      "hits": [
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 0.4128,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "Up in the mountains, how far should I shift the quartz reading?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3178,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "quartz-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Quartz calibration offset",
+      "hits": [
+        "a8ab568f59af1eae7d4daabc8c3ac7d3460f094178300b9f8ba4ecc8a6946a0f",
+        "b036b921148205806042a55f2979f99a941cff7c0775005b017b69d470dae8c4"
+      ],
+      "error": null,
+      "ms": 0.3879,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "quartz-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Who approved the quartz calibration at altitude?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3496
+    },
+    {
+      "id": "tram-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Tram boarding eastbound?",
+      "hits": [
+        "bb39de77322935804bf937b70520d21830aade7d3b3122d7f2ec8cf05a4a808e"
+      ],
+      "error": null,
+      "ms": 0.4154,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tram-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "Heading west by streetcar, which platform do I need?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3299,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tram-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Tram boarding platform",
+      "hits": [
+        "bb39de77322935804bf937b70520d21830aade7d3b3122d7f2ec8cf05a4a808e",
+        "21ade1df1a1c613f2afc6a1e15478d1247979a7749f4d470e08e120be24131a9"
+      ],
+      "error": null,
+      "ms": 0.4718,
+      "r1": 0.5,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tram-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "When does eastbound tram boarding start?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3366
+    },
+    {
+      "id": "pigment-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Pigment dilution with oil",
+      "hits": [
+        "bb4ce1b005e00e74464bbbe804c02c4bc2f38ea36f265bd9ece938595fcdaa15"
+      ],
+      "error": null,
+      "ms": 0.4274,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pigment-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "How many spoonfuls of color go into a jar of water?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3344,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "pigment-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Pigment dilution ratio?",
+      "hits": [],
+      "error": null,
+      "ms": 0.313,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "pigment-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Pigment dilution with mineral oil?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3098
+    },
+    {
+      "id": "beacon-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Beacon signal in fog",
+      "hits": [
+        "714f3538e373789c8de8844675a54813663db3daeb19b7639d489fee44f3f857"
+      ],
+      "error": null,
+      "ms": 0.4053,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "beacon-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "It is raining. How often should the light blink?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3754,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Beacon signal frequency?",
+      "hits": [],
+      "error": null,
+      "ms": 0.33,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "beacon-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "What color is the beacon signal in fog?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3396
+    },
+    {
+      "id": "tundra-direct",
+      "category": "direct",
+      "repeat": 2,
+      "query": "Tundra permit for hikers",
+      "hits": [
+        "f8f281c98d6bc89afd995507632029b60f882ee6abe09e72d8cfa12cba3d4ee6"
+      ],
+      "error": null,
+      "ms": 0.3783,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "tundra-paraphrase",
+      "category": "paraphrase",
+      "repeat": 2,
+      "query": "I lead walking tours across the tundra. Where can I get clearance?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3333,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-ambiguous",
+      "category": "ambiguous",
+      "repeat": 2,
+      "query": "Tundra permit application",
+      "hits": [],
+      "error": null,
+      "ms": 0.3302,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "tundra-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "How much is a tundra permit for guides?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3189
+    },
+    {
+      "id": "fold_azimuth-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "fold_azimuth",
+      "hits": [
+        "43613f628649107e4a1348bf2fb6d93dad5d5a76b78ef2439b4a78342bbc701a"
+      ],
+      "error": null,
+      "ms": 0.3877,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "fold_azimuth-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Which device supplied degrees to fold_azimuth?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3222
+    },
+    {
+      "id": "stitch_glyphs-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "Find the body of stitch_glyphs.",
+      "hits": [],
+      "error": null,
+      "ms": 0.3588,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "prune_silt-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "Which slice does prune_silt return?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3363,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "weigh_ingot-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "weigh_ingot conversion factor?",
+      "hits": [],
+      "error": null,
+      "ms": 0.317,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "weigh_ingot-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Which scale supplied ounces to weigh_ingot?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3064
+    },
+    {
+      "id": "clamp_lumen-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "clamp_lumen upper bound",
+      "hits": [],
+      "error": null,
+      "ms": 0.3275,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "invert_polarity-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "Point me to invert_polarity in the source.",
+      "hits": [],
+      "error": null,
+      "ms": 0.4895,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "split_skein-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "split_skein delimiter?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3336,
+      "r1": 0,
+      "r3": 0,
+      "r5": 0,
+      "mrr10": 0
+    },
+    {
+      "id": "split_skein-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "Who maintains split_skein?",
+      "hits": [],
+      "error": null,
+      "ms": 0.3465
+    },
+    {
+      "id": "pack_rune-code",
+      "category": "code",
+      "repeat": 2,
+      "query": "pack_rune",
+      "hits": [
+        "ddfb1e203b0ea25450ee2621b963328fc3b9c09a25f287213b5b206a08cf03cf"
+      ],
+      "error": null,
+      "ms": 0.3641,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    },
+    {
+      "id": "pack_rune-absent",
+      "category": "absent",
+      "repeat": 2,
+      "query": "What is the release date of pack_rune?",
+      "hits": [],
+      "error": null,
+      "ms": 0.315
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "stats": {
+    "original": {
+      "clear": {
+        "r1": 0.4375,
+        "r3": 0.4375,
+        "r5": 0.4375,
+        "mrr10": 0.4375
+      },
+      "categories": {
+        "direct": 12,
+        "paraphrase": 0,
+        "code": 2
+      },
+      "hits": [
+        "kiln-direct",
+        "berth-direct",
+        "orchid-direct",
+        "escrow-direct",
+        "loom-direct",
+        "cistern-direct",
+        "folio-direct",
+        "quartz-direct",
+        "tram-direct",
+        "pigment-direct",
+        "beacon-direct",
+        "tundra-direct",
+        "fold_azimuth-code",
+        "pack_rune-code"
+      ],
+      "both": [
+        "berth-ambiguous",
+        "orchid-ambiguous",
+        "loom-ambiguous",
+        "folio-ambiguous",
+        "quartz-ambiguous",
+        "tram-ambiguous"
+      ],
+      "partial": [],
+      "exposure": [],
+      "timing": {
+        "p50_ms": 0.3439,
+        "p95_ms": 0.4866
+      }
+    },
+    "prompt": {
+      "clear": {
+        "r1": 0.34375,
+        "r3": 0.40625,
+        "r5": 0.40625,
+        "mrr10": 0.375
+      },
+      "categories": {
+        "direct": 7,
+        "paraphrase": 2,
+        "code": 4
+      },
+      "hits": [
+        "orchid-paraphrase",
+        "escrow-direct",
+        "loom-direct",
+        "cistern-direct",
+        "folio-direct",
+        "quartz-direct",
+        "pigment-direct",
+        "pigment-paraphrase",
+        "beacon-direct",
+        "fold_azimuth-code",
+        "prune_silt-code",
+        "invert_polarity-code",
+        "pack_rune-code"
+      ],
+      "both": [
+        "berth-ambiguous",
+        "orchid-ambiguous",
+        "loom-ambiguous",
+        "cistern-ambiguous",
+        "folio-ambiguous",
+        "quartz-ambiguous",
+        "tram-ambiguous"
+      ],
+      "partial": [],
+      "exposure": [
+        "cistern-absent",
+        "quartz-absent",
+        "beacon-absent",
+        "fold_azimuth-absent",
+        "pack_rune-absent"
+      ],
+      "timing": {
+        "p50_ms": 177.5311,
+        "p95_ms": 314.3784
+      }
+    },
+    "adapted": {
+      "clear": {
+        "r1": 0.46875,
+        "r3": 0.53125,
+        "r5": 0.53125,
+        "mrr10": 0.5
+      },
+      "categories": {
+        "direct": 12,
+        "paraphrase": 0,
+        "code": 5
+      },
+      "hits": [
+        "kiln-direct",
+        "berth-direct",
+        "orchid-direct",
+        "escrow-direct",
+        "loom-direct",
+        "cistern-direct",
+        "folio-direct",
+        "quartz-direct",
+        "tram-direct",
+        "pigment-direct",
+        "beacon-direct",
+        "tundra-direct",
+        "fold_azimuth-code",
+        "stitch_glyphs-code",
+        "prune_silt-code",
+        "invert_polarity-code",
+        "pack_rune-code"
+      ],
+      "both": [
+        "berth-ambiguous",
+        "orchid-ambiguous",
+        "loom-ambiguous",
+        "folio-ambiguous",
+        "quartz-ambiguous",
+        "tram-ambiguous"
+      ],
+      "partial": [],
+      "exposure": [
+        "cistern-absent",
+        "tundra-absent",
+        "split_skein-absent"
+      ],
+      "timing": {
+        "p50_ms": 184.5313,
+        "p95_ms": 302.657
+      }
+    }
+  },
+  "paired": {
+    "original": {
+      "wins": [
+        "invert_polarity-code",
+        "prune_silt-code",
+        "stitch_glyphs-code"
+      ],
+      "losses": []
+    },
+    "prompt": {
+      "wins": [
+        "berth-direct",
+        "kiln-direct",
+        "orchid-direct",
+        "stitch_glyphs-code",
+        "tram-direct",
+        "tundra-direct"
+      ],
+      "losses": [
+        "orchid-paraphrase",
+        "pigment-paraphrase"
+      ]
+    }
+  },
+  "checks": {
+    "recall": false,
+    "recall5": false,
+    "mrr": false,
+    "latency": true,
+    "ambiguity": false,
+    "exposure": false,
+    "original_gain": true,
+    "original_direct": true,
+    "original_ambiguity": true,
+    "original_exposure": false,
+    "prompt_gain": true,
+    "prompt_direct": true,
+    "prompt_ambiguity": false,
+    "prompt_exposure": true
+  },
+  "advance": false
+}
