@@ -42,6 +42,12 @@ cannot tell us whether the answer model would still decline.
 | Prompted | [54/80](results/held-prompt.json) |
 | Adapted | [80/80](results/held-adapted.json) |
 
+Original used the pinned assistant’s strict AND search. This experiment
+compared query rewriting strategies. It did not measure the gain over
+an OR search. The assistant’s separate [52/80 versus 80/80 study](https://github.com/SadFrog31/local-knowledge-assistant/blob/181b32ad5f1bed7b89449f59c004b058e6a54d61/README.md)
+compared strict AND with embeddings on different data. Neither comparison
+establishes a general advantage over lexical search.
+
 The [replay reproduced every held rewrite and ranking](audit/report.json#L179-L192).
 Service names differed across splits, but masking them revealed
 [11 shared question patterns and 10 shared rewrite patterns](audit/report.json#L40-L75).
@@ -84,3 +90,12 @@ explain the difference and the [regression tests](test_decision.py).
 - Test answer correctness, citation support and abstention with the answer
   model running. Measure end-to-end tail latency and peak memory under
   realistic load. Freeze the acceptance criteria on fresh data first.
+
+## CPU verification
+
+With a sibling clone of `local-knowledge-assistant` containing commit
+`181b32a`, run `python3.12 -S -m unittest` and `python3.12 -S frozen.py`.
+The [CI workflow](.github/workflows/ci.yml) checks out that revision and
+uses the archived lock for historical checks. It requires no weights,
+training or GPU. The MIT license covers this repository’s original code.
+See [upstream model terms](docs/feasibility.md) for external assets.
