@@ -1,0 +1,193 @@
+{
+  "overlap": {
+    "train-validation": {
+      "service": [],
+      "policy": [
+        "capacity",
+        "concurrency",
+        "retention",
+        "retries",
+        "timeout"
+      ],
+      "question": [],
+      "question_masked": [
+        "does service support biometric authentication",
+        "how does validate_service work",
+        "how long does service keep old data",
+        "how long does service wait before giving up",
+        "how many items can service fit at once",
+        "how many jobs can service run in parallel",
+        "how often does service try again after failure",
+        "show the implementation of validate_service please",
+        "what is the premium service quota",
+        "what is the service endpoint",
+        "what is the standard service quota"
+      ],
+      "target": [],
+      "target_masked": [
+        "premium service quota",
+        "service biometric authentication",
+        "service capacity",
+        "service concurrency",
+        "service endpoint",
+        "service retention",
+        "service retries",
+        "service timeout",
+        "standard service quota",
+        "validate_service"
+      ]
+    },
+    "train-held": {
+      "service": [],
+      "policy": [
+        "capacity",
+        "concurrency",
+        "retention",
+        "retries",
+        "timeout"
+      ],
+      "question": [],
+      "question_masked": [
+        "does service support biometric authentication",
+        "how does validate_service work",
+        "how long does service keep old data",
+        "how long does service wait before giving up",
+        "how many items can service fit at once",
+        "how many jobs can service run in parallel",
+        "how often does service try again after failure",
+        "show the implementation of validate_service please",
+        "what is the premium service quota",
+        "what is the service endpoint",
+        "what is the standard service quota"
+      ],
+      "target": [],
+      "target_masked": [
+        "premium service quota",
+        "service biometric authentication",
+        "service capacity",
+        "service concurrency",
+        "service endpoint",
+        "service retention",
+        "service retries",
+        "service timeout",
+        "standard service quota",
+        "validate_service"
+      ]
+    },
+    "validation-held": {
+      "service": [],
+      "policy": [
+        "capacity",
+        "concurrency",
+        "retention",
+        "retries",
+        "timeout"
+      ],
+      "question": [],
+      "question_masked": [
+        "does service support biometric authentication",
+        "how does validate_service work",
+        "how long does service keep old data",
+        "how long does service wait before giving up",
+        "how many items can service fit at once",
+        "how many jobs can service run in parallel",
+        "how often does service try again after failure",
+        "show the implementation of validate_service please",
+        "what is the premium service quota",
+        "what is the service endpoint",
+        "what is the standard service quota"
+      ],
+      "target": [],
+      "target_masked": [
+        "premium service quota",
+        "service biometric authentication",
+        "service capacity",
+        "service concurrency",
+        "service endpoint",
+        "service retention",
+        "service retries",
+        "service timeout",
+        "standard service quota",
+        "validate_service"
+      ]
+    }
+  },
+  "scores": {
+    "validation-original": {
+      "answerable": 40,
+      "absent": 10,
+      "absent_hits": 0,
+      "exact_positive_targets": 0,
+      "hits_at_3": 25,
+      "mrr10": 0.625
+    },
+    "validation-prompt": {
+      "answerable": 40,
+      "absent": 10,
+      "absent_hits": 0,
+      "exact_positive_targets": 24,
+      "hits_at_3": 29,
+      "mrr10": 0.725
+    },
+    "validation-adapted": {
+      "answerable": 40,
+      "absent": 10,
+      "absent_hits": 0,
+      "exact_positive_targets": 39,
+      "hits_at_3": 39,
+      "mrr10": 0.975
+    },
+    "held-original": {
+      "answerable": 80,
+      "absent": 20,
+      "absent_hits": 0,
+      "exact_positive_targets": 0,
+      "hits_at_3": 50,
+      "mrr10": 0.625
+    },
+    "held-prompt": {
+      "answerable": 80,
+      "absent": 20,
+      "absent_hits": 0,
+      "exact_positive_targets": 42,
+      "hits_at_3": 54,
+      "mrr10": 0.675
+    },
+    "held-adapted": {
+      "answerable": 80,
+      "absent": 20,
+      "absent_hits": 0,
+      "exact_positive_targets": 80,
+      "hits_at_3": 80,
+      "mrr10": 1.0
+    }
+  },
+  "validation_replay": {
+    "matching_rows": 150,
+    "overall": {
+      "queries": 150,
+      "errors": 0,
+      "empty": 33,
+      "p50_ms": 147.47140000000002,
+      "p95_ms": 248.4987,
+      "r1": 0.975,
+      "r3": 0.975,
+      "r5": 0.975,
+      "mrr10": 0.975
+    }
+  },
+  "held_replay": {
+    "matching_rows": 300,
+    "overall": {
+      "queries": 300,
+      "errors": 0,
+      "empty": 60,
+      "p50_ms": 151.9289,
+      "p95_ms": 236.3863,
+      "r1": 1,
+      "r3": 1,
+      "r5": 1,
+      "mrr10": 1.0
+    }
+  }
+}
