@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="name detail">
+<title id="name">Query rewriting results</title>
+<desc id="detail">Top-three hits out of 32 clear requests. Original 14, prompted 13, LoRA 17. LoRA missed all 12 new paraphrases.</desc>
+<defs>
+  <linearGradient id="navy" x2="1" y2=".6">
+    <stop stop-color="#132f52"/><stop offset="1" stop-color="#071829"/>
+  </linearGradient>
+  <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="10" cy="10" r="1.2" fill="#6294bd" opacity=".22"/>
+  </pattern>
+</defs>
+<rect x="0" y="0" width="720" height="320" rx="20" fill="url(#navy)" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="720" height="320" rx="20" fill="url(#grid)" stroke="none" stroke-width="2"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="34" y="52" font-size="36" fill="#f4f8ff" text-anchor="start" font-weight="700">Top-three hits</text>
+<text x="682" y="52" font-size="32" fill="#8fcaff" text-anchor="end" font-weight="700">32 clear requests</text>
+<path d="M34 75H686" fill="none" stroke="#5898cb" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="122" font-size="32" fill="#f4f8ff" text-anchor="start" font-weight="700">Original</text>
+<rect x="218" y="100" width="348" height="24" rx="12" fill="#304d69" stroke="none" stroke-width="2"/>
+<rect x="218" y="100" width="152.25" height="24" rx="12" fill="#8fcaff" stroke="none" stroke-width="2"/>
+<text x="684" y="122" font-size="32" fill="#8fcaff" text-anchor="end" font-weight="700">14/32</text>
+<text x="34" y="177" font-size="32" fill="#f4f8ff" text-anchor="start" font-weight="700">Prompted</text>
+<rect x="218" y="155" width="348" height="24" rx="12" fill="#304d69" stroke="none" stroke-width="2"/>
+<rect x="218" y="155" width="141.38" height="24" rx="12" fill="#8fcaff" stroke="none" stroke-width="2"/>
+<text x="684" y="177" font-size="32" fill="#8fcaff" text-anchor="end" font-weight="700">13/32</text>
+<text x="34" y="232" font-size="32" fill="#f4f8ff" text-anchor="start" font-weight="700">LoRA</text>
+<rect x="218" y="210" width="348" height="24" rx="12" fill="#304d69" stroke="none" stroke-width="2"/>
+<rect x="218" y="210" width="184.88" height="24" rx="12" fill="#76f0d7" stroke="none" stroke-width="2"/>
+<text x="684" y="232" font-size="32" fill="#76f0d7" text-anchor="end" font-weight="700">17/32</text>
+<text x="360" y="291" font-size="32" fill="#ffcc85" text-anchor="middle" font-weight="700">LoRA missed all 12 new paraphrases</text>
+</g>
+</svg>
