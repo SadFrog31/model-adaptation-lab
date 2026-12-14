@@ -35,6 +35,28 @@ queries missed both. Empty retrieval on unsupported requests was 16, 11
 and 13 respectively. A nonempty result bypasses the early no-hit shortcut.
 Whether a downstream model would decline to answer remains unknown.
 
+## Post-hoc controls
+
+After seeing the model results, I tested two simpler alternatives on the
+same cases. These exploratory controls were outside the frozen study.
+Run `python3 baselines.py` from the lab root to regenerate the
+[counts and case IDs](posthoc.json) with the pinned index.
+
+| Method | Clear hits @3 /32 | Code @3 /8 | Paraphrases @3 /12 | Unsupported with hits /16 |
+|---|---:|---:|---:|---:|
+| Original AND | 14 | 2 | 0 | 0 |
+| LoRA + AND | 17 | 5 | 0 | 3 |
+| First snake_case identifier + AND | 20 | 8 | 0 | 4 |
+| Original words + OR | 30 | 8 | 10 | 16 |
+
+The regex keeps the original query when there is no identifier. It recovers
+every code lookup and also strips useful qualifiers from four unsupported
+requests. OR preserves the question and broadens matching. It retrieves
+something for every unsupported request. Neither control justifies a
+deployment change. LoRA has yet to show a benefit over simple extraction
+on independently written questions. The 12 ambiguous requests remain in
+the original study and are excluded from this comparison.
+
 ## Where the score came from
 
 - Against original search the adapter won 3, lost 0 and tied 29 clear cases.
