@@ -21,11 +21,13 @@ The first field should read `"recommendation": "do not integrate"`. See [reprodu
 
 **Keep the original search.** The [v2 evaluation](v2/README.md) found three extra top-three hits with LoRA, all for Python identifiers. The rewriter missed **12/12 unfamiliar paraphrases** and returned passages for **3/16 unsupported questions** that originally had no match.
 
+**A simple rule found more.** In [post-hoc controls](v2/README.md#post-hoc-controls), extracting a Python identifier reached 20/32 clear hits versus 17/32 for LoRA. Broad keyword matching reached 30/32 but also retrieved passages for all 16 unsupported questions.
+
 For example, the model shortened “Who maintains split_skein?” to [the function name](v2/adapted.json#L748-L756). The definition matched, but it never named a maintainer.
 
 ## Limits
 
-The [earlier 80/80 result](docs/comparison.md#original-v1-measured-transfer-across-overlapping-templates) came from overlapping templates. Both the corpus and wording changed in v2. The baseline uses strict AND search, so the experiment cannot establish a gain over OR. The [separate embedding study](docs/comparison.md#original-v1-measured-transfer-across-overlapping-templates) compared 52/80 for strict AND with 80/80 for embeddings on different data. Neither study measured answer correctness.
+The [earlier 80/80 result](docs/comparison.md#original-v1-measured-transfer-across-overlapping-templates) came from overlapping templates. Both the corpus and wording changed in v2. The training questions use a small set of templates. The extra controls reuse v2 cases and need independent confirmation. The [separate embedding study](docs/comparison.md#original-v1-measured-transfer-across-overlapping-templates) compared 52/80 for strict AND with 80/80 for embeddings on different data. Neither study measured answer correctness.
 
 ## Design decisions
 

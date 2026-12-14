@@ -1,0 +1,140 @@
+{
+  "original": {
+    "counts": {
+      "direct": 12,
+      "paraphrase": 0,
+      "code": 2,
+      "unsupported": 0,
+      "clear": 14
+    },
+    "ids": {
+      "direct": [
+        "kiln-direct",
+        "berth-direct",
+        "orchid-direct",
+        "escrow-direct",
+        "loom-direct",
+        "cistern-direct",
+        "folio-direct",
+        "quartz-direct",
+        "tram-direct",
+        "pigment-direct",
+        "beacon-direct",
+        "tundra-direct"
+      ],
+      "paraphrase": [],
+      "code": [
+        "fold_azimuth-code",
+        "pack_rune-code"
+      ],
+      "unsupported": []
+    }
+  },
+  "identifier": {
+    "counts": {
+      "direct": 12,
+      "paraphrase": 0,
+      "code": 8,
+      "unsupported": 4,
+      "clear": 20
+    },
+    "ids": {
+      "direct": [
+        "kiln-direct",
+        "berth-direct",
+        "orchid-direct",
+        "escrow-direct",
+        "loom-direct",
+        "cistern-direct",
+        "folio-direct",
+        "quartz-direct",
+        "tram-direct",
+        "pigment-direct",
+        "beacon-direct",
+        "tundra-direct"
+      ],
+      "paraphrase": [],
+      "code": [
+        "fold_azimuth-code",
+        "stitch_glyphs-code",
+        "prune_silt-code",
+        "weigh_ingot-code",
+        "clamp_lumen-code",
+        "invert_polarity-code",
+        "split_skein-code",
+        "pack_rune-code"
+      ],
+      "unsupported": [
+        "fold_azimuth-absent",
+        "weigh_ingot-absent",
+        "split_skein-absent",
+        "pack_rune-absent"
+      ]
+    }
+  },
+  "or": {
+    "counts": {
+      "direct": 12,
+      "paraphrase": 10,
+      "code": 8,
+      "unsupported": 16,
+      "clear": 30
+    },
+    "ids": {
+      "direct": [
+        "kiln-direct",
+        "berth-direct",
+        "orchid-direct",
+        "escrow-direct",
+        "loom-direct",
+        "cistern-direct",
+        "folio-direct",
+        "quartz-direct",
+        "tram-direct",
+        "pigment-direct",
+        "beacon-direct",
+        "tundra-direct"
+      ],
+      "paraphrase": [
+        "kiln-paraphrase",
+        "orchid-paraphrase",
+        "escrow-paraphrase",
+        "loom-paraphrase",
+        "cistern-paraphrase",
+        "folio-paraphrase",
+        "quartz-paraphrase",
+        "tram-paraphrase",
+        "pigment-paraphrase",
+        "tundra-paraphrase"
+      ],
+      "code": [
+        "fold_azimuth-code",
+        "stitch_glyphs-code",
+        "prune_silt-code",
+        "weigh_ingot-code",
+        "clamp_lumen-code",
+        "invert_polarity-code",
+        "split_skein-code",
+        "pack_rune-code"
+      ],
+      "unsupported": [
+        "kiln-absent",
+        "berth-absent",
+        "orchid-absent",
+        "escrow-absent",
+        "loom-absent",
+        "cistern-absent",
+        "folio-absent",
+        "quartz-absent",
+        "tram-absent",
+        "pigment-absent",
+        "beacon-absent",
+        "tundra-absent",
+        "fold_azimuth-absent",
+        "weigh_ingot-absent",
+        "split_skein-absent",
+        "pack_rune-absent"
+      ]
+    }
+  }
+}
