@@ -21,13 +21,30 @@ The first field should read `"recommendation": "do not integrate"`. See [reprodu
 
 **Keep the original search.** The [v2 evaluation](v2/README.md) found three extra top-three hits with LoRA, all for Python identifiers. The rewriter missed **12/12 unfamiliar paraphrases** and returned passages for **3/16 unsupported questions** that originally had no match.
 
-**A simple rule found more.** In [post-hoc controls](v2/README.md#post-hoc-controls), extracting a Python identifier reached 20/32 clear hits versus 17/32 for LoRA. Broad keyword matching reached 30/32 but also retrieved passages for all 16 unsupported questions.
+**A simple rule found more.** In [post-hoc controls](v2/README.md#post-hoc-controls), extracting a Python identifier reached 20/32 clear hits versus 17/32 for LoRA. Broad keyword matching reached 30/32 but also retrieved passages for all 16 unsupported questions. LoRA's three extra hits over original search are within chance (sign test p = 0.25); see [how much is noise](v2/README.md#how-much-is-noise).
 
 For example, the model shortened “Who maintains split_skein?” to [the function name](v2/adapted.json#L748-L756). The definition matched, but it never named a maintainer.
 
 ## Limits
 
 The [earlier 80/80 result](docs/comparison.md#original-v1-measured-transfer-across-overlapping-templates) came from overlapping templates. Both the corpus and wording changed in v2. The training questions use a small set of templates. The extra controls reuse v2 cases and need independent confirmation. The [separate embedding study](docs/comparison.md#original-v1-measured-transfer-across-overlapping-templates) compared 52/80 for strict AND with 80/80 for embeddings on different data. Neither study measured answer correctness.
+
+## Repository map
+
+The checksum manifests freeze most experiment code, so files stay at the
+root. Edit frozen files only with a new preregistration.
+
+| Role | Files |
+|---|---|
+| Frozen v1 experiment ([freeze.sha256](freeze.sha256)) | `dataset.py`, `lab.py`, `model.py`, `train.py`, `gate.py`, `docs/protocol.md`, `model.rev`, `model.sha256`, archived lock in `historical/` |
+| Frozen v2 study ([v2/freeze.sha256](v2/freeze.sha256)) | `robustness.py`, `audit_v1.py`, `v2/cases.json`, `v2/code.json`, `v2/protocol.md`, `results/export.sha256` |
+| Saved observations | `results/`, `v2/*.json`, `audit/` |
+| Current review | `decision.py` (gate), `frozen.py` (v2 replay), `stats.py` (supplementary intervals and sign tests) |
+| Post-hoc controls | `baselines.py` → `v2/posthoc.json` |
+| Optional GPU check | `check_loading.py` |
+| Tests | `test_*.py` (`python3 -m unittest`) |
+
+`docs/status.md` is the historical v1 milestone record. The current result is [v2](v2/README.md).
 
 ## Design decisions
 
