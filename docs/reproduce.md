@@ -45,6 +45,7 @@ is a valid outcome. Missing or inconsistent observations raise an error.
 sha256sum -c v2/freeze.sha256
 python3 audit_v1.py
 python3 frozen.py | diff - v2/decision.json
+python3 stats.py   # supplementary intervals and sign tests
 ```
 
 The audit checks template overlap, all saved v1 validation and held rows

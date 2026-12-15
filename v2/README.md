@@ -57,6 +57,26 @@ deployment change. LoRA has yet to show a benefit over simple extraction
 on independently written questions. The 12 ambiguous requests remain in
 the original study and are excluded from this comparison.
 
+## How much is noise
+
+Run `python3 stats.py` for Wilson 95% intervals and exact two-sided sign
+tests on paired top-three changes over the 32 clear requests. These are
+supplementary: the frozen gate uses counts, and the decision is unchanged.
+
+| Comparison | Wins / losses | Sign test p |
+|---|---:|---:|
+| LoRA vs original | 3 / 0 | 0.25 |
+| LoRA vs prompted | 6 / 2 | 0.289 |
+| Prompted vs original | 4 / 5 | 1.0 |
+| Identifier rule vs original (post hoc) | 6 / 0 | 0.031 |
+| Identifier rule vs LoRA (post hoc) | 3 / 0 | 0.25 |
+
+LoRA's gain over original search is within what chance would produce on
+these cases. The identifier rule is the only comparison below 0.05, but it
+was chosen after seeing the results, so it needs fresh, preregistered
+questions before it can support an integration decision. Clear-hit
+intervals are wide: LoRA's 17/32 spans 0.36–0.69.
+
 ## Where the score came from
 
 - Against original search the adapter won 3, lost 0 and tied 29 clear cases.
