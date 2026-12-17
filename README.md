@@ -1,8 +1,16 @@
 # Model Adaptation Lab
 
-Test whether a LoRA query rewriter helps a local search engine find relevant passages for unfamiliar questions.
+Should you fine-tune a model to improve search? This lab tested a LoRA query rewriter against simpler options and recommends not integrating it, with the evidence for why.
 
 ![Top-three hits on 32 clear requests were 14 for original search, 13 for prompted rewriting and 17 for LoRA. LoRA missed all 12 new paraphrases.](docs/media/overview.svg)
+
+## Key results
+
+- **Recommended not shipping the fine-tuned model.** LoRA found 3 more top-three hits than original search (17 vs 14 of 32), all for Python identifiers and within chance (sign test p = 0.25). It missed 12 of 12 unfamiliar paraphrases and returned passages for 3 of 16 questions the documents can't answer.
+- **A simple rule did at least as well without a model.** In post-hoc controls, extracting a Python identifier from the question reached 20 of 32 top-three hits, against 17 for LoRA, with no model call (not a significant difference). It shares LoRA's weakness: it returned passages for 4 of 16 unanswerable questions (LoRA: 3).
+- **Caught my own inflated result.** An earlier 80/80 score came from test questions that shared templates with the training data. An audit found the overlap, and the v2 study used a new corpus and new wording.
+
+**Tech:** Python 3.12 · PyTorch · Transformers · PEFT (LoRA) · SQLite FTS5 · GitHub Actions (CPU replay)
 
 ## Quick start
 
@@ -17,7 +25,7 @@ python3 decision.py
 
 The first field should read `"recommendation": "do not integrate"`. See [reproduction details](docs/reproduce.md) for the pinned assistant revision.
 
-## Results
+## Results in detail
 
 **Keep the original search.** The [v2 evaluation](v2/README.md) found three extra top-three hits with LoRA, all for Python identifiers. The rewriter missed **12/12 unfamiliar paraphrases** and returned passages for **3/16 unsupported questions** that originally had no match.
 
@@ -28,6 +36,12 @@ For example, the model shortened “Who maintains split_skein?” to [the functi
 ## Limits
 
 The [earlier 80/80 result](docs/comparison.md#original-v1-measured-transfer-across-overlapping-templates) came from overlapping templates. Both the corpus and wording changed in v2. The training questions use a small set of templates. The extra controls reuse v2 cases and need independent confirmation. The [separate embedding study](docs/comparison.md#original-v1-measured-transfer-across-overlapping-templates) compared 52/80 for strict AND with 80/80 for embeddings on different data. Neither study measured answer correctness.
+
+## Next steps for production
+
+- **Scaling:** if adaptation is revisited, train on real user queries instead of templates, and gate integration on the same frozen robustness and unsupported-question checks.
+- **Monitoring:** log every query rewrite and track hits on questions the documents can't answer, so a rewriter can't quietly turn correct declines into wrong answers.
+- **Cost:** the identifier rule adds no model call per query. Any rewriter must beat it, without more hits on unanswerable questions, by enough to pay for a model call on every search.
 
 ## Repository map
 
