@@ -89,3 +89,7 @@ sha256sum -c model.sha256
 ## Review status after numeric validation
 
 The maintained decision.py checks positive finite timings, integer repeat indices, finite v2 score fields and positive finite historical peak allocation. JSON booleans are invalid for these measurements. The original frozen scripts remain historical artifacts. Use `python3 decision.py` for current validation. Rechecking saved observations retained both decisions, including the v2 recommendation to keep the rewriter out of integration. No inference or training was repeated.
+
+## Evaluation integrity
+
+The datasets, scoring code and thresholds are frozen; `freeze.sha256` and `v2/freeze.sha256` pin them, and CI diffs the replayed decision against the recorded `v2/decision.json`. `stats.py` output is supplementary analysis added afterwards; it marks arms and comparisons that involve post-hoc control arms as `post_hoc`. P-values and intervals are supplementary and never gate a decision. Replay (`frozen.py`, `decision.py`) recomputes decisions from saved observations on CPU and does not repeat inference. Fresh inference needs the model and GPU steps above and would be a new experiment.

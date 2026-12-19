@@ -10,17 +10,17 @@ jobs:
       run:
         working-directory: model-adaptation-lab
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           path: model-adaptation-lab
           persist-credentials: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           repository: SadFrog31/local-knowledge-assistant
           ref: 181b32ad5f1bed7b89449f59c004b058e6a54d61
           path: local-knowledge-assistant
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: '3.12'
       - run: python -m pip install ruff==0.17.7
@@ -30,3 +30,7 @@ jobs:
           python -S -m unittest
           python -S frozen.py
           git diff --exit-code
+      - name: Supplementary statistics summary (non-blocking)
+        continue-on-error: true
+        run: |
+          { echo '```json'; python3 stats.py; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

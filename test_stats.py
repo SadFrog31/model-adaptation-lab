@@ -40,6 +40,41 @@ class Wilson(unittest.TestCase):
         self.assertTrue(math.isclose(high, 0.607, abs_tol=0.001))
 
 
+class PairedInterval(unittest.TestCase):
+    def test_no_change_is_centred_on_zero(self):
+        low, high = stats.paired_interval(10, 0, 0, 32)
+        self.assertTrue(low < 0 < high)
+        self.assertAlmostEqual(low, -high, places=2)
+
+    def test_contains_difference_and_stays_bounded(self):
+        for wins in range(9):
+            for losses in range(9):
+                low, high = stats.paired_interval(8, wins, losses, 32)
+                self.assertTrue(-1 <= low <= (wins - losses) / 32 <= high <= 1)
+
+    def test_reference_values_use_unrounded_limits(self):
+        # Computed from unrounded Wilson limits; rounding them first shifts these.
+        self.assertEqual(stats.paired_interval(14, 6, 0, 32), [0.051, 0.308])
+        self.assertEqual(stats.paired_interval(9, 4, 5, 32), [-0.204, 0.145])
+
+    def test_all_wins_excludes_zero(self):
+        low, high = stats.paired_interval(0, 32, 0, 32)
+        self.assertGreater(low, 0.8)
+        self.assertEqual(high, 1.0)
+
+
+class FrozenRequestSet(unittest.TestCase):
+    def test_universe_matches_protocol(self):
+        self.assertEqual((len(stats.CLEAR_IDS), len(stats.UNSUPPORTED_IDS)), (32, 16))
+        self.assertFalse(stats.CLEAR_IDS & stats.UNSUPPORTED_IDS)
+
+    def test_unknown_id_is_rejected(self):
+        broken = copy.deepcopy(DECISION)
+        broken["stats"]["adapted"]["exposure"].append("invented-absent")
+        with self.assertRaises(ValueError):
+            stats.report(broken, POSTHOC)
+
+
 class Report(unittest.TestCase):
     def setUp(self):
         self.report = stats.report(DECISION, POSTHOC)
@@ -66,6 +101,16 @@ class Report(unittest.TestCase):
         identifier = self.pairs["identifier", "original"]
         self.assertEqual((len(identifier["wins"]), len(identifier["losses"])), (6, 0))
         self.assertTrue(identifier["post_hoc"])
+
+    def test_effect_size_and_power_fields(self):
+        lora = self.pairs["adapted", "original"]
+        self.assertEqual(lora["difference"], round(len(lora["wins"]) / 32, 3))
+        low, high = lora["difference_interval"]
+        self.assertLessEqual(low, lora["difference"])
+        self.assertGreaterEqual(high, lora["difference"])
+        # With no losses the observed p is the smallest the data could give.
+        self.assertEqual(lora["min_possible_p"], lora["sign_test_p"])
+        self.assertTrue(self.report["caveats"])
 
     def test_small_p_values_do_not_round_to_zero(self):
         self.assertGreater(self.pairs["or", "original"]["sign_test_p"], 0)

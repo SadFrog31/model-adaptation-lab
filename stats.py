@@ -3,7 +3,7 @@
 Reads the published v2/decision.json and v2/posthoc.json, which CI verifies
 (frozen.py is diffed against the decision; test_baselines replays the
 controls). Reports Wilson 95% intervals per arm and exact two-sided sign
-tests on paired top-three changes. This never changes the decision: the
+tests and Newcombe paired difference intervals on top-three changes. This never changes the decision: the
 preregistered gate in v2/protocol.md uses counts, not p-values. Identifier
 and OR rows are post-hoc controls chosen after seeing the model results.
 """
@@ -13,8 +13,25 @@ import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent / "v2"
+
+
+def case_ids():
+    """Request ids built from the frozen case files, as robustness.py names them."""
+    clear, unsupported = set(), set()
+    for name, *_ in json.loads((ROOT / "cases.json").read_text()):
+        clear |= {f"{name}-direct", f"{name}-paraphrase"}
+        unsupported.add(f"{name}-absent")
+    for name, _, _, *missing in json.loads((ROOT / "code.json").read_text()):
+        clear.add(f"{name}-code")
+        if missing:
+            unsupported.add(f"{name}-absent")
+    return clear, unsupported
+
+
+CLEAR_IDS, UNSUPPORTED_IDS = case_ids()
 # Denominators fixed by v2/protocol.md: 32 clear and 16 unsupported requests.
-CLEAR, UNSUPPORTED = 32, 16
+CLEAR, UNSUPPORTED = len(CLEAR_IDS), len(UNSUPPORTED_IDS)
+assert (CLEAR, UNSUPPORTED) == (32, 16), "v2 case files no longer match the protocol"
 Z = 1.959963984540054
 FROZEN_ARMS = ("original", "prompt", "adapted")
 POSTHOC_ARMS = ("identifier", "or")
@@ -37,10 +54,38 @@ def sign_test(wins, losses):
     return min(1.0, 2 * tail)
 
 
-def wilson(k, n):
+def wilson_limits(k, n):
     centre = (k + Z * Z / 2) / (n + Z * Z)
     half = Z * math.sqrt(k * (n - k) / n + Z * Z / 4) / (n + Z * Z)
-    return [round(max(0.0, centre - half), 3), round(min(1.0, centre + half), 3)]
+    return max(0.0, centre - half), min(1.0, centre + half)
+
+
+def wilson(k, n):
+    return [round(limit, 3) for limit in wilson_limits(k, n)]
+
+
+def paired_interval(both, wins, losses, n):
+    """Newcombe (1998, method 10) 95% interval for a paired difference in hits.
+
+    both, wins and losses count requests where both arms hit, only the first
+    arm hit, and only the second arm hit. n is the number of requests.
+    """
+    p1, p2 = (both + wins) / n, (both + losses) / n
+    l1, u1 = wilson_limits(both + wins, n)
+    l2, u2 = wilson_limits(both + losses, n)
+    neither = n - both - wins - losses
+    margins = (both + wins) * (losses + neither) * (both + losses) * (wins + neither)
+    phi = 0.0
+    if margins:
+        phi = max(0.0, (both * neither - wins * losses) / math.sqrt(margins))
+    d = p1 - p2
+    low = d - math.sqrt(
+        (p1 - l1) ** 2 + (u2 - p2) ** 2 - 2 * phi * (p1 - l1) * (u2 - p2)
+    )
+    high = d + math.sqrt(
+        (u1 - p1) ** 2 + (p2 - l2) ** 2 - 2 * phi * (u1 - p1) * (p2 - l2)
+    )
+    return [round(max(-1.0, low), 3), round(min(1.0, high), 3)]
 
 
 def arms(decision, posthoc):
@@ -59,8 +104,8 @@ def arms(decision, posthoc):
     if recomputed != result["original"]["clear"]:
         raise ValueError("decision.json and posthoc.json disagree on original search")
     for arm, sets in result.items():
-        if len(sets["clear"]) > CLEAR or len(sets["exposure"]) > UNSUPPORTED:
-            raise ValueError(f"{arm}: more hits than requests")
+        if not sets["clear"] <= CLEAR_IDS or not sets["exposure"] <= UNSUPPORTED_IDS:
+            raise ValueError(f"{arm}: ids outside the frozen v2 request set")
     return result
 
 
@@ -80,6 +125,7 @@ def report(decision, posthoc):
     for a, b in PAIRS:
         wins = sorted(data[a]["clear"] - data[b]["clear"])
         losses = sorted(data[b]["clear"] - data[a]["clear"])
+        both = len(data[a]["clear"] & data[b]["clear"])
         pairs.append(
             {
                 "arm": a,
@@ -88,12 +134,33 @@ def report(decision, posthoc):
                 "losses": losses,
                 # Three significant figures: small p-values must not round to zero.
                 "sign_test_p": float(f"{sign_test(len(wins), len(losses)):.3g}"),
+                # Smallest p this many changed requests could ever give (power limit).
+                "min_possible_p": float(
+                    f"{sign_test(len(wins) + len(losses), 0):.3g}"
+                ),
+                "difference": round((len(wins) - len(losses)) / CLEAR, 3),
+                "difference_interval": paired_interval(
+                    both, len(wins), len(losses), CLEAR
+                ),
                 "new_exposure": sorted(data[a]["exposure"] - data[b]["exposure"]),
                 "post_hoc": a in POSTHOC_ARMS or b in POSTHOC_ARMS,
             }
         )
     return {
         "note": "Supplementary only. The preregistered decision is unchanged.",
+        "caveats": [
+            f"{len(PAIRS)} sign tests, p-values uncorrected for multiplicity.",
+            "No alpha was preregistered; the gate uses counts, not p-values.",
+            (
+                f"Only {CLEAR} clear and {UNSUPPORTED} unsupported requests: low "
+                "power. min_possible_p is the smallest p the observed number of "
+                "changed requests could give."
+            ),
+            (
+                "difference_interval is Newcombe's paired 95% interval for the "
+                "change in clear hits at rank 3."
+            ),
+        ],
         "recommendation": "do not integrate" if not decision["advance"] else "advance",
         "arms": per_arm,
         "pairs": pairs,
