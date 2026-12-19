@@ -54,6 +54,17 @@ def sign_test(wins, losses):
     return min(1.0, 2 * tail)
 
 
+def holm_adjust(pvalues):
+    """Holm step-down adjusted p-values, capped at 1, in input order."""
+    m = len(pvalues)
+    adjusted = [0.0] * m
+    running = 0.0
+    for rank, i in enumerate(sorted(range(m), key=pvalues.__getitem__)):
+        running = max(running, (m - rank) * pvalues[i])
+        adjusted[i] = min(1.0, running)
+    return adjusted
+
+
 def wilson_limits(k, n):
     centre = (k + Z * Z / 2) / (n + Z * Z)
     half = Z * math.sqrt(k * (n - k) / n + Z * Z / 4) / (n + Z * Z)
@@ -121,11 +132,12 @@ def report(decision, posthoc):
         }
         for arm, sets in data.items()
     }
-    pairs = []
+    pairs, raw_p = [], []
     for a, b in PAIRS:
         wins = sorted(data[a]["clear"] - data[b]["clear"])
         losses = sorted(data[b]["clear"] - data[a]["clear"])
         both = len(data[a]["clear"] & data[b]["clear"])
+        raw_p.append(sign_test(len(wins), len(losses)))
         pairs.append(
             {
                 "arm": a,
@@ -133,7 +145,7 @@ def report(decision, posthoc):
                 "wins": wins,
                 "losses": losses,
                 # Three significant figures: small p-values must not round to zero.
-                "sign_test_p": float(f"{sign_test(len(wins), len(losses)):.3g}"),
+                "sign_test_p": float(f"{raw_p[-1]:.3g}"),
                 # Smallest p this many changed requests could ever give (power limit).
                 "min_possible_p": float(
                     f"{sign_test(len(wins) + len(losses), 0):.3g}"
@@ -146,10 +158,16 @@ def report(decision, posthoc):
                 "post_hoc": a in POSTHOC_ARMS or b in POSTHOC_ARMS,
             }
         )
+    for pair, holm in zip(pairs, holm_adjust(raw_p)):
+        pair["holm_p"] = float(f"{holm:.3g}")
     return {
         "note": "Supplementary only. The preregistered decision is unchanged.",
         "caveats": [
-            f"{len(PAIRS)} sign tests, p-values uncorrected for multiplicity.",
+            (
+                f"{len(PAIRS)} sign tests. holm_p is Holm-adjusted over the family "
+                "of all pairs, post hoc pairs included; sign_test_p stays "
+                "uncorrected."
+            ),
             "No alpha was preregistered; the gate uses counts, not p-values.",
             (
                 f"Only {CLEAR} clear and {UNSUPPORTED} unsupported requests: low "
@@ -162,6 +180,7 @@ def report(decision, posthoc):
             ),
         ],
         "recommendation": "do not integrate" if not decision["advance"] else "advance",
+        "family_size": len(PAIRS),
         "arms": per_arm,
         "pairs": pairs,
     }

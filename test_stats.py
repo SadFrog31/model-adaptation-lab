@@ -3,6 +3,7 @@ import json
 import math
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import stats
 
@@ -25,6 +26,32 @@ class SignTest(unittest.TestCase):
                 p = stats.sign_test(wins, losses)
                 self.assertEqual(p, stats.sign_test(losses, wins))
                 self.assertTrue(0 < p <= 1)
+
+
+class HolmAdjust(unittest.TestCase):
+    def test_known_vectors(self):
+        self.assertEqual(stats.holm_adjust([0.01, 0.04, 0.03]), [0.03, 0.06, 0.06])
+        # Ties share the same multiplier rank order but keep a monotone result.
+        self.assertEqual(stats.holm_adjust([0.01, 0.01, 0.04]), [0.03, 0.03, 0.04])
+        self.assertEqual(stats.holm_adjust([0.5]), [0.5])
+        self.assertEqual(stats.holm_adjust([]), [])
+
+    def test_order_preserved(self):
+        adjusted = stats.holm_adjust([0.04, 0.01, 0.03])
+        self.assertEqual(adjusted, [0.06, 0.03, 0.06])
+
+    def test_never_below_raw_and_capped(self):
+        raw = [0.6, 0.02, 0.9, 0.5, 0.001]
+        adjusted = stats.holm_adjust(raw)
+        for p, q in zip(raw, adjusted):
+            self.assertTrue(p <= q <= 1)
+        self.assertEqual(adjusted[2], 1.0)
+
+    def test_monotone_in_raw_order(self):
+        raw = [0.3, 0.001, 0.2, 0.04, 0.5, 0.01]
+        by_raw = sorted(zip(raw, stats.holm_adjust(raw)))
+        adjusted = [q for _, q in by_raw]
+        self.assertEqual(adjusted, sorted(adjusted))
 
 
 class Wilson(unittest.TestCase):
@@ -111,6 +138,31 @@ class Report(unittest.TestCase):
         # With no losses the observed p is the smallest the data could give.
         self.assertEqual(lora["min_possible_p"], lora["sign_test_p"])
         self.assertTrue(self.report["caveats"])
+
+    def test_holm_p_for_every_pair(self):
+        self.assertEqual(self.report["family_size"], 6)
+        self.assertEqual(len(self.pairs), 6)
+        for pair in self.pairs.values():
+            self.assertGreaterEqual(pair["holm_p"], pair["sign_test_p"])
+            self.assertLessEqual(pair["holm_p"], 1)
+        # Smallest raw p is multiplied by the family size.
+        self.assertAlmostEqual(
+            self.pairs["or", "original"]["holm_p"],
+            float(f"{6 * stats.sign_test(30 - 14, 0):.3g}"),
+            places=12,
+        )
+
+    def test_holm_uses_unrounded_p_values(self):
+        with mock.patch.object(stats, "holm_adjust", wraps=stats.holm_adjust) as spy:
+            stats.report(DECISION, POSTHOC)
+        raw = spy.call_args.args[0]
+        # Smallest raw p is 2 / 2**16; rounding it to 3 figures first would shift
+        # the adjusted value, so the function must receive the exact number.
+        self.assertEqual(min(raw), stats.sign_test(16, 0))
+        self.assertNotEqual(min(raw), float(f"{min(raw):.3g}"))
+
+    def test_caveat_mentions_holm(self):
+        self.assertTrue(any("Holm" in c for c in self.report["caveats"]))
 
     def test_small_p_values_do_not_round_to_zero(self):
         self.assertGreater(self.pairs["or", "original"]["sign_test_p"], 0)
